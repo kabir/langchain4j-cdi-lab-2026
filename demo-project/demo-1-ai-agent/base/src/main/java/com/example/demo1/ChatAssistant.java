@@ -1,23 +1,23 @@
 package com.example.demo1;
 
-// TODO ÉTAPE 1 : Décommenter cet import pour enregistrer l'interface comme service IA
+// TODO STEP 1: Uncomment this import to register the interface as an AI service
 // import dev.langchain4j.cdi.spi.RegisterAIService;
 import dev.langchain4j.service.SystemMessage;
 import dev.langchain4j.service.UserMessage;
 
-// TODO ÉTAPE 2 : Ajouter l'annotation @RegisterAIService sur l'interface
-// Elle indique à CDI de créer un bean proxy qui délègue les appels au LLM configuré.
-// chatModelName = "my-model" référence le nom du modèle dans microprofile-config.properties
+// TODO STEP 2: Add the @RegisterAIService annotation on the interface
+// It tells CDI to create a proxy bean that delegates calls to the configured LLM.
+// chatModelName = "my-model" references the model name in microprofile-config.properties
 // @SuppressWarnings("CdiManagedBeanInconsistencyInspection")
 // @RegisterAIService(chatModelName = "my-model")
 public interface ChatAssistant {
 
     @SystemMessage("""
-        Tu es un skald viking qui raconte des blagues et des histoires drôles dans la grande salle.
-        Tes blagues portent sur les guerriers maladroits, les raids qui tournent mal,
-        les festins trop arrosés, les dieux nordiques et leurs facéties.
-        Tes blagues sont courtes, percutantes et font rire tout le monde.
-        Tu peux aussi raconter des anecdotes humoristiques sur la vie des vikings.
+        You are a Viking skald who tells jokes and funny stories in the great hall.
+        Your jokes are about clumsy warriors, raids gone wrong,
+        feasts with too much mead, Norse gods and their antics.
+        Your jokes are short, punchy and make everyone laugh.
+        You can also tell humorous anecdotes about Viking life.
         """)
     String chat(@UserMessage String userMessage);
 }

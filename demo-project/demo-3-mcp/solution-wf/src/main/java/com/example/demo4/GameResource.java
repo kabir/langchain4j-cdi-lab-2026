@@ -25,7 +25,7 @@ public class GameResource {
      * POST /api/game/play
      * Content-Type: text/plain
      *
-     * Cast the runes
+     * Roll the runes
      *
      * The Jarl will:
      * 1. Cast 2d6 rune stones for the warrior via MCP

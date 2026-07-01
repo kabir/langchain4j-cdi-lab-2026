@@ -1,13 +1,13 @@
 package com.example.demo1;
 
-// TODO ÉTAPE 3 : Supprimer les quatre imports ci-dessous — ils ne sont plus nécessaires avec CDI.
-// CDI instancie et injecte ChatAssistant et ChatAssistantStreaming automatiquement.
+// TODO STEP 3: Remove the four imports below -- they are no longer needed with CDI.
+// CDI instantiates and injects ChatAssistant and ChatAssistantStreaming automatically.
 import dev.langchain4j.model.mistralai.MistralAiChatModel;
 import dev.langchain4j.model.mistralai.MistralAiStreamingChatModel;
 import dev.langchain4j.service.AiServices;
 import jakarta.annotation.PostConstruct;
 
-// TODO ÉTAPE 3 : Décommenter cet import pour l'injection CDI
+// TODO STEP 3: Uncomment this import for CDI injection
 // import jakarta.inject.Inject;
 import dev.langchain4j.service.TokenStream;
 import jakarta.enterprise.context.ApplicationScoped;
@@ -21,9 +21,9 @@ import jakarta.ws.rs.sse.SseEventSink;
 @ApplicationScoped
 public class ChatResource {
 
-    // TODO ÉTAPE 3 : Remplacer ces deux champs par des injections CDI.
-    // Une fois ChatAssistant et ChatAssistantStreaming annotés avec @RegisterAIService,
-    // CDI peut les injecter directement — aucune instanciation manuelle nécessaire.
+    // TODO STEP 3: Replace these two fields with CDI injections.
+    // Once ChatAssistant and ChatAssistantStreaming are annotated with @RegisterAIService,
+    // CDI can inject them directly -- no manual instantiation needed.
     //
     // @Inject
     // ChatAssistant assistant;
@@ -33,9 +33,9 @@ public class ChatResource {
     private ChatAssistant assistant;
     private ChatAssistantStreaming streamingAssistant;
 
-    // TODO ÉTAPE 3 : Supprimer toute cette méthode @PostConstruct.
-    // Avec @Inject, CDI gère le cycle de vie des beans — ils sont disponibles
-    // avant le premier appel sans aucune initialisation manuelle.
+    // TODO STEP 3: Remove this entire @PostConstruct method.
+    // With @Inject, CDI manages the bean lifecycle -- they are available
+    // before the first call without any manual initialization.
     @PostConstruct
     void init() {
         MistralAiChatModel model = MistralAiChatModel.builder()

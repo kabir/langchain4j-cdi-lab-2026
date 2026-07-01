@@ -10,12 +10,12 @@ import org.apache.tika.language.detect.LanguageDetector;
 import org.apache.tika.language.detect.LanguageResult;
 
 /**
- * Guardrail d'entrée qui accepte uniquement les requêtes en français.
- * Utilise Apache Tika pour détecter la langue du message.
- * Si la langue est identifiée avec certitude comme non-française, la requête est rejetée.
+ * Input guardrail that only accepts requests in English.
+ * Uses Apache Tika to detect the language of the message.
+ * If the language is identified with certainty as non-English, the request is rejected.
  */
 @ApplicationScoped
-public class FrenchInputGuardrail implements InputGuardrail {
+public class EnglishInputGuardrail implements InputGuardrail {
 
     private LanguageDetector detector;
 
@@ -28,8 +28,8 @@ public class FrenchInputGuardrail implements InputGuardrail {
     public InputGuardrailResult validate(UserMessage userMessage) {
         // TODO: Get the user message text with userMessage.singleText()
         // TODO: Detect the language with detector.detect(text) (synchronized on detector)
-        // TODO: Return failure("...") if result.isReasonablyCertain() AND language is not "fr"
-        // TODO: Return success() otherwise (French or too short to detect)
+        // TODO: Return failure("...") if result.isReasonablyCertain() AND language is not "en"
+        // TODO: Return success() otherwise (English or too short to detect)
         return success();
     }
 }

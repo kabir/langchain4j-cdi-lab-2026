@@ -14,13 +14,13 @@ import java.util.List;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
 
 /**
- * Producteur CDI de l'AgentCard A2A pour le Style Scorer.
- * L'AgentCard décrit les capacités de l'agent aux autres agents du réseau A2A.
+ * CDI producer for the A2A AgentCard for the Style Scorer.
+ * The AgentCard describes the agent's capabilities to other agents on the A2A network.
  *
- * TODO: À compléter :
- * 1. Implémenter la méthode agentCard() pour construire et retourner un AgentCard
- * 2. Configurer les capacités (streaming, etc.)
- * 3. Déclarer le skill "style_scorer"
+ * TODO: To complete:
+ * 1. Implement the agentCard() method to build and return an AgentCard
+ * 2. Configure capabilities (streaming, etc.)
+ * 3. Declare the "style_scorer" skill
  */
 @ApplicationScoped
 public class StyleScorerAgentCardProducer {
@@ -32,17 +32,17 @@ public class StyleScorerAgentCardProducer {
     @Produces
     @PublicAgentCard
     public AgentCard agentCard() {
-        // TODO: Construire l'AgentCard avec le Builder :
+        // TODO: Build the AgentCard with the Builder:
         // - name: "Style Scorer"
         // - description: "Score a story based on how well it aligns with a given style"
         // - url: serverUrl
         // - version: "1.0.0"
         // - capabilities: streaming=true, pushNotifications=false, stateTransitionHistory=false
         // - defaultInputModes / defaultOutputModes: "text"
-        // - skills: un AgentSkill avec id="style_scorer", name="Style Scorer"
+        // - skills: an AgentSkill with id="style_scorer", name="Style Scorer"
         // - protocolVersion: "0.3.0"
         // - preferredTransport: TransportProtocol.JSONRPC
-        // - additionalInterfaces: AgentInterface JSONRPC sur serverUrl
-        throw new UnsupportedOperationException("TODO: Implémenter la construction de l'AgentCard");
+        // - additionalInterfaces: AgentInterface JSONRPC on serverUrl
+        throw new UnsupportedOperationException("TODO: Implement the AgentCard construction");
     }
 }

@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="fr" data-theme="dark">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Atelier LangChain4j-CDI — Devoxx France 2026</title>
+    <title>Workshop LangChain4j-CDI — Devoxx Belgium 2026</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -681,18 +681,18 @@
 
 <!-- Header -->
 <header class="header">
-    <button class="menu-toggle" onclick="document.querySelector('.sidebar').classList.toggle('open')" aria-label="Basculer le menu">
+    <button class="menu-toggle" onclick="document.querySelector('.sidebar').classList.toggle('open')" aria-label="Toggle menu">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M3 12h18M3 6h18M3 18h18"/>
         </svg>
     </button>
     <a href="#" class="header-logo">
-        <span>Atelier LangChain4j-CDI</span>
+        <span>Workshop LangChain4j-CDI</span>
     </a>
     <nav class="header-nav">
-        <a href="#overview">Vue d'ensemble</a>
-        <a href="#requirements">Prérequis</a>
-        <a href="#exercises">Exercices</a>
+        <a href="#overview">Overview</a>
+        <a href="#requirements">Prerequisites</a>
+        <a href="#exercises">Exercises</a>
         <a href="https://github.com/langchain4j/langchain4j-cdi" class="github-link" target="_blank">
             <svg width="20" height="20" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
             GitHub
@@ -703,12 +703,12 @@
 <!-- Sidebar -->
 <nav class="sidebar" id="sidebar">
     <div class="sidebar-section">
-        <div class="sidebar-section-title">Pour commencer</div>
+        <div class="sidebar-section-title">Getting Started</div>
         <a href="#overview" class="sidebar-link active">
-            <span class="icon">&#127968;</span> Vue d'ensemble
+            <span class="icon">&#127968;</span> Overview
         </a>
         <a href="#requirements" class="sidebar-link">
-            <span class="icon">&#128736;</span> Prérequis
+            <span class="icon">&#128736;</span> Prerequisites
         </a>
         <a href="#architecture" class="sidebar-link">
             <span class="icon">&#127959;</span> Architecture
@@ -721,20 +721,20 @@
     <div class="sidebar-section">
         <div class="sidebar-section-title">Introduction</div>
         <a href="#introduction-slides" class="sidebar-link">
-            <span class="icon">&#127916;</span> Diapositives d'introduction
+            <span class="icon">&#127916;</span> Introduction Slides
         </a>
     </div>
 
     <div class="sidebar-section">
-        <div class="sidebar-section-title">Exercice 1 &mdash; Agent IA</div>
+        <div class="sidebar-section-title">Exercise 1 &mdash; AI Agent</div>
         <a href="#ex1-intro" class="sidebar-link">
-            <span class="step-num orange">1</span> Installation et vue d'ensemble
+            <span class="step-num orange">1</span> Setup and overview
         </a>
         <a href="#ex1-step1" class="sidebar-link">
             <span class="step-num orange">2</span> @RegisterAIService
         </a>
         <a href="#ex1-step2" class="sidebar-link">
-            <span class="step-num orange">3</span> Point d'accès REST
+            <span class="step-num orange">3</span> REST Endpoint
         </a>
         <a href="#ex1-step3" class="sidebar-link">
             <span class="step-num orange">4</span> Configuration
@@ -746,77 +746,77 @@
             <span class="step-num orange">6</span> Vision / Multimodal
         </a>
         <a href="#ex1-test" class="sidebar-link">
-            <span class="step-num orange">&#10003;</span> Test et validation
+            <span class="step-num orange">&#10003;</span> Test and Validate
         </a>
     </div>
 
     <div class="sidebar-section">
-        <div class="sidebar-section-title">Exercice 2 &mdash; Tolérance aux pannes</div>
+        <div class="sidebar-section-title">Exercise 2 &mdash; Fault Tolerance</div>
         <a href="#ex2-intro" class="sidebar-link">
-            <span class="step-num blue">1</span> Mémoire, RAG et outils
+            <span class="step-num blue">1</span> Memory, RAG and tools
         </a>
         <a href="#ex2-step1" class="sidebar-link">
-            <span class="step-num blue">2</span> Ajouter @Retry
+            <span class="step-num blue">2</span> Add @Retry
         </a>
         <a href="#ex2-step2" class="sidebar-link">
-            <span class="step-num blue">3</span> Ajouter @Timeout et @Fallback
+            <span class="step-num blue">3</span> Add @Timeout and @Fallback
         </a>
         <a href="#ex2-step3" class="sidebar-link">
-            <span class="step-num blue">4</span> Ajouter @CircuitBreaker
+            <span class="step-num blue">4</span> Add @CircuitBreaker
         </a>
         <a href="#ex2-step4" class="sidebar-link">
-            <span class="step-num blue">5</span> Télémétrie
+            <span class="step-num blue">5</span> Telemetry
         </a>
         <a href="#ex2-test" class="sidebar-link">
-            <span class="step-num blue">&#10003;</span> Test et validation
+            <span class="step-num blue">&#10003;</span> Test and Validate
         </a>
     </div>
 
     <div class="sidebar-section">
-        <div class="sidebar-section-title">Exercice 3 &mdash; MCP</div>
+        <div class="sidebar-section-title">Exercise 3 &mdash; MCP</div>
         <a href="#ex3-intro" class="sidebar-link">
-            <span class="step-num green">1</span> Serveur MCP
+            <span class="step-num green">1</span> MCP Server
         </a>
         <a href="#ex3-step1" class="sidebar-link">
-            <span class="step-num green">2</span> Service IA + MCP
+            <span class="step-num green">2</span> AI Service + MCP
         </a>
         <a href="#ex3-step2" class="sidebar-link">
-            <span class="step-num green">3</span> Configuration MCP
+            <span class="step-num green">3</span> MCP Configuration
         </a>
         <a href="#ex3-step3" class="sidebar-link">
-            <span class="step-num green">4</span> Point d'accès REST
+            <span class="step-num green">4</span> REST Endpoint
         </a>
         <a href="#ex3-test" class="sidebar-link">
-            <span class="step-num green">&#10003;</span> Test et validation
+            <span class="step-num green">&#10003;</span> Test and Validate
         </a>
     </div>
 
     <div class="sidebar-section">
-        <div class="sidebar-section-title">Exercice 4 &mdash; Guardrails</div>
+        <div class="sidebar-section-title">Exercise 4 &mdash; Guardrails</div>
         <a href="#ex4-intro" class="sidebar-link">
-            <span class="step-num purple">1</span> Introduction aux guardrails
+            <span class="step-num purple">1</span> Introduction to guardrails
         </a>
         <a href="#ex4-step1" class="sidebar-link">
-            <span class="step-num purple">2</span> Nommer les guardrails
+            <span class="step-num purple">2</span> Name the guardrails
         </a>
         <a href="#ex4-step2" class="sidebar-link">
-            <span class="step-num purple">3</span> Initialiser le détecteur
+            <span class="step-num purple">3</span> Initialize the detector
         </a>
         <a href="#ex4-step3" class="sidebar-link">
-            <span class="step-num purple">4</span> Implémenter validate()
+            <span class="step-num purple">4</span> Implement validate()
         </a>
         <a href="#ex4-step4" class="sidebar-link">
-            <span class="step-num purple">5</span> Câbler @RegisterAIService
+            <span class="step-num purple">5</span> Wire up @RegisterAIService
         </a>
         <a href="#ex4-test" class="sidebar-link">
-            <span class="step-num purple">&#10003;</span> Test et validation
+            <span class="step-num purple">&#10003;</span> Test and Validate
         </a>
     </div>
 
     <div class="sidebar-section">
-        <div class="sidebar-section-title">Exercice 5 &mdash; A2A</div>
+        <div class="sidebar-section-title">Exercise 5 &mdash; A2A</div>
         <a href="#ex5-intro" class="sidebar-link">
-            <span class="step-num red">1</span> Introduction A2A
+            <span class="step-num red">1</span> A2A Introduction
         </a>
         <a href="#ex5-step1" class="sidebar-link">
             <span class="step-num red">2</span> Agent Creative Writer
@@ -828,20 +828,20 @@
             <span class="step-num red">4</span> AgentCard &amp; Executor
         </a>
         <a href="#ex5-step4" class="sidebar-link">
-            <span class="step-num red">5</span> Orchestrateur agentic
+            <span class="step-num red">5</span> Agentic Orchestrator
         </a>
         <a href="#ex5-test" class="sidebar-link">
-            <span class="step-num red">&#10003;</span> Test et validation
+            <span class="step-num red">&#10003;</span> Test and Validate
         </a>
     </div>
 
     <div class="sidebar-section">
         <div class="sidebar-section-title">Conclusion</div>
         <a href="#whats-next" class="sidebar-link">
-            <span class="icon">&#128302;</span> Et après ?
+            <span class="icon">&#128302;</span> What's Next?
         </a>
         <a href="#troubleshooting" class="sidebar-link">
-            <span class="icon">&#128027;</span> Dépannage
+            <span class="icon">&#128027;</span> Troubleshooting
         </a>
     </div>
 </nav>
@@ -855,10 +855,10 @@
 <!-- ============================================================ -->
 <section id="overview" class="section-anchor">
 <div class="hero">
-    <div class="hero-badge">Atelier Devoxx France 2026</div>
+    <div class="hero-badge">Devoxx Belgium 2026 Workshop</div>
     <h1>LangChain4j-<span class="highlight">CDI</span></h1>
     <p class="subtitle">
-        IA générative nativement injectable dans Jakarta&nbsp;EE &mdash; Construisez des agents IA prêts pour la production avec CDI, MicroProfile et LangChain4j sur WildFly.
+        Generative AI natively injectable in Jakarta&nbsp;EE &mdash; Build production-ready AI agents with CDI, MicroProfile and LangChain4j on WildFly.
     </p>
     <div class="speakers">
         <div class="speaker">
@@ -878,41 +878,41 @@
     </div>
 </div>
 
-<h2>Ce que vous allez construire</h2>
+<h2>What you will build</h2>
 
-<p>Dans cet atelier pratique, vous allez progressivement construire cinq applications alimentées par l'IA en utilisant <strong>LangChain4j-CDI</strong>, transformant des interfaces Jakarta EE en agents IA injectables avec une seule annotation.</p>
+<p>In this hands-on workshop, you will progressively build five AI-powered applications using <strong>LangChain4j-CDI</strong>, transforming Jakarta EE interfaces into injectable AI agents with a single annotation.</p>
 
 <div class="card-grid">
     <div class="card">
         <div class="card-icon">&#128172;</div>
-        <h4>Exercice 1 : Agent IA</h4>
-        <p>Créez un skald viking injectable avec <code>@RegisterAIService</code>, des réponses en streaming et de la vision multimodale.</p>
+        <h4>Exercise 1: AI Agent</h4>
+        <p>Create an injectable Viking skald with <code>@RegisterAIService</code>, streaming responses, and multimodal vision.</p>
     </div>
     <div class="card">
         <div class="card-icon">&#128737;</div>
-        <h4>Exercice 2 : Résilience et observabilité</h4>
-        <p>Ajoutez MicroProfile Fault Tolerance (<code>@Retry</code>, <code>@Timeout</code>, <code>@CircuitBreaker</code>) et OpenTelemetry.</p>
+        <h4>Exercise 2: Resilience and observability</h4>
+        <p>Add MicroProfile Fault Tolerance (<code>@Retry</code>, <code>@Timeout</code>, <code>@CircuitBreaker</code>) and OpenTelemetry.</p>
     </div>
     <div class="card">
         <div class="card-icon">&#128268;</div>
-        <h4>Exercice 3 : Intégration MCP</h4>
-        <p>Connectez votre agent IA à des outils externes via le Model Context Protocol (MCP) &mdash; « JDBC pour l'IA ».</p>
+        <h4>Exercise 3: MCP Integration</h4>
+        <p>Connect your AI agent to external tools via the Model Context Protocol (MCP) &mdash; "JDBC for AI".</p>
     </div>
     <div class="card">
         <div class="card-icon">&#128274;</div>
-        <h4>Exercice 4 : Guardrails</h4>
-        <p>Ajoutez des garde-fous sur l'entrée et la sortie de votre skald viking : langue française obligatoire et sans races fantastiques.</p>
+        <h4>Exercise 4: Guardrails</h4>
+        <p>Add input and output guardrails to your Viking skald: mandatory French language and no fantasy races.</p>
     </div>
     <div class="card">
         <div class="card-icon">&#129309;</div>
-        <h4>Exercice 5 : A2A Protocol</h4>
-        <p>Orchestrez plusieurs agents IA via le protocole Agent-to-Agent : un writer, un scorer, et un orchestrateur avec boucle de révision.</p>
+        <h4>Exercise 5: A2A Protocol</h4>
+        <p>Orchestrate multiple AI agents via the Agent-to-Agent protocol: a writer, a scorer, and an orchestrator with a revision loop.</p>
     </div>
 </div>
 
 <div class="callout info">
-    <div class="callout-title">&#128161; Format de l'atelier</div>
-    <p>Chaque exercice dispose d'un module <code>base/</code> (squelette avec TODOs) et d'un module <code>solution/</code> (référence complète). Travaillez dans <code>base/</code> et suivez les étapes. Si vous êtes bloqué, la <code>solution/</code> est toujours là comme filet de sécurité.</p>
+    <div class="callout-title">&#128161; Workshop format</div>
+    <p>Each exercise has a <code>base/</code> module (skeleton with TODOs) and a <code>solution/</code> module (complete reference). Work in <code>base/</code> and follow the steps. If you're stuck, the <code>solution/</code> is always there as a safety net.</p>
 </div>
 </section>
 
@@ -920,99 +920,99 @@
 <!-- REQUIREMENTS                                                  -->
 <!-- ============================================================ -->
 <section id="requirements" class="section-anchor">
-<h2>Prérequis</h2>
+<h2>Prerequisites</h2>
 
-<h3>Logiciels requis</h3>
+<h3>Required Software</h3>
 
 <table>
     <thead>
-        <tr><th>Outil</th><th>Version</th><th>Utilité</th></tr>
+        <tr><th>Tool</th><th>Version</th><th>Purpose</th></tr>
     </thead>
     <tbody>
-        <tr><td><strong>JDK</strong></td><td>21+</td><td>Développement Java</td></tr>
-        <tr><td><strong>Maven</strong></td><td>3.9+</td><td>Outil de build</td></tr>
-        <tr><td><strong>IDE</strong></td><td>Apache NetBeans / IntelliJ IDEA / VS Code</td><td>Éditeur de code</td></tr>
-        <tr><td><strong>curl</strong></td><td>n'importe quelle</td><td>Test d'API</td></tr>
-        <tr><td><strong>Clé API Mistral AI</strong> <em>ou</em> <strong>Ollama</strong></td><td>&mdash;</td><td>Fournisseur LLM &mdash; distant (Mistral AI, gratuit) ou local (Ollama)</td></tr>
-        <tr><td><strong>Docker / Podman</strong></td><td>n'importe quelle</td><td>Stack Grafana LGTM (Exercice 2 uniquement)</td></tr>
+        <tr><td><strong>JDK</strong></td><td>21+</td><td>Java development</td></tr>
+        <tr><td><strong>Maven</strong></td><td>3.9+</td><td>Build tool</td></tr>
+        <tr><td><strong>IDE</strong></td><td>Apache NetBeans / IntelliJ IDEA / VS Code</td><td>Code editor</td></tr>
+        <tr><td><strong>curl</strong></td><td>any</td><td>API testing</td></tr>
+        <tr><td><strong>Mistral AI API Key</strong> <em>or</em> <strong>Ollama</strong></td><td>&mdash;</td><td>LLM provider &mdash; remote (Mistral AI, free) or local (Ollama)</td></tr>
+        <tr><td><strong>Docker / Podman</strong></td><td>any</td><td>Grafana LGTM stack (Exercise 2 only)</td></tr>
     </tbody>
 </table>
 
-<h3>1. Récupérer le code source</h3>
+<h3>1. Get the Source Code</h3>
 
 <pre><code>git clone https://github.com/ehsavoie/langchain4j-cdi-lab-2026.git
 cd langchain4j-cdi-lab-2026/demo-project</code></pre>
 
-<h3>2. Choisir votre fournisseur LLM</h3>
+<h3>2. Choose Your LLM Provider</h3>
 
 <div class="callout info">
-    <div class="callout-title">&#127922; Deux options au choix</div>
-    <p><strong>Option A &mdash; Mistral AI (distant)</strong> : inscrivez-vous gratuitement sur <a href="https://console.mistral.ai/" target="_blank">console.mistral.ai</a> pour obtenir une clé API. Aucune installation locale requise.</p>
-    <p><strong>Option B &mdash; Ollama (local)</strong> : installez <a href="https://ollama.ai" target="_blank">Ollama</a>, puis téléchargez les modèles :</p>
-    <pre><code># Dans un premier terminal (laisser tourner) :
+    <div class="callout-title">&#127922; Two options to choose from</div>
+    <p><strong>Option A &mdash; Mistral AI (remote)</strong>: sign up for free at <a href="https://console.mistral.ai/" target="_blank">console.mistral.ai</a> to get an API key. No local installation required.</p>
+    <p><strong>Option B &mdash; Ollama (local)</strong>: install <a href="https://ollama.ai" target="_blank">Ollama</a>, then download the models:</p>
+    <pre><code># In a first terminal (leave running):
 ollama serve
 
-# Dans un second terminal :
-ollama pull ministral-3:3b   # exercices 1, 2, 3, 4
-ollama pull qwen2.5:7b       # exercice 5 (A2A — toujours requis)</code></pre>
-    <p>Ollama doit rester actif sur <code>http://localhost:11434</code> pendant tout l'atelier.</p>
+# In a second terminal:
+ollama pull ministral-3:3b   # exercises 1, 2, 3, 4
+ollama pull qwen2.5:7b       # exercise 5 (A2A — always required)</code></pre>
+    <p>Ollama must remain active on <code>http://localhost:11434</code> throughout the workshop.</p>
 </div>
 
 <div class="callout warning">
-    <div class="callout-title">&#9881; Comment configurer le fournisseur dans chaque exercice</div>
-    <p>Chaque module contient un fichier <code>microprofile-config.properties</code> structuré ainsi :</p>
-    <pre><code># ---- Option A : Mistral AI (distant) ----
+    <div class="callout-title">&#9881; How to configure the provider in each exercise</div>
+    <p>Each module contains a <code>microprofile-config.properties</code> file structured as follows:</p>
+    <pre><code># ---- Option A: Mistral AI (remote) ----
 dev.langchain4j.cdi.plugin.my-model.class=...MistralAiChatModel
 dev.langchain4j.cdi.plugin.my-model.config.api-key=${MISTRAL_API_KEY}
 dev.langchain4j.cdi.plugin.my-model.config.model-name=mistral-small-latest
 
-# ---- Option B : Ollama (local) ----
+# ---- Option B: Ollama (local) ----
 # dev.langchain4j.cdi.plugin.my-model.class=...OllamaChatModel
 # dev.langchain4j.cdi.plugin.my-model.config.base-url=http://localhost:11434
 # dev.langchain4j.cdi.plugin.my-model.config.model-name=ministral-3:3b
 
 dev.langchain4j.cdi.plugin.my-model.config.temperature=0.9
 dev.langchain4j.cdi.plugin.my-model.config.log-requests=true</code></pre>
-    <p><strong>Par défaut, l'Option A (Mistral AI) est active.</strong> Pour passer à Ollama :</p>
+    <p><strong>By default, Option A (Mistral AI) is active.</strong> To switch to Ollama:</p>
     <ol>
-        <li><strong>Commentez</strong> les 3 lignes de l'Option A (ajoutez <code>#</code> devant)</li>
-        <li><strong>Décommentez</strong> les 3 lignes de l'Option B (retirez les <code>#</code>)</li>
+        <li><strong>Comment out</strong> the 3 lines of Option A (add <code>#</code> in front)</li>
+        <li><strong>Uncomment</strong> the 3 lines of Option B (remove the <code>#</code>)</li>
     </ol>
-    <p>Les propriétés communes (<code>temperature</code>, <code>log-requests</code>, etc.) sont en dessous et <strong>restent inchangées</strong> &mdash; elles s'appliquent quel que soit le fournisseur choisi.</p>
+    <p>Common properties (<code>temperature</code>, <code>log-requests</code>, etc.) are below and <strong>remain unchanged</strong> &mdash; they apply regardless of the chosen provider.</p>
 </div>
 
-<h4>Option A : Configurer Mistral AI (distant)</h4>
+<h4>Option A: Configure Mistral AI (remote)</h4>
 
-<p>Inscrivez-vous sur <a href="https://console.mistral.ai/" target="_blank">console.mistral.ai</a> et suivez ces étapes pour obtenir une clé API gratuite :</p>
+<p>Sign up at <a href="https://console.mistral.ai/" target="_blank">console.mistral.ai</a> and follow these steps to get a free API key:</p>
 
-<h4>Étape 1 : Accéder aux clés API</h4>
-<p>Depuis la page d'accueil de Mistral AI Studio, cliquez sur l'icône de votre profil (coin supérieur droit), puis sélectionnez <strong>API Keys</strong>.</p>
+<h4>Step 1: Access API Keys</h4>
+<p>From the Mistral AI Studio home page, click on your profile icon (top right corner), then select <strong>API Keys</strong>.</p>
 <img src="mistral_screen_shots/Mistral001.png" alt="Mistral AI Studio - Access API Keys from profile menu" style="max-width: 100%; border: 1px solid var(--border); border-radius: 8px; margin: 1rem 0;">
 
-<h4>Étape 2 : Choisir un forfait</h4>
-<p>Sur la page API Keys, vous verrez un avertissement : <em>"No plan is currently active on this organization, the API keys will not be active."</em> Cliquez sur <strong>Choose a plan</strong> pour activer vos clés.</p>
+<h4>Step 2: Choose a Plan</h4>
+<p>On the API Keys page, you will see a warning: <em>"No plan is currently active on this organization, the API keys will not be active."</em> Click <strong>Choose a plan</strong> to activate your keys.</p>
 <img src="mistral_screen_shots/Mistral002.png" alt="Mistral AI - API Keys page with plan warning" style="max-width: 100%; border: 1px solid var(--border); border-radius: 8px; margin: 1rem 0;">
 
 <div class="callout warning">
     <div class="callout-title">&#9888;&#65039; Important</div>
-    <p>Sans forfait actif, vos clés API seront créées mais <strong>ne fonctionneront pas</strong>. Vous obtiendrez une erreur <code>Unauthorized</code> lors de l'appel de l'API.</p>
+    <p>Without an active plan, your API keys will be created but <strong>will not work</strong>. You will get an <code>Unauthorized</code> error when calling the API.</p>
 </div>
 
-<h4>Étape 3 : Sélectionner le forfait gratuit "Experiment"</h4>
-<p>Choisissez le forfait <strong>Experiment</strong> (côté gauche) &mdash; il est complètement <strong>gratuit</strong> et vous donne accès à tous les modèles d'IA de pointe. Cliquez sur <strong>"Experiment for free"</strong>.</p>
+<h4>Step 3: Select the Free "Experiment" Plan</h4>
+<p>Choose the <strong>Experiment</strong> plan (left side) &mdash; it is completely <strong>free</strong> and gives you access to all cutting-edge AI models. Click <strong>"Experiment for free"</strong>.</p>
 <img src="mistral_screen_shots/Mistral003.png" alt="Mistral AI - Choose the free Experiment plan" style="max-width: 100%; border: 1px solid var(--border); border-radius: 8px; margin: 1rem 0;">
 
-<h4>Étape 4 : Accepter les conditions et s'abonner</h4>
-<p>Cochez la case pour accepter les conditions d'utilisation et la politique de confidentialité, puis cliquez sur <strong>Subscribe</strong>.</p>
+<h4>Step 4: Accept the Terms and Subscribe</h4>
+<p>Check the box to accept the terms of use and privacy policy, then click <strong>Subscribe</strong>.</p>
 <img src="mistral_screen_shots/Mistral004.png" alt="Mistral AI - Sign up to Experiment plan" style="max-width: 100%; border: 1px solid var(--border); border-radius: 8px; margin: 1rem 0;">
 
-<p>Il vous sera ensuite demandé de fournir votre <strong>numéro de téléphone</strong> pour recevoir un <strong>code d'activation par SMS</strong>. Ceci est requis pour activer le forfait gratuit Experiment.</p>
+<p>You will then be asked to provide your <strong>phone number</strong> to receive an <strong>activation code via SMS</strong>. This is required to activate the free Experiment plan.</p>
 
-<h4>Étape 5 : Créer et exporter votre clé API</h4>
-<p>Une fois votre forfait activé, retournez sur la page API Keys et cliquez sur <strong>"Create new key"</strong>. Copiez la clé immédiatement &mdash; vous ne pourrez plus la revoir.</p>
+<h4>Step 5: Create and Export Your API Key</h4>
+<p>Once your plan is activated, go back to the API Keys page and click <strong>"Create new key"</strong>. Copy the key immediately &mdash; you will not be able to see it again.</p>
 <img src="mistral_screen_shots/Mistral005.png" alt="Mistral AI - API key successfully created" style="max-width: 100%; border: 1px solid var(--border); border-radius: 8px; margin: 1rem 0;">
 
-<p>Puis exportez-la dans votre terminal :</p>
+<p>Then export it in your terminal:</p>
 
 <pre><code># Linux / macOS
 export MISTRAL_API_KEY=your-api-key-here
@@ -1021,66 +1021,66 @@ export MISTRAL_API_KEY=your-api-key-here
 $env:MISTRAL_API_KEY="your-api-key-here"</code></pre>
 
 <div class="callout tip">
-    <div class="callout-title">&#128161; Option B : Ollama local</div>
-    <p>Si vous avez choisi Ollama, <strong>ignorez toute la section Mistral AI ci-dessus</strong>. Pas besoin de clé API &mdash; il suffit de commenter/décommenter les blocs dans <code>microprofile-config.properties</code> comme expliqué plus haut.</p>
+    <div class="callout-title">&#128161; Option B: Local Ollama</div>
+    <p>If you chose Ollama, <strong>skip the entire Mistral AI section above</strong>. No API key needed &mdash; just comment/uncomment the blocks in <code>microprofile-config.properties</code> as explained above.</p>
 </div>
 
-<h3>3. WildFly (automatique)</h3>
+<h3>3. WildFly (automatic)</h3>
 
-<p>WildFly 39 est automatiquement téléchargé et provisionné par le plugin Maven. Aucune installation manuelle nécessaire :</p>
+<p>WildFly 39 is automatically downloaded and provisioned by the Maven plugin. No manual installation needed:</p>
 
-<pre><code># Compiler, provisionner WildFly et déployer l'application
+<pre><code># Build, provision WildFly and deploy the application
 cd demo-1-ai-agent/solution
 mvn clean install
 
-# Démarrer le serveur
+# Start the server
 ./target/server/bin/standalone.sh          # Linux / macOS
 target\server\bin\standalone.bat           # Windows</code></pre>
 
-<p><code>mvn clean install</code> provisionne WildFly et déploie l'application dans <code>target/server/</code>. Lancez ensuite le serveur avec le script approprié à votre système.</p>
+<p><code>mvn clean install</code> provisions WildFly and deploys the application in <code>target/server/</code>. Then start the server with the appropriate script for your system.</p>
 
-<h3>3bis. Configurer le fournisseur LLM dans la solution</h3>
+<h3>3b. Configure the LLM Provider in the Solution</h3>
 
-<p>Avant de vérifier votre installation, assurez-vous que le fichier <code>demo-1-ai-agent/solution/src/main/resources/META-INF/microprofile-config.properties</code> est configuré pour votre fournisseur :</p>
+<p>Before verifying your setup, make sure the file <code>demo-1-ai-agent/solution/src/main/resources/META-INF/microprofile-config.properties</code> is configured for your provider:</p>
 
 <ul>
-    <li><strong>Option A &mdash; Mistral AI (distant)</strong> : c'est la configuration par défaut. Vérifiez simplement que la variable <code>MISTRAL_API_KEY</code> est bien exportée dans votre terminal.</li>
-    <li><strong>Option B &mdash; Ollama (local)</strong> : pour <strong>chaque bloc</strong> (my-model, my-streaming-model, vision-model), commentez les 3 lignes de l'Option A et décommentez les 3 lignes de l'Option B.</li>
+    <li><strong>Option A &mdash; Mistral AI (remote)</strong>: this is the default configuration. Simply verify that the <code>MISTRAL_API_KEY</code> variable is exported in your terminal.</li>
+    <li><strong>Option B &mdash; Ollama (local)</strong>: for <strong>each block</strong> (my-model, my-streaming-model, vision-model), comment out the 3 lines of Option A and uncomment the 3 lines of Option B.</li>
 </ul>
 
-<pre><code># Exemple pour my-model — Option B : Ollama
-# (commentez les 3 lignes Mistral AI ci-dessus, puis décommentez celles-ci)
+<pre><code># Example for my-model — Option B: Ollama
+# (comment out the 3 Mistral AI lines above, then uncomment these)
 dev.langchain4j.cdi.plugin.my-model.class=dev.langchain4j.model.ollama.OllamaChatModel
 dev.langchain4j.cdi.plugin.my-model.config.base-url=http://localhost:11434
 dev.langchain4j.cdi.plugin.my-model.config.model-name=ministral-3:3b</code></pre>
 
 <div class="callout warning">
-    <div class="callout-title">&#9888; Attention</div>
-    <p>Le fichier contient <strong>3 modèles</strong> (my-model, my-streaming-model, vision-model). Pensez à basculer <strong>les trois</strong> si vous utilisez Ollama.</p>
+    <div class="callout-title">&#9888; Warning</div>
+    <p>The file contains <strong>3 models</strong> (my-model, my-streaming-model, vision-model). Remember to switch <strong>all three</strong> if you are using Ollama.</p>
 </div>
 
-<h3>4. Vérifier votre installation</h3>
+<h3>4. Verify Your Setup</h3>
 
-<pre><code># Compiler tous les modules pour télécharger les dépendances
+<pre><code># Build all modules to download dependencies
 cd demo-project
 mvn clean install -DskipTests
 
-# Test rapide de vérification
+# Quick verification test
 cd demo-1-ai-agent/solution
 mvn clean install
 ./target/server/bin/standalone.sh          # Linux / macOS
 target\server\bin\standalone.bat           # Windows
 
-# Dans un autre terminal :
+# In another terminal:
 curl -X POST -H "Content-Type: text/plain" \
   -d "Sing me a heroic song" \
   http://localhost:8080/demo-1/api/chat</code></pre>
 
-<p>Vous pouvez aussi tester directement dans votre navigateur en ouvrant <a href="http://localhost:8080/demo-1" target="_blank">http://localhost:8080/demo-1</a> &mdash; l'interface web vous permet de discuter avec le skald viking.</p>
+<p>You can also test directly in your browser by opening <a href="http://localhost:8080/demo-1" target="_blank">http://localhost:8080/demo-1</a> &mdash; the web interface lets you chat with the Viking skald.</p>
 
 <div class="callout success">
-    <div class="callout-title">&#10003; Prêt !</div>
-    <p>Si vous obtenez une réponse du skald viking IA (via curl ou via le navigateur), votre environnement est correctement configuré. Arrêtez le serveur (<kbd>Ctrl+C</kbd>) et passez aux exercices.</p>
+    <div class="callout-title">&#10003; Ready!</div>
+    <p>If you get a response from the AI Viking skald (via curl or via the browser), your environment is correctly configured. Stop the server (<kbd>Ctrl+C</kbd>) and move on to the exercises.</p>
 </div>
 </section>
 
@@ -1088,40 +1088,40 @@ curl -X POST -H "Content-Type: text/plain" \
 <!-- ARCHITECTURE                                                  -->
 <!-- ============================================================ -->
 <section id="architecture" class="section-anchor">
-<h2>Vue d'ensemble de l'architecture</h2>
+<h2>Architecture Overview</h2>
 
-<p>LangChain4j-CDI est une extension CDI qui fait le pont entre <strong>LangChain4j</strong> (le framework IA Java) et les serveurs <strong>Jakarta EE / MicroProfile</strong>. Elle transforme des interfaces annotées en agents IA injectables.</p>
+<p>LangChain4j-CDI is a CDI extension that bridges <strong>LangChain4j</strong> (the Java AI framework) and <strong>Jakarta EE / MicroProfile</strong> servers. It transforms annotated interfaces into injectable AI agents.</p>
 
-<h3>Comment ça fonctionne</h3>
+<h3>How it works</h3>
 
 <div class="timeline">
     <div class="timeline-item">
         <strong>1. Scan</strong>
-        <p>L'extension CDI scanne les interfaces <code>@RegisterAIService</code> au démarrage</p>
+        <p>The CDI extension scans <code>@RegisterAIService</code> interfaces at startup</p>
     </div>
     <div class="timeline-item blue">
-        <strong>2. Lire les attributs</strong>
-        <p>Pour chaque interface : <code>chatModelName</code>, <code>tools</code>, <code>chatMemoryProviderName</code>, <code>contentRetrieverName</code></p>
+        <strong>2. Read attributes</strong>
+        <p>For each interface: <code>chatModelName</code>, <code>tools</code>, <code>chatMemoryProviderName</code>, <code>contentRetrieverName</code></p>
     </div>
     <div class="timeline-item green">
-        <strong>3. Créer un bean synthétique</strong>
-        <p>Un proxy LangChain4j est enveloppé dans un bean CDI géré</p>
+        <strong>3. Create a synthetic bean</strong>
+        <p>A LangChain4j proxy is wrapped in a managed CDI bean</p>
     </div>
     <div class="timeline-item purple">
-        <strong>4. Résoudre les composants via SPI</strong>
-        <p>Le SPI <code>LLMConfig</code> lit depuis MicroProfile Config : <code>dev.langchain4j.cdi.plugin.&lt;name&gt;.class=...</code></p>
+        <strong>4. Resolve components via SPI</strong>
+        <p>The <code>LLMConfig</code> SPI reads from MicroProfile Config: <code>dev.langchain4j.cdi.plugin.&lt;name&gt;.class=...</code></p>
     </div>
     <div class="timeline-item">
-        <strong>5. Injecter !</strong>
-        <p><code>@Inject Assistant assistant;</code> &mdash; ça fonctionne tout simplement</p>
+        <strong>5. Inject!</strong>
+        <p><code>@Inject Assistant assistant;</code> &mdash; it just works</p>
     </div>
 </div>
 
-<h3>L'avant / après</h3>
+<h3>Before / After</h3>
 
 <div class="compare-grid">
     <div class="compare-box">
-        <h4 style="color: var(--accent-red);">Sans CDI (verbeux)</h4>
+        <h4 style="color: var(--accent-red);">Without CDI (verbose)</h4>
         <pre><code>ChatModel model =
   MistralAiChatModel.builder()
     .apiKey(System.getenv("MISTRAL_API_KEY"))
@@ -1142,7 +1142,7 @@ Assistant assistant =
     .build();</code></pre>
     </div>
     <div class="compare-box">
-        <h4 style="color: var(--accent-green);">Avec CDI (propre)</h4>
+        <h4 style="color: var(--accent-green);">With CDI (clean)</h4>
         <pre><code>@RegisterAIService(
   chatModelName = "my-model",
   tools = VikingTools.class)
@@ -1162,11 +1162,11 @@ Assistant assistant;</code></pre>
 
 <h3 id="spring-ai-vs-lc4j" class="section-anchor">LangChain4j-CDI vs Spring AI</h3>
 
-<p>Si vous venez du monde Spring, vous connaissez peut-être <strong>Spring AI</strong>. Les deux frameworks offrent des capacités similaires — voici comment ils se comparent en termes de style d'API :</p>
+<p>If you come from the Spring world, you may be familiar with <strong>Spring AI</strong>. Both frameworks offer similar capabilities — here is how they compare in terms of API style:</p>
 
 <div class="callout info">
-    <div class="callout-title">&#9874; Même puissance. ADN différent.</div>
-    <p>Spring AI est excellent dans son écosystème. LangChain4j-CDI fait le même travail avec l'idiome Jakarta EE : déclaratif, injectable, portable.</p>
+    <div class="callout-title">&#9874; Same power. Different DNA.</div>
+    <p>Spring AI is excellent in its ecosystem. LangChain4j-CDI does the same job with the Jakarta EE idiom: declarative, injectable, portable.</p>
 </div>
 
 <div class="compare-grid">
@@ -1201,7 +1201,7 @@ public class AssistantService {
             .call().content();
     }
 }</code></pre>
-        <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.5rem;">~25 lignes · 2 classes · 1 builder chain</p>
+        <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.5rem;">~25 lines · 2 classes · 1 builder chain</p>
     </div>
     <div class="compare-box" style="border-color: var(--accent-blue);">
         <h4 style="color: var(--accent-blue);">◆ LangChain4j-CDI / Jakarta EE</h4>
@@ -1223,19 +1223,19 @@ public interface Assistant {
 @Inject
 Assistant assistant;
 assistant.chat("yann", "Bonjour !");</code></pre>
-        <p style="font-size: 0.8rem; color: var(--accent-green); margin-top: 0.5rem;">~10 lignes · 1 interface · 0 passe-partout</p>
+        <p style="font-size: 0.8rem; color: var(--accent-green); margin-top: 0.5rem;">~10 lines · 1 interface · 0 boilerplate</p>
     </div>
 </div>
 
-<p>Les deux approches sont valides. La différence : avec LangChain4j-CDI, il n'y a pas de code de configuration à écrire. CDI découvre l'interface, crée le bean synthétique, résout les dépendances — tout en convention over configuration.</p>
+<p>Both approaches are valid. The difference: with LangChain4j-CDI, there is no configuration code to write. CDI discovers the interface, creates the synthetic bean, resolves dependencies — all convention over configuration.</p>
 
-<h3>Double support d'extension CDI</h3>
+<h3>Dual CDI Extension Support</h3>
 
-<p>LangChain4j-CDI fournit <strong>les deux</strong> types d'extensions, donc ça fonctionne sur <strong>n'importe quel</strong> serveur CDI :</p>
+<p>LangChain4j-CDI provides <strong>both</strong> types of extensions, so it works on <strong>any</strong> CDI server:</p>
 
 <table>
     <thead>
-        <tr><th>Type d'extension</th><th>Traitement</th><th>Serveurs</th></tr>
+        <tr><th>Extension type</th><th>Processing</th><th>Servers</th></tr>
     </thead>
     <tbody>
         <tr><td><strong>Portable Extension</strong></td><td>Runtime</td><td>WildFly, Payara, GlassFish, Liberty</td></tr>
@@ -1243,7 +1243,7 @@ assistant.chat("yann", "Bonjour !");</code></pre>
     </tbody>
 </table>
 
-<h3>Structure du projet</h3>
+<h3>Project Structure</h3>
 
 <div class="file-tree">
 <span class="dir">demo-project/</span><br>
@@ -1255,11 +1255,11 @@ assistant.chat("yann", "Bonjour !");</code></pre>
 &#9474;&nbsp;&nbsp; &#9500;&#9472;&#9472; <span class="highlight">base/</span><br>
 &#9474;&nbsp;&nbsp; &#9492;&#9472;&#9472; <span class="file">solution/</span><br>
 &#9500;&#9472;&#9472; <span class="dir">demo-3-mcp/</span> <span class="comment">&larr; MCP Integration</span><br>
-&#9474;&nbsp;&nbsp; &#9500;&#9472;&#9472; <span class="dir">mcp-server/</span> <span class="comment">&larr; Serveur MCP standalone (Helidon 4)</span><br>
+&#9474;&nbsp;&nbsp; &#9500;&#9472;&#9472; <span class="dir">mcp-server/</span> <span class="comment">&larr; Standalone MCP Server (Helidon 4)</span><br>
 &#9474;&nbsp;&nbsp; &#9500;&#9472;&#9472; <span class="highlight">base/</span><br>
 &#9474;&nbsp;&nbsp; &#9492;&#9472;&#9472; <span class="file">solution/</span><br>
 &#9492;&#9472;&#9472; <span class="dir">demo-4-guardrails/</span> <span class="comment">&larr; Input &amp; Output Guardrails</span><br>
-&nbsp;&nbsp;&nbsp; &#9500;&#9472;&#9472; <span class="highlight">base/</span> <span class="comment">&larr; Squelette avec TODOs (votre espace de travail)</span><br>
+&nbsp;&nbsp;&nbsp; &#9500;&#9472;&#9472; <span class="highlight">base/</span> <span class="comment">&larr; Skeleton with TODOs (your workspace)</span><br>
 &nbsp;&nbsp;&nbsp; &#9492;&#9472;&#9472; <span class="file">solution/</span>
 </div>
 </section>
@@ -1268,23 +1268,23 @@ assistant.chat("yann", "Bonjour !");</code></pre>
 <!-- INTRODUCTION SLIDES                                           -->
 <!-- ============================================================ -->
 <section id="introduction-slides" class="section-anchor">
-<h2>Diapositives d'introduction</h2>
+<h2>Introduction Slides</h2>
 
-<p>Présentation du contexte, des intervenants et du programme de l'atelier.</p>
+<p>Presentation of the context, speakers, and workshop program.</p>
 
 <button class="open-slides-btn" onclick="document.getElementById('slides-modal-overlay').classList.add('open')">
-    &#127916; Ouvrir les diapositives
+    &#127916; Open slides
 </button>
 
 <p class="small" style="margin-top: 0.75rem; color: var(--text-muted);">
-    Dans la présentation : <kbd>→</kbd> slide suivant · <kbd>S</kbd> notes · <kbd>O</kbd> vue d'ensemble · <kbd>Échap</kbd> fermer le plein écran
+    In the presentation: <kbd>→</kbd> next slide · <kbd>S</kbd> notes · <kbd>O</kbd> overview · <kbd>Esc</kbd> close full screen
 </p>
 </section>
 
 <!-- Slides full-screen modal -->
 <div id="slides-modal-overlay" class="slides-modal-overlay" onclick="if(event.target===this)this.classList.remove('open')">
     <div class="slides-modal">
-        <button class="slides-modal-close" onclick="document.getElementById('slides-modal-overlay').classList.remove('open')">✕ Fermer</button>
+        <button class="slides-modal-close" onclick="document.getElementById('slides-modal-overlay').classList.remove('open')">✕ Close</button>
         <iframe src="../introduction/index.html" allowfullscreen></iframe>
     </div>
 </div>
@@ -1293,28 +1293,28 @@ assistant.chat("yann", "Bonjour !");</code></pre>
 <!-- EXERCISE 1: AI AGENT                                         -->
 <!-- ============================================================ -->
 <section id="ex1-intro" class="section-anchor">
-<h2>Exercice 1 : Agent IA injectable</h2>
+<h2>Exercise 1: Injectable AI Agent</h2>
 
-<p><strong>Message clé</strong> : « De 15 lignes de code passe-partout à 1 annotation + 1 propriété de configuration »</p>
+<p><strong>Key message</strong>: "From 15 lines of boilerplate code to 1 annotation + 1 configuration property"</p>
 
 <div class="callout info">
-    <div class="callout-title">&#128204; Objectif</div>
-    <p>Créez un chatbot IA simple en utilisant <code>@RegisterAIService</code>, injectez-le dans un point d'accès JAX-RS et testez-le. Ensuite, ajoutez des capacités de streaming et de vision multimodale.</p>
+    <div class="callout-title">&#128204; Goal</div>
+    <p>Create a simple AI chatbot using <code>@RegisterAIService</code>, inject it into a JAX-RS endpoint and test it. Then add streaming and multimodal vision capabilities.</p>
 </div>
 
 <pre><code>cd demo-project/demo-1-ai-agent/base
-# Ouvrez ce répertoire dans votre IDE</code></pre>
+# Open this directory in your IDE</code></pre>
 
-<h3>Fichiers clés</h3>
+<h3>Key Files</h3>
 
 <table>
-    <thead><tr><th>Fichier</th><th>Utilité</th></tr></thead>
+    <thead><tr><th>File</th><th>Purpose</th></tr></thead>
     <tbody>
-        <tr><td><code>ChatAssistant.java</code></td><td>Interface du service IA (votre tâche principale)</td></tr>
-        <tr><td><code>ChatAssistantStreaming.java</code></td><td>Service IA en streaming</td></tr>
-        <tr><td><code>ChatResource.java</code></td><td>Point d'accès REST JAX-RS</td></tr>
-        <tr><td><code>ImageAnalyzerServlet.java</code></td><td>Servlet de vision multimodale</td></tr>
-        <tr><td><code>microprofile-config.properties</code></td><td>Configuration LLM</td></tr>
+        <tr><td><code>ChatAssistant.java</code></td><td>AI service interface (your main task)</td></tr>
+        <tr><td><code>ChatAssistantStreaming.java</code></td><td>Streaming AI service</td></tr>
+        <tr><td><code>ChatResource.java</code></td><td>JAX-RS REST endpoint</td></tr>
+        <tr><td><code>ImageAnalyzerServlet.java</code></td><td>Multimodal vision servlet</td></tr>
+        <tr><td><code>microprofile-config.properties</code></td><td>LLM configuration</td></tr>
     </tbody>
 </table>
 </section>
@@ -1324,35 +1324,35 @@ assistant.chat("yann", "Bonjour !");</code></pre>
 <div class="step-box">
     <div class="step-header">
         <span class="step-number">1</span>
-        <span class="step-title">Créer l'interface du service IA</span>
+        <span class="step-title">Create the AI service interface</span>
     </div>
-    <p>Ouvrez <code>ChatAssistant.java</code>. C'est une interface Java simple avec deux TODOs. Votre tâche : la transformer en agent IA injectable.</p>
+    <p>Open <code>ChatAssistant.java</code>. It is a simple Java interface with two TODOs. Your task: transform it into an injectable AI agent.</p>
 
-    <h4>TODO 1 — Décommenter l'import</h4>
+    <h4>TODO 1 — Uncomment the import</h4>
     <pre><code>import dev.langchain4j.cdi.spi.RegisterAIService;</code></pre>
 
-    <h4>TODO 2 — Ajouter @RegisterAIService sur l'interface</h4>
+    <h4>TODO 2 — Add @RegisterAIService on the interface</h4>
     <pre><code>@SuppressWarnings("CdiManagedBeanInconsistencyInspection")
 @RegisterAIService(chatModelName = "my-model")
 public interface ChatAssistant {
 
     @SystemMessage("""
-        Tu es un skald viking qui raconte des blagues et des histoires drôles dans la grande salle.
-        Tes blagues portent sur les guerriers maladroits, les raids qui tournent mal,
-        les festins trop arrosés, les dieux nordiques et leurs facéties.
-        Tes blagues sont courtes, percutantes et font rire tout le monde.
-        Tu peux aussi raconter des anecdotes humoristiques sur la vie des vikings.
+        You are a Viking skald who tells jokes and funny stories in the great hall.
+        Your jokes are about clumsy warriors, raids gone wrong,
+        feasts with too much mead, Norse gods and their antics.
+        Your jokes are short, punchy, and make everyone laugh.
+        You can also tell humorous anecdotes about Viking life.
         """)
     String chat(@UserMessage String userMessage);
 }</code></pre>
 
     <div class="callout tip">
-        <div class="callout-title">&#128161; Ce qui se passe</div>
+        <div class="callout-title">&#128161; What happens</div>
         <ul>
-            <li><code>@RegisterAIService</code> indique à l'extension CDI de créer un bean injectable pour cette interface</li>
-            <li><code>chatModelName = "my-model"</code> fait référence à la configuration du modèle dans <code>microprofile-config.properties</code></li>
-            <li><code>@SystemMessage</code> définit la personnalité et le comportement de l'IA</li>
-            <li><code>@UserMessage</code> marque le paramètre comme entrée utilisateur</li>
+            <li><code>@RegisterAIService</code> tells the CDI extension to create an injectable bean for this interface</li>
+            <li><code>chatModelName = "my-model"</code> refers to the model configuration in <code>microprofile-config.properties</code></li>
+            <li><code>@SystemMessage</code> defines the AI's personality and behavior</li>
+            <li><code>@UserMessage</code> marks the parameter as user input</li>
         </ul>
     </div>
 </div>
@@ -1363,18 +1363,18 @@ public interface ChatAssistant {
 <div class="step-box">
     <div class="step-header">
         <span class="step-number">2</span>
-        <span class="step-title">Câbler le point d'accès REST</span>
+        <span class="step-title">Wire up the REST Endpoint</span>
     </div>
-    <p>Ouvrez <code>ChatResource.java</code>. Il contient une méthode <code>@PostConstruct init()</code> qui instancie manuellement les modèles et les services IA — c'est exactement ce que CDI remplace. Votre tâche : supprimer ce boilerplate et le remplacer par de l'injection.</p>
+    <p>Open <code>ChatResource.java</code>. It contains a <code>@PostConstruct init()</code> method that manually instantiates models and AI services — this is exactly what CDI replaces. Your task: remove this boilerplate and replace it with injection.</p>
 
-    <h4>TODO 1 — Supprimer les 4 imports inutiles en haut du fichier</h4>
-    <pre><code>// Supprimer ces 4 imports :
+    <h4>TODO 1 — Remove the 4 unnecessary imports at the top of the file</h4>
+    <pre><code>// Remove these 4 imports:
 import dev.langchain4j.model.mistralai.MistralAiChatModel;
 import dev.langchain4j.model.mistralai.MistralAiStreamingChatModel;
 import dev.langchain4j.service.AiServices;
 import jakarta.annotation.PostConstruct;</code></pre>
 
-    <h4>TODO 2 — Décommenter l'import CDI et remplacer les champs + @PostConstruct</h4>
+    <h4>TODO 2 — Uncomment the CDI import and replace the fields + @PostConstruct</h4>
     <pre><code>import jakarta.inject.Inject;
 
 @Path("/chat")
@@ -1387,7 +1387,7 @@ public class ChatResource {
     @Inject
     ChatAssistantStreaming streamingAssistant;
 
-    // Supprimer toute la méthode @PostConstruct init() ci-dessous
+    // Remove the entire @PostConstruct init() method below
 
     @POST
     @Consumes(MediaType.TEXT_PLAIN)
@@ -1396,12 +1396,12 @@ public class ChatResource {
         return assistant.chat(message);
     }
 
-    // Le point d'accès /stream est déjà implémenté, rien à modifier ici.
+    // The /stream endpoint is already implemented, nothing to change here.
 }</code></pre>
 
     <div class="callout success">
-        <div class="callout-title">&#10003; Point clé</div>
-        <p>Le code métier n'a <strong>aucune dépendance sur LangChain4j</strong>. Le seul import est votre propre interface. Changer de framework IA demain ? Changez l'implémentation, pas le code métier.</p>
+        <div class="callout-title">&#10003; Key point</div>
+        <p>The business code has <strong>no dependency on LangChain4j</strong>. The only import is your own interface. Switching AI framework tomorrow? Change the implementation, not the business code.</p>
     </div>
 </div>
 </section>
@@ -1411,17 +1411,17 @@ public class ChatResource {
 <div class="step-box">
     <div class="step-header">
         <span class="step-number">3</span>
-        <span class="step-title">Configurer le modèle</span>
+        <span class="step-title">Configure the model</span>
     </div>
-    <p>Ouvrez <code>src/main/resources/META-INF/microprofile-config.properties</code>. La configuration est déjà prête &mdash; vérifiez simplement que le bon fournisseur est actif.</p>
+    <p>Open <code>src/main/resources/META-INF/microprofile-config.properties</code>. The configuration is already ready &mdash; just verify that the right provider is active.</p>
 
-    <p>Par défaut, <strong>l'Option A (Mistral AI) est déjà décommentée</strong> :</p>
-    <pre><code># ---- Option A : Mistral AI (distant) ---- [ACTIVE PAR DÉFAUT]
+    <p>By default, <strong>Option A (Mistral AI) is already uncommented</strong>:</p>
+    <pre><code># ---- Option A: Mistral AI (remote) ---- [ACTIVE BY DEFAULT]
 dev.langchain4j.cdi.plugin.my-model.class=dev.langchain4j.model.mistralai.MistralAiChatModel
 dev.langchain4j.cdi.plugin.my-model.config.api-key=${MISTRAL_API_KEY}
 dev.langchain4j.cdi.plugin.my-model.config.model-name=mistral-small-latest
 
-# ---- Option B : Ollama (local) ---- [commenté par défaut]
+# ---- Option B: Ollama (local) ---- [commented by default]
 #dev.langchain4j.cdi.plugin.my-model.class=dev.langchain4j.model.ollama.OllamaChatModel
 #dev.langchain4j.cdi.plugin.my-model.config.base-url=http://localhost:11434
 #dev.langchain4j.cdi.plugin.my-model.config.model-name=ministral-3:3b
@@ -1430,22 +1430,22 @@ dev.langchain4j.cdi.plugin.my-model.config.temperature=0.9
 dev.langchain4j.cdi.plugin.my-model.config.log-requests=true</code></pre>
 
     <div class="callout tip">
-        <div class="callout-title">🏠 Ollama local</div>
-        <p>Dans <code>microprofile-config.properties</code>, commentez les 3 lignes de l'<strong>Option A</strong> et décommentez les 3 lignes de l'<strong>Option B</strong>. Les propriétés communes (<code>temperature</code>, <code>log-requests</code>...) restent inchangées.</p>
+        <div class="callout-title">🏠 Local Ollama</div>
+        <p>In <code>microprofile-config.properties</code>, comment out the 3 lines of <strong>Option A</strong> and uncomment the 3 lines of <strong>Option B</strong>. Common properties (<code>temperature</code>, <code>log-requests</code>...) remain unchanged.</p>
     </div>
 
     <div class="callout warning">
-        <div class="callout-title">&#9888; Critique : le préfixe .config.</div>
-        <p>Les propriétés du builder <strong>doivent</strong> utiliser le préfixe <code>.config.</code> : <code>dev.langchain4j.cdi.plugin.&lt;name&gt;.config.&lt;prop&gt;=value</code>. Sans <code>.config.</code>, la propriété est <strong>ignorée silencieusement</strong>.</p>
+        <div class="callout-title">&#9888; Critical: the .config. prefix</div>
+        <p>Builder properties <strong>must</strong> use the <code>.config.</code> prefix: <code>dev.langchain4j.cdi.plugin.&lt;name&gt;.config.&lt;prop&gt;=value</code>. Without <code>.config.</code>, the property is <strong>silently ignored</strong>.</p>
     </div>
 
-    <h4>Compiler et démarrer</h4>
+    <h4>Build and Start</h4>
     <pre><code>mvn clean install
 ./target/server/bin/standalone.sh          # Linux / macOS
 target\server\bin\standalone.bat           # Windows</code></pre>
-    <pre><code># Dans un autre terminal :
+    <pre><code># In another terminal:
 curl -X POST -H "Content-Type: text/plain" \
-  -d "Raconte-moi une blague viking !" \
+  -d "Tell me a Viking joke!" \
   http://localhost:8080/demo-1/api/chat</code></pre>
 </div>
 </section>
@@ -1455,47 +1455,47 @@ curl -X POST -H "Content-Type: text/plain" \
 <div class="step-box">
     <div class="step-header">
         <span class="step-number">4</span>
-        <span class="step-title">Ajouter les réponses en streaming</span>
+        <span class="step-title">Add streaming responses</span>
     </div>
-    <p>Ouvrez <code>ChatAssistantStreaming.java</code>. Comme pour <code>ChatAssistant</code>, elle a deux TODOs :</p>
+    <p>Open <code>ChatAssistantStreaming.java</code>. Like <code>ChatAssistant</code>, it has two TODOs:</p>
 
-    <h4>TODO 1 — Décommenter l'import</h4>
+    <h4>TODO 1 — Uncomment the import</h4>
     <pre><code>import dev.langchain4j.cdi.spi.RegisterAIService;</code></pre>
 
-    <h4>TODO 2 — Ajouter @RegisterAIService sur l'interface</h4>
+    <h4>TODO 2 — Add @RegisterAIService on the interface</h4>
     <pre><code>@SuppressWarnings("CdiManagedBeanInconsistencyInspection")
 @RegisterAIService(streamingChatModelName = "my-streaming-model")
 public interface ChatAssistantStreaming {
 
     @SystemMessage("""
-        Tu es un skald viking, un conteur et poète de la grande salle.
-        Tu chantes des récits épiques sur les batailles glorieuses, les raids audacieux,
-        la bravoure des guerriers, les voyages en drakkar et la route vers le Valhalla.
-        Tes chants sont rythmés, héroïques et pleins d'honneur.
+        You are a Viking skald, a storyteller and poet of the great hall.
+        You sing epic tales of glorious battles, daring raids,
+        the bravery of warriors, longship voyages and the path to Valhalla.
+        Your songs are rhythmic, heroic and full of honor.
         """)
     TokenStream chatStream(@UserMessage String userMessage);
 }</code></pre>
 
     <div class="callout info">
-        <div class="callout-title">&#128161; Le point d'accès SSE est déjà là</div>
-        <p>Dans <code>ChatResource.java</code>, le point d'accès <code>GET /stream</code> est <strong>déjà implémenté</strong>. Il sera fonctionnel dès que l'injection <code>streamingAssistant</code> sera en place (étape 2). Rien d'autre à modifier ici.</p>
+        <div class="callout-title">&#128161; The SSE endpoint is already there</div>
+        <p>In <code>ChatResource.java</code>, the <code>GET /stream</code> endpoint is <strong>already implemented</strong>. It will work as soon as the <code>streamingAssistant</code> injection is in place (step 2). Nothing else to change here.</p>
     </div>
 
-    <p>La configuration du modèle streaming est également déjà présente dans <code>microprofile-config.properties</code> &mdash; vérifiez que le bon fournisseur est actif (Option A ou B) :</p>
+    <p>The streaming model configuration is also already present in <code>microprofile-config.properties</code> &mdash; verify that the right provider is active (Option A or B):</p>
 
-    <pre><code># ---- Option A : Mistral AI (distant) ---- [ACTIVE PAR DÉFAUT]
+    <pre><code># ---- Option A: Mistral AI (remote) ---- [ACTIVE BY DEFAULT]
 dev.langchain4j.cdi.plugin.my-streaming-model.class=dev.langchain4j.model.mistralai.MistralAiStreamingChatModel
 dev.langchain4j.cdi.plugin.my-streaming-model.config.api-key=${MISTRAL_API_KEY}
 dev.langchain4j.cdi.plugin.my-streaming-model.config.model-name=mistral-small-latest
 
-# ---- Option B : Ollama (local) ----
+# ---- Option B: Ollama (local) ----
 #dev.langchain4j.cdi.plugin.my-streaming-model.class=dev.langchain4j.model.ollama.OllamaStreamingChatModel
 #dev.langchain4j.cdi.plugin.my-streaming-model.config.base-url=http://localhost:11434
 #dev.langchain4j.cdi.plugin.my-streaming-model.config.model-name=ministral-3:3b</code></pre>
 
     <div class="callout tip">
-        <div class="callout-title">🏠 Ollama local</div>
-        <p>Commentez l'<strong>Option A</strong> du streaming model et décommentez l'<strong>Option B</strong> dans <code>microprofile-config.properties</code>.</p>
+        <div class="callout-title">🏠 Local Ollama</div>
+        <p>Comment out <strong>Option A</strong> of the streaming model and uncomment <strong>Option B</strong> in <code>microprofile-config.properties</code>.</p>
     </div>
 </div>
 </section>
@@ -1505,9 +1505,9 @@ dev.langchain4j.cdi.plugin.my-streaming-model.config.model-name=mistral-small-la
 <div class="step-box">
     <div class="step-header">
         <span class="step-number">5</span>
-        <span class="step-title">Vision : analyse d'image</span>
+        <span class="step-title">Vision: image analysis</span>
     </div>
-    <p>Ouvrez <code>ImageAnalyzerServlet.java</code> et injectez un modèle de vision :</p>
+    <p>Open <code>ImageAnalyzerServlet.java</code> and inject a vision model:</p>
 
     <pre><code>@WebServlet("/uploadServlet")
 @MultipartConfig
@@ -1533,7 +1533,7 @@ public class ImageAnalyzerServlet extends HttpServlet {
     }
 }</code></pre>
 
-    <p>Et la configuration du modèle de vision :</p>
+    <p>And the vision model configuration:</p>
 
     <pre><code>dev.langchain4j.cdi.plugin.vision-model.class=\
     dev.langchain4j.model.mistralai.MistralAiChatModel
@@ -1541,8 +1541,8 @@ dev.langchain4j.cdi.plugin.vision-model.config.api-key=${MISTRAL_API_KEY}
 dev.langchain4j.cdi.plugin.vision-model.config.model-name=pixtral-large-latest</code></pre>
 
     <div class="callout tip">
-        <div class="callout-title">🏠 Ollama local</div>
-        <p>Même principe : commentez l'<strong>Option A</strong> du vision model et décommentez l'<strong>Option B</strong>. Le modèle Ollama déjà téléchargé (<code>ministral-3:3b</code>) sera utilisé.</p>
+        <div class="callout-title">🏠 Local Ollama</div>
+        <p>Same approach: comment out <strong>Option A</strong> of the vision model and uncomment <strong>Option B</strong>. The Ollama model already downloaded (<code>ministral-3:3b</code>) will be used.</p>
     </div>
 </div>
 </section>
@@ -1552,32 +1552,32 @@ dev.langchain4j.cdi.plugin.vision-model.config.model-name=pixtral-large-latest</
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-green);">&#10003;</span>
-        <span class="step-title">Tester et valider l'exercice 1</span>
+        <span class="step-title">Test and Validate Exercise 1</span>
     </div>
 
-    <pre><code># Chat standard
+    <pre><code># Standard chat
 curl -X POST -H "Content-Type: text/plain" \
-  -d "Raconte-moi une blague viking !" \
+  -d "Tell me a Viking joke!" \
   http://localhost:8080/demo-1/api/chat
 
-# Streaming (ouvrir dans le navigateur)
+# Streaming (open in browser)
 # http://localhost:8080/demo-1/stream.html
 
-# Analyse d'image (ouvrir dans le navigateur)
+# Image analysis (open in browser)
 # http://localhost:8080/demo-1/image.html
 
-# Vérification de santé
+# Health check
 curl http://localhost:8080/demo-1/api/chat/health</code></pre>
 
     <ul class="checklist">
-        <li>Le chat standard renvoie une réponse du skald viking</li>
-        <li>Le streaming affiche les tokens arrivant en temps réel</li>
-        <li>Le téléchargement d'image renvoie une description générée par l'IA</li>
+        <li>Standard chat returns a response from the Viking skald</li>
+        <li>Streaming displays tokens arriving in real time</li>
+        <li>Image upload returns an AI-generated description</li>
     </ul>
 
     <div class="callout tip">
-        <div class="callout-title">&#128161; Bloqué ?</div>
-        <p>Passez à la solution : <code>cd ../solution && mvn clean install</code> puis <code>./target/server/bin/standalone.sh</code> (Linux/macOS) ou <code>target\server\bin\standalone.bat</code> (Windows)</p>
+        <div class="callout-title">&#128161; Stuck?</div>
+        <p>Switch to the solution: <code>cd ../solution && mvn clean install</code> then <code>./target/server/bin/standalone.sh</code> (Linux/macOS) or <code>target\server\bin\standalone.bat</code> (Windows)</p>
     </div>
 </div>
 </section>
@@ -1586,56 +1586,56 @@ curl http://localhost:8080/demo-1/api/chat/health</code></pre>
 <!-- EXERCISE 2: FAULT TOLERANCE + TELEMETRY                       -->
 <!-- ============================================================ -->
 <section id="ex2-intro" class="section-anchor">
-<h2>Exercice 2 : Tolérance aux pannes et télémétrie</h2>
+<h2>Exercise 2: Fault Tolerance and Telemetry</h2>
 
-<p><strong>Message clé</strong> : « Les annotations MicroProfile fonctionnent sur les services IA parce qu'ils sont des beans CDI »</p>
+<p><strong>Key message</strong>: "MicroProfile annotations work on AI services because they are CDI beans"</p>
 
 <div class="callout info">
-    <div class="callout-title">&#128204; Objectif</div>
-    <p>Commencez avec un guide d'expéditions viking fonctionnel qui possède déjà la mémoire, RAG et des outils. Votre tâche : ajouter des annotations MicroProfile Fault Tolerance pour le rendre prêt pour la production, puis l'observer avec OpenTelemetry.</p>
+    <div class="callout-title">&#128204; Goal</div>
+    <p>Start with a working Viking expedition guide that already has memory, RAG, and tools. Your task: add MicroProfile Fault Tolerance annotations to make it production-ready, then observe it with OpenTelemetry.</p>
 </div>
 
-<p>Commencez par démarrer la stack Grafana LGTM (Loki + Grafana + Tempo + Mimir) dans un terminal dédié &mdash; elle sera prête quand vous en aurez besoin pour la télémétrie :</p>
+<p>Start by launching the Grafana LGTM stack (Loki + Grafana + Tempo + Mimir) in a dedicated terminal &mdash; it will be ready when you need it for telemetry:</p>
 
-<pre><code># Démarrer la stack LGTM complète (Loki + Grafana + Tempo + Mimir)
-# avec le collecteur OpenTelemetry intégré — laisser tourner en arrière-plan
+<pre><code># Start the full LGTM stack (Loki + Grafana + Tempo + Mimir)
+# with the built-in OpenTelemetry collector — leave running in the background
 podman run -p 3000:3000 -p 4317:4317 -p 4318:4318 --rm -ti grafana/otel-lgtm
 
-# Ou avec Docker
+# Or with Docker
 docker run -p 3000:3000 -p 4317:4317 -p 4318:4318 --rm -ti grafana/otel-lgtm</code></pre>
 
-<p>Puis lancez l'application dans un autre terminal :</p>
+<p>Then launch the application in another terminal:</p>
 
 <pre><code>cd demo-project/demo-2-ft-telemetry/base
 mvn clean install
 ./target/server/bin/standalone.sh          # Linux / macOS
 target\server\bin\standalone.bat           # Windows</code></pre>
 
-<p>Ouvrez votre navigateur vers <a href="http://localhost:8080/demo-2" target="_blank">http://localhost:8080/demo-2</a> pour tester l'application.</p>
+<p>Open your browser to <a href="http://localhost:8080/demo-2" target="_blank">http://localhost:8080/demo-2</a> to test the application.</p>
 
-<h3>Ce qui fonctionne déjà</h3>
+<h3>What already works</h3>
 
-<p>Le module base est pré-câblé avec ces fonctionnalités :</p>
+<p>The base module is pre-wired with these features:</p>
 
 <div class="card-grid">
     <div class="card">
         <div class="card-icon">&#129504;</div>
-        <h4>Mémoire de conversation</h4>
-        <p><code>@MemoryId</code> fournit une mémoire par session via <code>ChatMemoryProviderBean</code>. Chaque onglet du navigateur obtient sa propre conversation.</p>
+        <h4>Conversation memory</h4>
+        <p><code>@MemoryId</code> provides per-session memory via <code>ChatMemoryProviderBean</code>. Each browser tab gets its own conversation.</p>
     </div>
     <div class="card">
         <div class="card-icon">&#128196;</div>
         <h4>RAG</h4>
-        <p><code>ExpeditionDetailsProvider</code> ingeste les données d'expéditions viking dans un vector store en mémoire en utilisant les embeddings Mistral.</p>
+        <p><code>ExpeditionDetailsProvider</code> ingests Viking expedition data into an in-memory vector store using Mistral embeddings.</p>
     </div>
     <div class="card">
         <div class="card-icon">&#128295;</div>
-        <h4>Outils</h4>
-        <p><code>VikingTools</code> est un bean CDI avec 5 méthodes <code>@Tool</code> : lister expéditions, enrôler guerrier, annuler, vérifier disponibilité, voir enrôlements.</p>
+        <h4>Tools</h4>
+        <p><code>VikingTools</code> is a CDI bean with 5 <code>@Tool</code> methods: list expeditions, enroll warrior, cancel, check availability, view enrollments.</p>
     </div>
 </div>
 
-<p>Testez que tout fonctionne avant d'ajouter la tolérance aux pannes :</p>
+<p>Test that everything works before adding fault tolerance:</p>
 
 <pre><code>curl -X POST -H "Content-Type: text/plain" \
   -H "X-Session-Id: test-123" \
@@ -1648,9 +1648,9 @@ target\server\bin\standalone.bat           # Windows</code></pre>
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-blue);">1</span>
-        <span class="step-title">Ajouter @Retry</span>
+        <span class="step-title">Add @Retry</span>
     </div>
-    <p>Ouvrez <code>ChatAssistant.java</code>. L'interface du service IA possède déjà <code>@RegisterAIService</code> avec la mémoire, le RAG et les outils. Ajoutez l'annotation <code>@Retry</code> :</p>
+    <p>Open <code>ChatAssistant.java</code>. The AI service interface already has <code>@RegisterAIService</code> with memory, RAG, and tools. Add the <code>@Retry</code> annotation:</p>
 
     <pre><code>import org.eclipse.microprofile.faulttolerance.Retry;
 
@@ -1666,8 +1666,8 @@ public interface ChatAssistant {
 }</code></pre>
 
     <div class="callout info">
-        <div class="callout-title">&#128161; Pourquoi ça fonctionne</div>
-        <p>Comme <code>@RegisterAIService</code> crée un bean CDI, <strong>tous les intercepteurs MicroProfile s'appliquent</strong>. Le conteneur CDI enveloppe le proxy avec l'intercepteur Fault Tolerance &mdash; aucun code de liaison nécessaire.</p>
+        <div class="callout-title">&#128161; Why it works</div>
+        <p>Since <code>@RegisterAIService</code> creates a CDI bean, <strong>all MicroProfile interceptors apply</strong>. The CDI container wraps the proxy with the Fault Tolerance interceptor &mdash; no glue code needed.</p>
     </div>
 </div>
 </section>
@@ -1677,9 +1677,9 @@ public interface ChatAssistant {
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-blue);">2</span>
-        <span class="step-title">Ajouter @Timeout et @Fallback</span>
+        <span class="step-title">Add @Timeout and @Fallback</span>
     </div>
-    <p>Empilez les annotations Fault Tolerance :</p>
+    <p>Stack the Fault Tolerance annotations:</p>
 
     <pre><code>import org.eclipse.microprofile.faulttolerance.*;
 import java.time.temporal.ChronoUnit;
@@ -1710,9 +1710,9 @@ public interface ChatAssistant {
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-blue);">3</span>
-        <span class="step-title">Ajouter @CircuitBreaker</span>
+        <span class="step-title">Add @CircuitBreaker</span>
     </div>
-    <p>Ajoutez la dernière pièce &mdash; le circuit breaker empêche de surcharger un service défaillant :</p>
+    <p>Add the final piece &mdash; the circuit breaker prevents overwhelming a failing service:</p>
 
     <pre><code>@Retry(maxRetries = 3, delay = 1000)
 @Timeout(value = 30, unit = ChronoUnit.SECONDS)
@@ -1721,11 +1721,11 @@ public interface ChatAssistant {
 String chat(@MemoryId String sessionId,
             @UserMessage String message);</code></pre>
 
-    <p>Rechargement à chaud : sauvegardez et exécutez <code>mvn package</code> (ou laissez votre IDE compiler automatiquement).</p>
+    <p>Hot reload: save and run <code>mvn package</code> (or let your IDE compile automatically).</p>
 
     <div class="callout warning">
-        <div class="callout-title">&#128226; Décommenter la dépendance Fault Tolerance</div>
-        <p>Maintenant que les annotations sont en place, ouvrez <code>pom.xml</code> et décommentez la dépendance <code>langchain4j-cdi-fault-tolerance</code> (bloc marqué <code>TODO</code>). Sans elle, les annotations sont ignorées silencieusement.</p>
+        <div class="callout-title">&#128226; Uncomment the Fault Tolerance dependency</div>
+        <p>Now that the annotations are in place, open <code>pom.xml</code> and uncomment the <code>langchain4j-cdi-fault-tolerance</code> dependency (block marked <code>TODO</code>). Without it, the annotations are silently ignored.</p>
         <pre><code>&lt;dependency&gt;
     &lt;groupId&gt;dev.langchain4j.cdi.mp&lt;/groupId&gt;
     &lt;artifactId&gt;langchain4j-cdi-fault-tolerance&lt;/artifactId&gt;
@@ -1733,8 +1733,8 @@ String chat(@MemoryId String sessionId,
     </div>
 
     <div class="callout success">
-        <div class="callout-title">&#10003; Tester la résilience</div>
-        <p>Simulez une panne : coupez le wifi pour simuler un souci réseau, puis envoyez des requêtes. Si vous utilisez Ollama, coupez simplement le serveur. Vous devriez voir les tentatives de retry, puis le message de fallback. Rétablissez la connexion (ou relancez Ollama) et le circuit breaker se rétablit automatiquement.</p>
+        <div class="callout-title">&#10003; Test resilience</div>
+        <p>Simulate a failure: turn off wifi to simulate a network issue, then send requests. If you are using Ollama, simply stop the server. You should see retry attempts, then the fallback message. Restore the connection (or restart Ollama) and the circuit breaker recovers automatically.</p>
     </div>
 </div>
 </section>
@@ -1744,9 +1744,9 @@ String chat(@MemoryId String sessionId,
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-blue);">4</span>
-        <span class="step-title">Ajouter l'observabilité OpenTelemetry</span>
+        <span class="step-title">Add OpenTelemetry observability</span>
     </div>
-    <p>La stack Grafana LGTM est déjà lancée depuis le début de l'exercice. La configuration de télémétrie est déjà dans <code>microprofile-config.properties</code> :</p>
+    <p>The Grafana LGTM stack is already running since the beginning of the exercise. The telemetry configuration is already in <code>microprofile-config.properties</code>:</p>
 
     <pre><code># OpenTelemetry
 otel.exporter.otlp.endpoint=http://localhost:4318
@@ -1759,14 +1759,14 @@ dev.langchain4j.cdi.plugin.my-model.config.listeners=\
     dev.langchain4j.cdi.telemetry.SpanChatModelListener,\
     dev.langchain4j.cdi.telemetry.MetricsChatModelListener</code></pre>
 
-    <p>Envoyez quelques requêtes de chat, puis ouvrez <a href="http://localhost:3000" target="_blank">http://localhost:3000</a> (Grafana). Naviguez vers <strong>Explore &rarr; Tempo</strong> et recherchez le service <code>demo-2-langchain4j-cdi</code>.</p>
+    <p>Send a few chat requests, then open <a href="http://localhost:3000" target="_blank">http://localhost:3000</a> (Grafana). Navigate to <strong>Explore &rarr; Tempo</strong> and search for the <code>demo-2-langchain4j-cdi</code> service.</p>
 
-    <p>Vous verrez des traces distribuées montrant :</p>
+    <p>You will see distributed traces showing:</p>
     <ul>
-        <li>La latence des appels LLM</li>
-        <li>Le nombre de tokens (entrée/sortie)</li>
-        <li>Les appels d'outils et leur durée</li>
-        <li>Les étapes de récupération RAG</li>
+        <li>LLM call latency</li>
+        <li>Token count (input/output)</li>
+        <li>Tool calls and their duration</li>
+        <li>RAG retrieval steps</li>
     </ul>
 </div>
 </section>
@@ -1776,30 +1776,30 @@ dev.langchain4j.cdi.plugin.my-model.config.listeners=\
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-green);">&#10003;</span>
-        <span class="step-title">Tester et valider l'exercice 2</span>
+        <span class="step-title">Test and Validate Exercise 2</span>
     </div>
 
-    <pre><code># Chat avec session
+    <pre><code># Chat with session
 curl -X POST -H "Content-Type: text/plain" \
   -H "X-Session-Id: test-456" \
   -d "What expeditions are available?" \
   http://localhost:8080/demo-2/api/chat
 
-# Enrôler un guerrier
+# Enroll a warrior
 curl -X POST -H "Content-Type: text/plain" \
   -H "X-Session-Id: test-456" \
   -d "Enroll Erik Bloodaxe for the first expedition" \
   http://localhost:8080/demo-2/api/chat
 
-# Inspecter la mémoire
+# Inspect memory
 curl "http://localhost:8080/demo-2/api/chat/memory?sessionId=test-456"</code></pre>
 
     <ul class="checklist">
-        <li>La mémoire conserve le contexte entre les messages d'une même session</li>
-        <li>Le RAG récupère les informations pertinentes sur les expéditions</li>
-        <li>Les outils exécutent les enrôlements, annulations et requêtes</li>
-        <li>Le fallback répond gracieusement quand l'IA est indisponible</li>
-        <li>Les traces apparaissent dans Grafana/Tempo</li>
+        <li>Memory preserves context between messages within the same session</li>
+        <li>RAG retrieves relevant expedition information</li>
+        <li>Tools execute enrollments, cancellations, and queries</li>
+        <li>Fallback responds gracefully when the AI is unavailable</li>
+        <li>Traces appear in Grafana/Tempo</li>
     </ul>
 </div>
 </section>
@@ -1808,21 +1808,21 @@ curl "http://localhost:8080/demo-2/api/chat/memory?sessionId=test-456"</code></p
 <!-- EXERCISE 3: MCP                                               -->
 <!-- ============================================================ -->
 <section id="ex3-intro" class="section-anchor">
-<h2>Exercice 3 : Intégration MCP</h2>
+<h2>Exercise 3: MCP Integration</h2>
 
-<p><strong>Message clé</strong> : « MCP est le JDBC de l'IA &mdash; vos agents communiquent avec n'importe quel serveur d'outils »</p>
+<p><strong>Key message</strong>: "MCP is the JDBC of AI &mdash; your agents communicate with any tool server"</p>
 
 <div class="callout info">
-    <div class="callout-title">&#128204; Objectif</div>
-    <p>Connectez un agent IA à un serveur MCP (Model Context Protocol) externe. Le serveur MCP fournit des outils de lancer de runes, et votre agent IA anime un jeu de Hnefatafl au Grand Thing via le protocole.</p>
+    <div class="callout-title">&#128204; Goal</div>
+    <p>Connect an AI agent to an external MCP (Model Context Protocol) server. The MCP server provides rune-casting tools, and your AI agent hosts a Hnefatafl game at the Grand Thing via the protocol.</p>
 </div>
 
-<h3>Qu'est-ce que MCP ?</h3>
+<h3>What is MCP?</h3>
 
-<p>Le <strong>Model Context Protocol</strong> est un standard ouvert pour connecter les agents IA à des outils externes. Voyez-le comme un adaptateur universel : un seul protocole, n'importe quel serveur d'outils, n'importe quel langage.</p>
+<p>The <strong>Model Context Protocol</strong> is an open standard for connecting AI agents to external tools. Think of it as a universal adapter: one protocol, any tool server, any language.</p>
 
 <div class="arch-diagram">
-&#128640; Agent CDI &nbsp;&nbsp;&rarr;&nbsp;&nbsp; &#128268; McpToolProvider &nbsp;&nbsp;&rarr;&nbsp;&nbsp; &#127760; MCP Server (any language)<br>
+&#128640; CDI Agent &nbsp;&nbsp;&rarr;&nbsp;&nbsp; &#128268; McpToolProvider &nbsp;&nbsp;&rarr;&nbsp;&nbsp; &#127760; MCP Server (any language)<br>
 <span style="color: var(--text-muted);">@RegisterAIService &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; toolProviderName &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; JSON-RPC via Streamable HTTP</span>
 </div>
 </section>
@@ -1831,43 +1831,43 @@ curl "http://localhost:8080/demo-2/api/chat/memory?sessionId=test-456"</code></p
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-green);">0</span>
-        <span class="step-title">Compiler et démarrer le serveur MCP</span>
+        <span class="step-title">Build and start the MCP server</span>
     </div>
-    <p>D'abord, compilez et démarrez le serveur MCP de dés externe :</p>
+    <p>First, build and start the external dice MCP server:</p>
 
-    <pre><code># Compiler et démarrer le serveur MCP avec Helidon 4 (écoute sur le port 8090)
+    <pre><code># Build and start the MCP server with Helidon 4 (listens on port 8090)
 cd demo-project/demo-3-mcp/mcp-server
 mvn clean package
 java -jar target/casino-dice-roller.jar</code></pre>
 
-    <p>Le serveur MCP est une application MicroProfile propulsée par <strong>LangChain4j-CDI MCP Server</strong> et <strong>Helidon 4</strong>. Il expose automatiquement un endpoint <code>/mcp</code> qui parle le protocole MCP (JSON-RPC 2.0 sur HTTP Streamable). L'outil <code>roll</code> génère des résultats de dés aléatoires pour le jeu viking.</p>
+    <p>The MCP server is a MicroProfile application powered by <strong>LangChain4j-CDI MCP Server</strong> and <strong>Helidon 4</strong>. It automatically exposes an <code>/mcp</code> endpoint that speaks the MCP protocol (JSON-RPC 2.0 over Streamable HTTP). The <code>roll</code> tool generates random dice results for the Viking game.</p>
 
     <div class="callout info">
-        <div class="callout-title">&#128161; Laissez-le tourner</div>
-        <p>Laissez le serveur MCP tourner dans un terminal séparé. L'agent IA s'y connectera via l'endpoint MCP sur <code>localhost:8090/mcp</code>.</p>
+        <div class="callout-title">&#128161; Leave it running</div>
+        <p>Leave the MCP server running in a separate terminal. The AI agent will connect to it via the MCP endpoint on <code>localhost:8090/mcp</code>.</p>
     </div>
 
-    <h3 style="margin-top: 1.5em;">Tester avec MCP Inspector</h3>
-    <p>Avant de connecter le serveur MCP à l'agent IA, vous pouvez vérifier qu'il fonctionne en utilisant le <strong>MCP Inspector</strong> &mdash; un outil de débogage visuel pour les serveurs MCP. Dans un nouveau terminal :</p>
+    <h3 style="margin-top: 1.5em;">Test with MCP Inspector</h3>
+    <p>Before connecting the MCP server to the AI agent, you can verify that it works using the <strong>MCP Inspector</strong> &mdash; a visual debugging tool for MCP servers. In a new terminal:</p>
 
-    <pre><code># Lancer le MCP Inspector
+    <pre><code># Launch the MCP Inspector
 npx @modelcontextprotocol/inspector</code></pre>
 
-    <p>Ceci ouvre une interface web (généralement sur <code>http://localhost:6274</code>). Configurez la connexion :</p>
+    <p>This opens a web interface (usually at <code>http://localhost:6274</code>). Configure the connection:</p>
     <ul>
-        <li><strong>Transport Type</strong> : <code>Streamable HTTP</code></li>
-        <li><strong>URL</strong> : <code>http://localhost:8090/mcp</code></li>
+        <li><strong>Transport Type</strong>: <code>Streamable HTTP</code></li>
+        <li><strong>URL</strong>: <code>http://localhost:8090/mcp</code></li>
     </ul>
-    <p>Cliquez sur <strong>Connect</strong>, puis sur l'onglet <strong>Tools</strong> et sur l'outil <code>roll</code> pour l'inspecter et le tester interactivement :</p>
+    <p>Click <strong>Connect</strong>, then on the <strong>Tools</strong> tab and on the <code>roll</code> tool to inspect and test it interactively:</p>
 
     <img src="mcp-inspector.png" alt="MCP Inspector showing the roll tool" style="max-width: 100%; border-radius: 12px; margin: 1em 0; border: 1px solid var(--border);">
 
     <div class="callout tip">
-        <div class="callout-title">&#128736; Points à vérifier</div>
+        <div class="callout-title">&#128736; Things to verify</div>
         <ul style="margin: 0.5em 0 0 1.2em;">
-            <li>Le statut de connexion affiche <strong>Connected</strong></li>
-            <li>L'outil <code>roll</code> apparaît dans la liste des Tools</li>
-            <li>Mettez <code>numberOfDice</code> à <code>2</code>, cliquez sur <strong>Run Tool</strong>, et vérifiez que vous obtenez des résultats de dés</li>
+            <li>The connection status shows <strong>Connected</strong></li>
+            <li>The <code>roll</code> tool appears in the Tools list</li>
+            <li>Set <code>numberOfDice</code> to <code>2</code>, click <strong>Run Tool</strong>, and verify that you get dice results</li>
         </ul>
     </div>
 </div>
@@ -1878,9 +1878,9 @@ npx @modelcontextprotocol/inspector</code></pre>
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-green);">1</span>
-        <span class="step-title">Créer le service IA du Jarl du Grand Thing</span>
+        <span class="step-title">Create the Grand Thing Jarl AI service</span>
     </div>
-    <p>Ouvrez <code>HnefataflJarlAI.java</code> dans <code>demo-3-mcp/base/</code> :</p>
+    <p>Open <code>HnefataflJarlAI.java</code> in <code>demo-3-mcp/base/</code>:</p>
 
     <pre><code>@RegisterAIService(chatModelName = "mistral",
                    toolProviderName = "mcp")
@@ -1902,14 +1902,14 @@ public interface HnefataflJarlAI {
         TOTAL: [sum]
         DESTIN: [what happened]
 
-        Respond in French.
+        Respond in English.
         """)
     String play(@UserMessage String playerAction);
 }</code></pre>
 
     <div class="callout tip">
         <div class="callout-title">&#128161; toolProviderName</div>
-        <p><code>toolProviderName = "mcp"</code> connecte cet agent au bean <code>McpToolProvider</code>, qui découvre automatiquement les outils de lancer de runes depuis le serveur MCP externe.</p>
+        <p><code>toolProviderName = "mcp"</code> connects this agent to the <code>McpToolProvider</code> bean, which automatically discovers rune-casting tools from the external MCP server.</p>
     </div>
 </div>
 </section>
@@ -1919,17 +1919,17 @@ public interface HnefataflJarlAI {
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-green);">2</span>
-        <span class="step-title">Configurer MCP via les propriétés</span>
+        <span class="step-title">Configure MCP via properties</span>
     </div>
-    <p>Ouvrez <code>microprofile-config.properties</code> et décommentez la configuration MCP :</p>
+    <p>Open <code>microprofile-config.properties</code> and uncomment the MCP configuration:</p>
 
     <pre><code># Chat Model
-# ---- Option A : Mistral AI (distant) ----
+# ---- Option A: Mistral AI (remote) ----
 dev.langchain4j.cdi.plugin.mistral.class=dev.langchain4j.model.mistralai.MistralAiChatModel
 dev.langchain4j.cdi.plugin.mistral.config.api-key=${MISTRAL_API_KEY}
 dev.langchain4j.cdi.plugin.mistral.config.model-name=mistral-small-latest
 
-# MCP Transport (Streamable HTTP vers le serveur MCP de dés)
+# MCP Transport (Streamable HTTP to the dice MCP server)
 dev.langchain4j.cdi.plugin.ssetransport.class=\
     dev.langchain4j.mcp.client.transport.http.StreamableHttpMcpTransport
 dev.langchain4j.cdi.plugin.ssetransport.config.url=http://localhost:8090/mcp
@@ -1940,18 +1940,18 @@ dev.langchain4j.cdi.plugin.ssetransport.config.logResponses=true
 dev.langchain4j.cdi.plugin.mcpclient.class=dev.langchain4j.mcp.client.DefaultMcpClient
 dev.langchain4j.cdi.plugin.mcpclient.config.transport=lookup:@ssetransport
 
-# MCP Tool Provider (nommé "mcp" pour @RegisterAIService)
+# MCP Tool Provider (named "mcp" for @RegisterAIService)
 dev.langchain4j.cdi.plugin.mcp.class=dev.langchain4j.mcp.McpToolProvider
 dev.langchain4j.cdi.plugin.mcp.config.mcpClients=lookup:@mcpclient</code></pre>
 
     <div class="callout tip">
-        <div class="callout-title">🏠 Ollama local</div>
-        <p>Même principe : commentez l'<strong>Option A</strong> du Chat Model et décommentez l'<strong>Option B</strong>. La config MCP (transport, client, tool provider) reste identique.</p>
+        <div class="callout-title">🏠 Local Ollama</div>
+        <p>Same approach: comment out <strong>Option A</strong> of the Chat Model and uncomment <strong>Option B</strong>. The MCP config (transport, client, tool provider) remains identical.</p>
     </div>
 
     <div class="callout info">
-        <div class="callout-title">&#128161; Le pattern lookup:</div>
-        <p><code>lookup:@ssetransport</code> référence un autre bean CDI par son nom de configuration. C'est ainsi que vous câblez les beans entre eux uniquement via la configuration &mdash; aucun code Java nécessaire pour la plomberie.</p>
+        <div class="callout-title">&#128161; The lookup: pattern</div>
+        <p><code>lookup:@ssetransport</code> references another CDI bean by its configuration name. This is how you wire beans together using only configuration &mdash; no Java code needed for the plumbing.</p>
     </div>
 </div>
 </section>
@@ -1961,9 +1961,9 @@ dev.langchain4j.cdi.plugin.mcp.config.mcpClients=lookup:@mcpclient</code></pre>
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-green);">3</span>
-        <span class="step-title">Câbler le point d'accès REST</span>
+        <span class="step-title">Wire up the REST Endpoint</span>
     </div>
-    <p>Ouvrez <code>GameResource.java</code> :</p>
+    <p>Open <code>GameResource.java</code>:</p>
 
     <pre><code>@Path("/game")
 @ApplicationScoped
@@ -1996,38 +1996,38 @@ public class GameResource {
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-green);">&#10003;</span>
-        <span class="step-title">Tester et valider l'exercice 3</span>
+        <span class="step-title">Test and Validate Exercise 3</span>
     </div>
 
-    <pre><code># Assurez-vous que le serveur MCP tourne sur le port 8090 !
+    <pre><code># Make sure the MCP server is running on port 8090!
 
-# Compiler et démarrer
+# Build and start
 cd demo-project/demo-3-mcp/base
 mvn clean install
 ./target/server/bin/standalone.sh          # Linux / macOS
 target\server\bin\standalone.bat           # Windows
 
-# Démarrer une partie
+# Start a game
 curl http://localhost:8080/demo-3/api/game/start
 
-# Lancer les dés
+# Cast the dice
 curl -X POST -H "Content-Type: text/plain" \
-  -d "Lance les runes !" \
+  -d "Cast the runes!" \
   http://localhost:8080/demo-3/api/game/play
 
-# Ouvrir l'interface web
+# Open the web interface
 # http://localhost:8080/demo-3/</code></pre>
 
     <ul class="checklist">
-        <li>L'agent IA appelle l'outil <code>roll</code> du serveur MCP via Streamable HTTP</li>
-        <li>Les résultats des runes sont retournés au format RUNES: [X, Y]</li>
-        <li>Ragnar le Skald annonce les victoires, malédictions et runes marquées dans le style viking</li>
-        <li>L'interface web affiche des dés visuels avec des points animés</li>
+        <li>The AI agent calls the <code>roll</code> tool from the MCP server via Streamable HTTP</li>
+        <li>Rune results are returned in the format RUNES: [X, Y]</li>
+        <li>Ragnar the Skald announces victories, curses, and marked runes in Viking style</li>
+        <li>The web interface displays visual dice with animated dots</li>
     </ul>
 
     <div class="callout success">
-        <div class="callout-title">&#9876;&#65039; Félicitations !</div>
-        <p>Vous avez construit trois applications propulsées par l'IA avec LangChain4j-CDI : un skald viking, un guide d'expéditions résilient, et un jeu de Hnefatafl intégré via MCP. Le tout avec des patterns Jakarta EE standards.</p>
+        <div class="callout-title">&#9876;&#65039; Congratulations!</div>
+        <p>You have built three AI-powered applications with LangChain4j-CDI: a Viking skald, a resilient expedition guide, and a Hnefatafl game integrated via MCP. All with standard Jakarta EE patterns.</p>
     </div>
 </div>
 </section>
@@ -2036,77 +2036,77 @@ curl -X POST -H "Content-Type: text/plain" \
 <!-- EXERCISE 4: GUARDRAILS                                        -->
 <!-- ============================================================ -->
 <section id="ex4-intro" class="section-anchor">
-<h2>Exercice 4 : Guardrails — Garde-fous pour votre agent</h2>
+<h2>Exercise 4: Guardrails — Safety rails for your agent</h2>
 
-<p><strong>Message clé</strong> : « Les guardrails sont des beans CDI — ils bénéficient de l'injection de dépendances comme tous vos composants »</p>
+<p><strong>Key message</strong>: "Guardrails are CDI beans — they benefit from dependency injection like all your components"</p>
 
 <div class="callout info">
-    <div class="callout-title">&#128204; Objectif</div>
-    <p>Ajoutez quatre guardrails autour de votre skald viking : deux sur l'entrée (valider la requête avant d'appeler le LLM) et deux sur la sortie (valider la réponse avant de la renvoyer). L'agent n'accepte que le français et refuse toute mention de races fantastiques.</p>
+    <div class="callout-title">&#128204; Goal</div>
+    <p>Add four guardrails around your Viking skald: two on input (validate the request before calling the LLM) and two on output (validate the response before returning it). The agent only accepts French and refuses any mention of fantasy races.</p>
 </div>
 
 <pre><code>cd demo-project/demo-4-guardrails/base
-# Ouvrir ce répertoire dans votre IDE</code></pre>
+# Open this directory in your IDE</code></pre>
 
-<h3>Concept : InputGuardrail vs OutputGuardrail</h3>
+<h3>Concept: InputGuardrail vs OutputGuardrail</h3>
 
 <div class="compare-grid">
     <div class="compare-box">
         <h4 style="color: var(--accent-orange);">InputGuardrail</h4>
-        <p style="font-size: 0.85rem; color: var(--text-secondary);">S'exécute <strong>avant</strong> d'appeler le LLM. Si le guardrail échoue, le LLM n'est jamais appelé — économie de temps et de tokens.</p>
+        <p style="font-size: 0.85rem; color: var(--text-secondary);">Runs <strong>before</strong> calling the LLM. If the guardrail fails, the LLM is never called — saving time and tokens.</p>
         <pre><code>InputGuardrailResult validate(
     UserMessage userMessage)</code></pre>
     </div>
     <div class="compare-box">
         <h4 style="color: var(--accent-blue);">OutputGuardrail</h4>
-        <p style="font-size: 0.85rem; color: var(--text-secondary);">S'exécute <strong>après</strong> la réponse du LLM. Si le guardrail échoue, une exception est levée — le code appelant doit la gérer.</p>
+        <p style="font-size: 0.85rem; color: var(--text-secondary);">Runs <strong>after</strong> the LLM response. If the guardrail fails, an exception is thrown — calling code must handle it.</p>
         <pre><code>OutputGuardrailResult validate(
     AiMessage responseFromLLM)</code></pre>
     </div>
 </div>
 
-<h3>Fichiers clés</h3>
+<h3>Key Files</h3>
 
 <table>
-    <thead><tr><th>Fichier</th><th>Rôle</th><th>TODO</th></tr></thead>
+    <thead><tr><th>File</th><th>Role</th><th>TODO</th></tr></thead>
     <tbody>
-        <tr><td><code>SkaldAssistant.java</code></td><td>Interface du service IA</td><td>Ajouter <code>@RegisterAIService</code> avec les noms de guardrails</td></tr>
-        <tr><td><code>FrenchInputGuardrail.java</code></td><td>Vérifie que la requête est en français</td><td>Nommer, initialiser, implémenter</td></tr>
-        <tr><td><code>FrenchOutputGuardrail.java</code></td><td>Vérifie que le chant est en français</td><td>Nommer, initialiser, implémenter</td></tr>
-        <tr><td><code>NoFantasyRacesInputGuardrail.java</code></td><td>Rejette les mentions de nains/elfes en entrée</td><td>Nommer, implémenter</td></tr>
-        <tr><td><code>NoFantasyRacesOutputGuardrail.java</code></td><td>Rejette les mentions de nains/elfes en sortie</td><td>Nommer, implémenter</td></tr>
-        <tr><td><code>ChatResource.java</code></td><td>Point d'accès REST (déjà câblé)</td><td>Rien — gère déjà les exceptions guardrail</td></tr>
+        <tr><td><code>SkaldAssistant.java</code></td><td>AI service interface</td><td>Add <code>@RegisterAIService</code> with guardrail names</td></tr>
+        <tr><td><code>EnglishInputGuardrail.java</code></td><td>Checks that the request is in English</td><td>Name, initialize, implement</td></tr>
+        <tr><td><code>EnglishOutputGuardrail.java</code></td><td>Checks that the song is in English</td><td>Name, initialize, implement</td></tr>
+        <tr><td><code>NoFantasyRacesInputGuardrail.java</code></td><td>Rejects mentions of dwarves/elves in input</td><td>Name, implement</td></tr>
+        <tr><td><code>NoFantasyRacesOutputGuardrail.java</code></td><td>Rejects mentions of dwarves/elves in output</td><td>Name, implement</td></tr>
+        <tr><td><code>ChatResource.java</code></td><td>REST endpoint (already wired)</td><td>Nothing — already handles guardrail exceptions</td></tr>
     </tbody>
 </table>
 
 <div class="callout warning">
-    <div class="callout-title">&#9888; Prérequis</div>
-    <p>Cet exercice utilise <strong>Mistral AI</strong> (comme l'exercice 1). Assurez-vous que <code>MISTRAL_API_KEY</code> est exporté dans votre terminal.</p>
+    <div class="callout-title">&#9888; Prerequisites</div>
+    <p>This exercise uses <strong>Mistral AI</strong> (like exercise 1). Make sure <code>MISTRAL_API_KEY</code> is exported in your terminal.</p>
 </div>
 </section>
 
-<!-- Step 1: Nommer les guardrails -->
+<!-- Step 1: Name the guardrails -->
 <section id="ex4-step1" class="section-anchor">
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-purple);">1</span>
-        <span class="step-title">Nommer les guardrails avec <code>@Named</code></span>
+        <span class="step-title">Name the guardrails with <code>@Named</code></span>
     </div>
-    <p>Les guardrails sont des beans CDI référencés par leur nom dans <code>@RegisterAIService</code>. Ajoutez <code>@Named</code> sur chaque classe de guardrail.</p>
+    <p>Guardrails are CDI beans referenced by their name in <code>@RegisterAIService</code>. Add <code>@Named</code> on each guardrail class.</p>
 
-    <h4>FrenchInputGuardrail.java</h4>
+    <h4>EnglishInputGuardrail.java</h4>
     <pre><code>import jakarta.inject.Named;
 
 @ApplicationScoped
-@Named("french-input")   // ← Ajouter cette annotation
-public class FrenchInputGuardrail implements InputGuardrail {
+@Named("english-input")   // ← Add this annotation
+public class EnglishInputGuardrail implements InputGuardrail {
     // ...
 }</code></pre>
 
-    <h4>FrenchOutputGuardrail.java</h4>
+    <h4>EnglishOutputGuardrail.java</h4>
     <pre><code>@ApplicationScoped
-@Named("french-output")
-public class FrenchOutputGuardrail implements OutputGuardrail {
+@Named("english-output")
+public class EnglishOutputGuardrail implements OutputGuardrail {
     // ...
 }</code></pre>
 
@@ -2125,57 +2125,57 @@ public class NoFantasyRacesOutputGuardrail implements OutputGuardrail {
 }</code></pre>
 
     <div class="callout tip">
-        <div class="callout-title">&#128161; Pourquoi @Named ?</div>
-        <p>LangChain4j-CDI résout les guardrails par leur nom CDI au moment du démarrage. Le nom dans <code>@Named("...")</code> doit correspondre exactement aux chaînes dans <code>inputGuardrailNames</code> et <code>outputGuardrailNames</code>.</p>
+        <div class="callout-title">&#128161; Why @Named?</div>
+        <p>LangChain4j-CDI resolves guardrails by their CDI name at startup. The name in <code>@Named("...")</code> must exactly match the strings in <code>inputGuardrailNames</code> and <code>outputGuardrailNames</code>.</p>
     </div>
 </div>
 </section>
 
-<!-- Step 2: Initialiser le détecteur -->
+<!-- Step 2: Initialize the detector -->
 <section id="ex4-step2" class="section-anchor">
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-purple);">2</span>
-        <span class="step-title">Initialiser le détecteur de langue (Apache Tika)</span>
+        <span class="step-title">Initialize the language detector (Apache Tika)</span>
     </div>
-    <p>Les guardrails de langue (<code>FrenchInputGuardrail</code> et <code>FrenchOutputGuardrail</code>) utilisent Apache Tika pour détecter automatiquement la langue d'un texte. Initialisez le détecteur dans <code>@PostConstruct</code> :</p>
+    <p>The language guardrails (<code>EnglishInputGuardrail</code> and <code>EnglishOutputGuardrail</code>) use Apache Tika to automatically detect the language of a text. Initialize the detector in <code>@PostConstruct</code>:</p>
 
     <pre><code>import org.apache.tika.langdetect.optimaize.OptimaizeLangDetector;
 import org.apache.tika.language.detect.LanguageDetector;
 
 @ApplicationScoped
-@Named("french-input")
-public class FrenchInputGuardrail implements InputGuardrail {
+@Named("english-input")
+public class EnglishInputGuardrail implements InputGuardrail {
 
     private LanguageDetector detector;
 
     @PostConstruct
     void init() {
         detector = new OptimaizeLangDetector().loadModels();
-        //        ↑ Charge les modèles de détection de langue depuis le classpath
+        //        ↑ Loads language detection models from the classpath
     }
 
     // ...
 }</code></pre>
 
-    <p>Faites de même dans <code>FrenchOutputGuardrail</code>.</p>
+    <p>Do the same in <code>EnglishOutputGuardrail</code>.</p>
 
     <div class="callout info">
         <div class="callout-title">&#128161; Thread-safety</div>
-        <p>Le bean est <code>@ApplicationScoped</code> : une seule instance partagée entre toutes les requêtes. Le <code>LanguageDetector</code> d'Apache Tika n'est <strong>pas thread-safe</strong> — vous devrez utiliser <code>synchronized (detector) { ... }</code> lors de la détection.</p>
+        <p>The bean is <code>@ApplicationScoped</code>: a single instance shared across all requests. Apache Tika's <code>LanguageDetector</code> is <strong>not thread-safe</strong> — you will need to use <code>synchronized (detector) { ... }</code> during detection.</p>
     </div>
 </div>
 </section>
 
-<!-- Step 3: Implémenter validate() -->
+<!-- Step 3: Implement validate() -->
 <section id="ex4-step3" class="section-anchor">
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-purple);">3</span>
-        <span class="step-title">Implémenter la méthode <code>validate()</code></span>
+        <span class="step-title">Implement the <code>validate()</code> method</span>
     </div>
 
-    <h4>FrenchInputGuardrail — accepter uniquement le français</h4>
+    <h4>EnglishInputGuardrail — accept only English</h4>
     <pre><code>@Override
 public InputGuardrailResult validate(UserMessage userMessage) {
     String text = userMessage.singleText();
@@ -2183,14 +2183,14 @@ public InputGuardrailResult validate(UserMessage userMessage) {
     synchronized (detector) {
         result = detector.detect(text);
     }
-    // Benefit of the doubt : si Tika n'est pas sûr (texte trop court), on laisse passer
-    if (result.isReasonablyCertain() && !"fr".equals(result.getLanguage())) {
-        return failure("Seul le français est accepté ! Parlez français pour invoquer le skald.");
+    // Benefit of the doubt: if Tika is not sure (text too short), let it through
+    if (result.isReasonablyCertain() && !"en".equals(result.getLanguage())) {
+        return failure("Only English is accepted! Speak English to invoke the skald.");
     }
     return success();
 }</code></pre>
 
-    <h4>FrenchOutputGuardrail — vérifier que le chant est en français</h4>
+    <h4>EnglishOutputGuardrail — verify that the song is in English</h4>
     <pre><code>@Override
 public OutputGuardrailResult validate(AiMessage responseFromLLM) {
     String text = responseFromLLM.text();
@@ -2198,19 +2198,19 @@ public OutputGuardrailResult validate(AiMessage responseFromLLM) {
     synchronized (detector) {
         result = detector.detect(text);
     }
-    // Pour la sortie, on est strict : si pas certain ou pas français → échec
-    if (!result.isReasonablyCertain() || !"fr".equals(result.getLanguage())) {
-        return failure("Le chant doit être en français ! Le skald doit chanter dans la langue de Molière.");
+    // For output, we are strict: if not certain or not English → failure
+    if (!result.isReasonablyCertain() || !"en".equals(result.getLanguage())) {
+        return failure("The song must be in English! The skald must sing in the tongue of the Norsemen.");
     }
     return success();
 }</code></pre>
 
     <div class="callout tip">
-        <div class="callout-title">&#128161; Différence entrée / sortie</div>
-        <p>Pour l'<strong>entrée</strong> : on applique le <em>benefit of the doubt</em> — un seul mot comme « Odin » n'est pas détectable avec certitude, donc on accepte. Pour la <strong>sortie</strong> : le chant est long, Tika est fiable — on rejette si non certain ou si ce n'est pas du français.</p>
+        <div class="callout-title">&#128161; Input / output difference</div>
+        <p>For <strong>input</strong>: we apply the <em>benefit of the doubt</em> — a single word like "Odin" cannot be reliably detected, so we accept it. For <strong>output</strong>: the song is long, Tika is reliable — we reject if not certain or if it is not French.</p>
     </div>
 
-    <h4>NoFantasyRacesInputGuardrail — rejeter les mots interdits en entrée</h4>
+    <h4>NoFantasyRacesInputGuardrail — reject forbidden words in input</h4>
     <pre><code>private static final Set&lt;String&gt; FORBIDDEN_WORDS =
     Set.of("nain", "nains", "elfe", "elf", "elfes");
 
@@ -2226,7 +2226,7 @@ public InputGuardrailResult validate(UserMessage userMessage) {
     return success();
 }</code></pre>
 
-    <h4>NoFantasyRacesOutputGuardrail — rejeter les mots interdits en sortie</h4>
+    <h4>NoFantasyRacesOutputGuardrail — reject forbidden words in output</h4>
     <pre><code>@Override
 public OutputGuardrailResult validate(AiMessage responseFromLLM) {
     String text = responseFromLLM.text().toLowerCase();
@@ -2241,14 +2241,14 @@ public OutputGuardrailResult validate(AiMessage responseFromLLM) {
 </div>
 </section>
 
-<!-- Step 4: Câbler @RegisterAIService -->
+<!-- Step 4: Wire up @RegisterAIService -->
 <section id="ex4-step4" class="section-anchor">
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-purple);">4</span>
-        <span class="step-title">Câbler les guardrails dans <code>@RegisterAIService</code></span>
+        <span class="step-title">Wire up the guardrails in <code>@RegisterAIService</code></span>
     </div>
-    <p>Ouvrez <code>SkaldAssistant.java</code> et décommentez / remplacez le TODO par l'annotation complète :</p>
+    <p>Open <code>SkaldAssistant.java</code> and uncomment / replace the TODO with the complete annotation:</p>
 
     <pre><code>import dev.langchain4j.cdi.RegisterAIService;
 import dev.langchain4j.service.SystemMessage;
@@ -2256,33 +2256,33 @@ import dev.langchain4j.service.UserMessage;
 
 @RegisterAIService(
     chatModelName        = "my-model",
-    inputGuardrailNames  = {"french-input",  "fantasy-input"},
-    outputGuardrailNames = {"french-output", "fantasy-output"})
+    inputGuardrailNames  = {"english-input",  "fantasy-input"},
+    outputGuardrailNames = {"english-output", "fantasy-output"})
 public interface SkaldAssistant {
 
     @SystemMessage("""
-        Tu es un skald viking qui compose des chants épiques en FRANÇAIS.
-        Le chant doit célébrer les thèmes nordiques héroïques : batailles, raids,
-        Valhalla, Thor, Odin, drakkars.
-        Format : 3-4 couplets avec un refrain puissant.
-        Ton : épique, héroïque, guerrier.
+        You are a Viking skald who composes epic songs in ENGLISH.
+        The song must celebrate heroic Norse themes: battles, raids,
+        Valhalla, Thor, Odin, longships.
+        Format: 3-4 verses with a powerful chorus.
+        Tone: epic, heroic, warrior.
         """)
     String composeSong(@UserMessage String request);
 }</code></pre>
 
     <div class="callout info">
-        <div class="callout-title">&#128161; Ordre d'exécution</div>
-        <p>Les guardrails sont exécutés dans l'ordre des tableaux. Ici, <code>french-input</code> est évalué avant <code>fantasy-input</code>. Si le premier échoue, le second n'est pas évalué. Le LLM n'est appelé que si <strong>tous</strong> les guardrails d'entrée passent.</p>
+        <div class="callout-title">&#128161; Execution order</div>
+        <p>Guardrails are executed in the order of the arrays. Here, <code>english-input</code> is evaluated before <code>fantasy-input</code>. If the first fails, the second is not evaluated. The LLM is only called if <strong>all</strong> input guardrails pass.</p>
     </div>
 
-    <h4>Compiler et démarrer</h4>
+    <h4>Build and Start</h4>
     <pre><code>mvn clean install
 ./target/server/bin/standalone.sh          # Linux / macOS
 target\server\bin\standalone.bat           # Windows</code></pre>
 
     <div class="callout warning">
-        <div class="callout-title">&#9888; Configuration déjà fournie</div>
-        <p>Le fichier <code>microprofile-config.properties</code> est déjà configuré avec le modèle Mistral AI. Assurez-vous que <code>MISTRAL_API_KEY</code> est défini dans votre environnement.</p>
+        <div class="callout-title">&#9888; Configuration already provided</div>
+        <p>The <code>microprofile-config.properties</code> file is already configured with the Mistral AI model. Make sure <code>MISTRAL_API_KEY</code> is defined in your environment.</p>
     </div>
 </div>
 </section>
@@ -2292,47 +2292,47 @@ target\server\bin\standalone.bat           # Windows</code></pre>
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-green);">&#10003;</span>
-        <span class="step-title">Tester et valider l'exercice 4</span>
+        <span class="step-title">Test and Validate Exercise 4</span>
     </div>
 
     <h4>Via curl</h4>
-    <pre><code># ✅ Requête valide en français
-curl -X POST -H "Content-Type: text/plain" \
-  -d "Compose un chant sur la gloire d'Odin et les batailles vikings" \
-  http://localhost:8080/demo-4/api/song
-
-# ❌ InputGuardrail langue : requête en anglais rejetée
+    <pre><code># ✅ Valid request in English
 curl -X POST -H "Content-Type: text/plain" \
   -d "Sing me a heroic Viking song about Odin" \
   http://localhost:8080/demo-4/api/song
 
-# ❌ InputGuardrail races : mention de nains rejetée
+# ❌ Language InputGuardrail: French request rejected
+curl -X POST -H "Content-Type: text/plain" \
+  -d "Compose un chant sur la gloire d'Odin et les batailles vikings" \
+  http://localhost:8080/demo-4/api/song
+
+# ❌ Races InputGuardrail: mention of dwarves rejected
 curl -X POST -H "Content-Type: text/plain" \
   -d "Compose un chant sur les nains qui forgeaient des armes vikings" \
   http://localhost:8080/demo-4/api/song
 
-# Vérification santé
+# Health check
 curl http://localhost:8080/demo-4/api/song/health</code></pre>
 
-    <h4>Via l'interface web</h4>
-    <p>Ouvrez <a href="http://localhost:8080/demo-4/" target="_blank">http://localhost:8080/demo-4/</a> pour accéder à l'interface interactive qui affiche les guardrails actifs et leurs messages d'erreur.</p>
+    <h4>Via the web interface</h4>
+    <p>Open <a href="http://localhost:8080/demo-4/" target="_blank">http://localhost:8080/demo-4/</a> to access the interactive interface that displays active guardrails and their error messages.</p>
 
     <ul class="checklist">
-        <li>Une requête en français sur un thème nordique produit un chant épique</li>
-        <li>Une requête en anglais retourne <em>« Seul le français est accepté ! »</em></li>
-        <li>Une requête mentionnant des nains ou des elfes est rejetée</li>
-        <li>Un seul mot ambigu comme « Odin » passe (benefit of the doubt)</li>
-        <li>Le code HTTP 400 est retourné avec le message du guardrail qui a échoué</li>
+        <li>A French request on a Nordic theme produces an epic song</li>
+        <li>An English request returns <em>"Only French is accepted!"</em></li>
+        <li>A request mentioning dwarves or elves is rejected</li>
+        <li>A single ambiguous word like "Odin" passes (benefit of the doubt)</li>
+        <li>HTTP 400 status code is returned with the failed guardrail's message</li>
     </ul>
 
     <div class="callout tip">
-        <div class="callout-title">&#128161; Bloqué ?</div>
-        <p>Passez à la solution : <code>cd ../solution && mvn clean install</code> puis <code>./target/server/bin/standalone.sh</code> (Linux/macOS) ou <code>target\server\bin\standalone.bat</code> (Windows)</p>
+        <div class="callout-title">&#128161; Stuck?</div>
+        <p>Switch to the solution: <code>cd ../solution && mvn clean install</code> then <code>./target/server/bin/standalone.sh</code> (Linux/macOS) or <code>target\server\bin\standalone.bat</code> (Windows)</p>
     </div>
 
     <div class="callout success">
-        <div class="callout-title">&#127881; Félicitations !</div>
-        <p>Vous avez construit quatre applications aliment&eacute;es par l'IA avec LangChain4j-CDI. Passez &agrave; l'exercice 5 pour d&eacute;couvrir l'orchestration multi-agents avec le protocole A2A !</p>
+        <div class="callout-title">&#127881; Congratulations!</div>
+        <p>You have built four AI-powered applications with LangChain4j-CDI. Move on to exercise 5 to discover multi-agent orchestration with the A2A protocol!</p>
     </div>
 </div>
 </section>
@@ -2341,78 +2341,78 @@ curl http://localhost:8080/demo-4/api/song/health</code></pre>
 <!-- EXERCISE 5: A2A PROTOCOL                                      -->
 <!-- ============================================================ -->
 <section id="ex5-intro" class="section-anchor">
-<h2>Exercice 5 : A2A — Orchestration multi-agents</h2>
+<h2>Exercise 5: A2A — Multi-agent Orchestration</h2>
 
-<p><strong>Message cl&eacute;</strong> : &laquo; MCP connecte les agents aux outils. A2A connecte les agents <em>entre eux</em> &mdash; les microservices version IA &raquo;</p>
+<p><strong>Key message</strong>: "MCP connects agents to tools. A2A connects agents <em>to each other</em> — the microservices of AI"</p>
 
 <div class="callout info">
-    <div class="callout-title">&#128204; Objectif</div>
-    <p>Construisez trois services WildFly ind&eacute;pendants communicant via le protocole A2A (Agent-to-Agent) : un <strong>Creative Writer</strong> qui g&eacute;n&egrave;re des histoires, un <strong>Style Scorer</strong> qui &eacute;value le style, et un <strong>Orchestrateur</strong> qui coordonne le tout avec une boucle de r&eacute;vision automatique.</p>
+    <div class="callout-title">&#128204; Goal</div>
+    <p>Build three independent WildFly services communicating via the A2A (Agent-to-Agent) protocol: a <strong>Creative Writer</strong> that generates stories, a <strong>Style Scorer</strong> that evaluates style, and an <strong>Orchestrator</strong> that coordinates everything with an automatic revision loop.</p>
 </div>
 
 <pre><code>cd demo-project/demo-5-a2a/base
-# Ouvrir ce r&eacute;pertoire dans votre IDE</code></pre>
+# Open this directory in your IDE</code></pre>
 
-<h3>Concept : MCP vs A2A</h3>
+<h3>Concept: MCP vs A2A</h3>
 
 <div class="compare-grid">
     <div class="compare-box">
         <h4 style="color: var(--accent-orange);">MCP (Model Context Protocol)</h4>
-        <p style="font-size: 0.85rem; color: var(--text-secondary);">Un agent appelle des <strong>outils</strong> externes (bases de donn&eacute;es, APIs, fichiers). Communication agent &rarr; outil.</p>
+        <p style="font-size: 0.85rem; color: var(--text-secondary);">An agent calls external <strong>tools</strong> (databases, APIs, files). Agent &rarr; tool communication.</p>
         <pre><code>Agent &rarr; MCP Server &rarr; Tool</code></pre>
     </div>
     <div class="compare-box">
         <h4 style="color: var(--accent-red);">A2A (Agent-to-Agent)</h4>
-        <p style="font-size: 0.85rem; color: var(--text-secondary);">Un agent <strong>d&eacute;l&egrave;gue</strong> &agrave; d'autres agents sp&eacute;cialis&eacute;s, chacun sur son propre serveur. Communication agent &harr; agent.</p>
-        <pre><code>Orchestrateur &harr; Agent A2A &harr; Agent A2A</code></pre>
+        <p style="font-size: 0.85rem; color: var(--text-secondary);">An agent <strong>delegates</strong> to other specialized agents, each on its own server. Agent &harr; agent communication.</p>
+        <pre><code>Orchestrator &harr; A2A Agent &harr; A2A Agent</code></pre>
     </div>
 </div>
 
-<h3>Architecture de Story Forge</h3>
+<h3>Story Forge Architecture</h3>
 
-<p>L'application <strong>Story Forge</strong> orchestre trois services :</p>
+<p>The <strong>Story Forge</strong> application orchestrates three services:</p>
 
 <ol>
-    <li><strong>Creative Writer</strong> (port 8080) &mdash; Forge une saga nordique courte sur un sujet donn&eacute;</li>
-    <li><strong>Style Scorer</strong> (port 8081) &mdash; &Eacute;value l'ad&eacute;quation de la saga avec un style (score 0.0&ndash;1.0)</li>
-    <li><strong>Orchestrateur</strong> (port 8082) &mdash; Coordonne le pipeline : &eacute;criture &rarr; boucle (scorer + &eacute;diteur local) jusqu'&agrave; score &ge; 0.8</li>
+    <li><strong>Creative Writer</strong> (port 8080) &mdash; Forges a short Norse saga on a given topic</li>
+    <li><strong>Style Scorer</strong> (port 8081) &mdash; Evaluates how well the saga matches a style (score 0.0&ndash;1.0)</li>
+    <li><strong>Orchestrator</strong> (port 8082) &mdash; Coordinates the pipeline: writing &rarr; loop (scorer + local editor) until score &ge; 0.8</li>
 </ol>
 
-<h3>Fichiers cl&eacute;s</h3>
+<h3>Key Files</h3>
 
 <h4>a2a-creative-writer</h4>
 <table>
-    <thead><tr><th>Fichier</th><th>R&ocirc;le</th><th>TODO</th></tr></thead>
+    <thead><tr><th>File</th><th>Role</th><th>TODO</th></tr></thead>
     <tbody>
-        <tr><td><code>CreativeWriter.java</code></td><td>Service IA LangChain4j</td><td>Ajouter <code>@RegisterAIService</code> et <code>@UserMessage</code></td></tr>
-        <tr><td><code>CreativeWriterAgentCardProducer.java</code></td><td>D&eacute;crit l'agent au r&eacute;seau A2A</td><td>Construire l'<code>AgentCard</code></td></tr>
-        <tr><td><code>CreativeWriterExecutorProducer.java</code></td><td>Re&ccedil;oit et traite les requ&ecirc;tes A2A</td><td>Impl&eacute;menter <code>execute()</code></td></tr>
+        <tr><td><code>CreativeWriter.java</code></td><td>LangChain4j AI service</td><td>Add <code>@RegisterAIService</code> and <code>@UserMessage</code></td></tr>
+        <tr><td><code>CreativeWriterAgentCardProducer.java</code></td><td>Describes the agent to the A2A network</td><td>Build the <code>AgentCard</code></td></tr>
+        <tr><td><code>CreativeWriterExecutorProducer.java</code></td><td>Receives and processes A2A requests</td><td>Implement <code>execute()</code></td></tr>
     </tbody>
 </table>
 
 <h4>a2a-style-scorer</h4>
 <table>
-    <thead><tr><th>Fichier</th><th>R&ocirc;le</th><th>TODO</th></tr></thead>
+    <thead><tr><th>File</th><th>Role</th><th>TODO</th></tr></thead>
     <tbody>
-        <tr><td><code>StyleScorer.java</code></td><td>Service IA LangChain4j</td><td>Ajouter <code>@RegisterAIService</code> et <code>@UserMessage</code></td></tr>
-        <tr><td><code>StyleScorerAgentCardProducer.java</code></td><td>D&eacute;crit l'agent au r&eacute;seau A2A</td><td>Construire l'<code>AgentCard</code></td></tr>
-        <tr><td><code>StyleScorerExecutorProducer.java</code></td><td>Re&ccedil;oit et traite les requ&ecirc;tes A2A</td><td>Impl&eacute;menter <code>execute()</code></td></tr>
+        <tr><td><code>StyleScorer.java</code></td><td>LangChain4j AI service</td><td>Add <code>@RegisterAIService</code> and <code>@UserMessage</code></td></tr>
+        <tr><td><code>StyleScorerAgentCardProducer.java</code></td><td>Describes the agent to the A2A network</td><td>Build the <code>AgentCard</code></td></tr>
+        <tr><td><code>StyleScorerExecutorProducer.java</code></td><td>Receives and processes A2A requests</td><td>Implement <code>execute()</code></td></tr>
     </tbody>
 </table>
 
 <h4>a2a-orchestrator</h4>
 <table>
-    <thead><tr><th>Fichier</th><th>R&ocirc;le</th><th>TODO</th></tr></thead>
+    <thead><tr><th>File</th><th>Role</th><th>TODO</th></tr></thead>
     <tbody>
-        <tr><td><code>Agents.java</code></td><td>Interfaces des agents du pipeline</td><td>Ajouter <code>@Agent</code>, <code>@UserMessage</code>, <code>AgenticScopeAccess</code></td></tr>
-        <tr><td><code>OrchestratorService.java</code></td><td>C&acirc;ble le pipeline agentic</td><td>Cr&eacute;er les builders <code>a2a</code>, <code>loop</code>, <code>sequence</code></td></tr>
-        <tr><td><code>StyledWriterEndpoint.java</code></td><td>Point d'acc&egrave;s REST (d&eacute;j&agrave; c&acirc;bl&eacute;)</td><td>Rien &mdash; d&eacute;j&agrave; impl&eacute;ment&eacute;</td></tr>
+        <tr><td><code>Agents.java</code></td><td>Pipeline agent interfaces</td><td>Add <code>@Agent</code>, <code>@UserMessage</code>, <code>AgenticScopeAccess</code></td></tr>
+        <tr><td><code>OrchestratorService.java</code></td><td>Wires the agentic pipeline</td><td>Create the <code>a2a</code>, <code>loop</code>, <code>sequence</code> builders</td></tr>
+        <tr><td><code>StyledWriterEndpoint.java</code></td><td>REST endpoint (already wired)</td><td>Nothing &mdash; already implemented</td></tr>
     </tbody>
 </table>
 
 <div class="callout warning">
-    <div class="callout-title">&#9888; Pr&eacute;requis</div>
-    <p>Cet exercice utilise <strong>Ollama</strong> avec le mod&egrave;le <code>qwen2.5:7b</code>. Assurez-vous qu'Ollama tourne (<code>ollama serve</code>) et que le mod&egrave;le est t&eacute;l&eacute;charg&eacute; (<code>ollama pull qwen2.5:7b</code>).</p>
+    <div class="callout-title">&#9888; Prerequisites</div>
+    <p>This exercise uses <strong>Ollama</strong> with the <code>qwen2.5:7b</code> model. Make sure Ollama is running (<code>ollama serve</code>) and the model is downloaded (<code>ollama pull qwen2.5:7b</code>).</p>
 </div>
 </section>
 
@@ -2421,10 +2421,10 @@ curl http://localhost:8080/demo-4/api/song/health</code></pre>
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-red);">1</span>
-        <span class="step-title">Impl&eacute;menter le service IA <code>CreativeWriter</code></span>
+        <span class="step-title">Implement the <code>CreativeWriter</code> AI service</span>
     </div>
 
-    <p>Ouvrez <code>a2a-creative-writer/src/main/java/com/example/demo5/writer/CreativeWriter.java</code> et compl&eacute;tez l'interface :</p>
+    <p>Open <code>a2a-creative-writer/src/main/java/com/example/demo5/writer/CreativeWriter.java</code> and complete the interface:</p>
 
     <pre><code>package com.example.demo5.writer;
 
@@ -2447,7 +2447,7 @@ public interface CreativeWriter {
 
     <div class="callout info">
         <div class="callout-title">&#128161; @RegisterAIService</div>
-        <p>Comme dans les exercices pr&eacute;c&eacute;dents, <code>@RegisterAIService</code> transforme l'interface en bean CDI injectable. Le <code>chatModelName = "ollama"</code> r&eacute;f&eacute;rence la configuration dans <code>microprofile-config.properties</code>.</p>
+        <p>As in previous exercises, <code>@RegisterAIService</code> transforms the interface into an injectable CDI bean. The <code>chatModelName = "ollama"</code> references the configuration in <code>microprofile-config.properties</code>.</p>
     </div>
 </div>
 </section>
@@ -2457,10 +2457,10 @@ public interface CreativeWriter {
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-red);">2</span>
-        <span class="step-title">Impl&eacute;menter le service IA <code>StyleScorer</code></span>
+        <span class="step-title">Implement the <code>StyleScorer</code> AI service</span>
     </div>
 
-    <p>Ouvrez <code>a2a-style-scorer/src/main/java/com/example/demo5/scorer/StyleScorer.java</code> et compl&eacute;tez l'interface :</p>
+    <p>Open <code>a2a-style-scorer/src/main/java/com/example/demo5/scorer/StyleScorer.java</code> and complete the interface:</p>
 
     <pre><code>package com.example.demo5.scorer;
 
@@ -2484,8 +2484,8 @@ public interface StyleScorer {
 }</code></pre>
 
     <div class="callout tip">
-        <div class="callout-title">&#128161; Type de retour <code>double</code></div>
-        <p>LangChain4j parse automatiquement la r&eacute;ponse du LLM en <code>double</code>. Le prompt demande explicitement un score num&eacute;rique pour faciliter le parsing.</p>
+        <div class="callout-title">&#128161; Return type <code>double</code></div>
+        <p>LangChain4j automatically parses the LLM response into a <code>double</code>. The prompt explicitly asks for a numeric score to facilitate parsing.</p>
     </div>
 </div>
 </section>
@@ -2495,13 +2495,13 @@ public interface StyleScorer {
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-red);">3</span>
-        <span class="step-title">Cr&eacute;er l'AgentCard et l'AgentExecutor</span>
+        <span class="step-title">Create the AgentCard and AgentExecutor</span>
     </div>
 
-    <p>Chaque agent A2A a besoin de deux composants CDI : une <strong>AgentCard</strong> (qui d&eacute;crit l'agent au r&eacute;seau) et un <strong>AgentExecutor</strong> (qui traite les requ&ecirc;tes).</p>
+    <p>Each A2A agent needs two CDI components: an <strong>AgentCard</strong> (which describes the agent to the network) and an <strong>AgentExecutor</strong> (which processes requests).</p>
 
     <h4>AgentCard &mdash; Creative Writer</h4>
-    <p>Ouvrez <code>CreativeWriterAgentCardProducer.java</code> et impl&eacute;mentez <code>agentCard()</code> :</p>
+    <p>Open <code>CreativeWriterAgentCardProducer.java</code> and implement <code>agentCard()</code>:</p>
 
     <pre><code>@Produces
 @PublicAgentCard
@@ -2533,48 +2533,48 @@ public AgentCard agentCard() {
 }</code></pre>
 
     <h4>AgentExecutor &mdash; Creative Writer</h4>
-    <p>Ouvrez <code>CreativeWriterExecutorProducer.java</code> et d&eacute;commentez les &eacute;tapes 1&ndash;4 dans <code>execute()</code> :</p>
+    <p>Open <code>CreativeWriterExecutorProducer.java</code> and uncomment steps 1&ndash;4 in <code>execute()</code>:</p>
 
     <pre><code>@Override
 public void execute(RequestContext context, EventQueue eventQueue) throws JSONRPCError {
     TaskUpdater updater = new TaskUpdater(context, eventQueue);
 
-    // &Eacute;TAPE 1 : Soumettre et d&eacute;marrer
+    // STEP 1: Submit and start
     if (context.getTask() == null) { updater.submit(); }
     updater.startWork();
 
-    // &Eacute;TAPE 2 : Extraire le texte du message A2A
+    // STEP 2: Extract text from the A2A message
     String userMessage = extractTextFromMessage(context.getMessage());
 
-    // &Eacute;TAPE 3 : Appeler le service IA
+    // STEP 3: Call the AI service
     String response = creativeWriter.generateStory(userMessage);
 
-    // &Eacute;TAPE 4 : R&eacute;pondre et compl&eacute;ter
+    // STEP 4: Respond and complete
     TextPart responsePart = new TextPart(response, null);
     updater.addArtifact(List.of(responsePart), null, null, null);
     updater.complete();
 }</code></pre>
 
-    <h4>R&eacute;p&eacute;ter pour le Style Scorer</h4>
-    <p>Appliquez le m&ecirc;me pattern dans <code>StyleScorerAgentCardProducer.java</code> (skill id : <code>"style_scorer"</code>) et <code>StyleScorerExecutorProducer.java</code> (extraire deux arguments : story et style).</p>
+    <h4>Repeat for the Style Scorer</h4>
+    <p>Apply the same pattern in <code>StyleScorerAgentCardProducer.java</code> (skill id: <code>"style_scorer"</code>) and <code>StyleScorerExecutorProducer.java</code> (extract two arguments: story and style).</p>
 
     <div class="callout info">
-        <div class="callout-title">&#128161; Pattern serveur A2A</div>
-        <p>Un serveur A2A Jakarta EE se r&eacute;sume &agrave; trois composants CDI : le <code>@RegisterAIService</code> (logique IA), un <code>@Produces @PublicAgentCard</code> (description), et un <code>@Produces AgentExecutor</code> (pont entre A2A et le service IA).</p>
+        <div class="callout-title">&#128161; A2A server pattern</div>
+        <p>A Jakarta EE A2A server boils down to three CDI components: the <code>@RegisterAIService</code> (AI logic), a <code>@Produces @PublicAgentCard</code> (description), and a <code>@Produces AgentExecutor</code> (bridge between A2A and the AI service).</p>
     </div>
 </div>
 </section>
 
-<!-- Step 4: Orchestrateur -->
+<!-- Step 4: Orchestrator -->
 <section id="ex5-step4" class="section-anchor">
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-red);">4</span>
-        <span class="step-title">C&acirc;bler l'orchestrateur agentic</span>
+        <span class="step-title">Wire up the agentic orchestrator</span>
     </div>
 
-    <h4>D&eacute;finir les interfaces d'agents</h4>
-    <p>Ouvrez <code>a2a-orchestrator/src/.../orchestrator/Agents.java</code> et ajoutez les annotations :</p>
+    <h4>Define the agent interfaces</h4>
+    <p>Open <code>a2a-orchestrator/src/.../orchestrator/Agents.java</code> and add the annotations:</p>
 
     <pre><code>import dev.langchain4j.agentic.Agent;
 import dev.langchain4j.agentic.scope.AgenticScopeAccess;
@@ -2620,39 +2620,39 @@ public class Agents {
     }
 }</code></pre>
 
-    <h4>C&acirc;bler le pipeline dans <code>OrchestratorService.java</code></h4>
-    <p>D&eacute;commentez les 6 &eacute;tapes dans <code>init()</code> :</p>
+    <h4>Wire the pipeline in <code>OrchestratorService.java</code></h4>
+    <p>Uncomment the 6 steps in <code>init()</code>:</p>
 
     <pre><code>@PostConstruct
 void init() {
-    // &Eacute;TAPE 1 : ChatModel local pour le StyleEditor
+    // STEP 1: Local ChatModel for the StyleEditor
     ChatModel chatModel = OllamaChatModel.builder()
             .baseUrl(ollamaBaseUrl).modelName(ollamaModelName)
             .timeout(Duration.ofMinutes(10)).temperature(0.0)
             .logRequests(true).logResponses(true).build();
 
-    // &Eacute;TAPE 2 : Agent A2A distant &mdash; Creative Writer
+    // STEP 2: Remote A2A agent — Creative Writer
     A2ACreativeWriter creativeWriter = AgenticServices
             .a2aBuilder(creativeWriterUrl, A2ACreativeWriter.class)
             .outputKey("story").build();
 
-    // &Eacute;TAPE 3 : Agent A2A distant &mdash; Style Scorer
+    // STEP 3: Remote A2A agent — Style Scorer
     A2AStyleScorer styleScorer = AgenticServices
             .a2aBuilder(styleScorerUrl, A2AStyleScorer.class)
             .outputKey("score").build();
 
-    // &Eacute;TAPE 4 : Agent local &mdash; Style Editor
+    // STEP 4: Local agent — Style Editor
     StyleEditor styleEditor = AgenticServices.agentBuilder(StyleEditor.class)
             .chatModel(chatModel).outputKey("story").build();
 
-    // &Eacute;TAPE 5 : Boucle de r&eacute;vision (max 5 it&eacute;rations, sort si score &ge; 0.8)
+    // STEP 5: Review loop (max 5 iterations, exit if score &ge; 0.8)
     UntypedAgent styleReviewLoop = AgenticServices.loopBuilder()
             .subAgents(styleScorer, styleEditor)
             .maxIterations(5)
             .exitCondition(scope -&gt; scope.readState("score", 0.0) &gt;= 0.8)
             .build();
 
-    // &Eacute;TAPE 6 : S&eacute;quence compl&egrave;te
+    // STEP 6: Complete sequence
     styledWriter = AgenticServices.sequenceBuilder(StyledWriter.class)
             .subAgents(creativeWriter, styleReviewLoop)
             .outputKey("story").build();
@@ -2660,39 +2660,39 @@ void init() {
 
     <div class="callout info">
         <div class="callout-title">&#128161; LangChain4j Agentic</div>
-        <p>Trois builders pour orchestrer des agents :</p>
+        <p>Three builders to orchestrate agents:</p>
         <ul>
-            <li><code>a2aBuilder()</code> &mdash; proxy vers un agent A2A distant</li>
-            <li><code>loopBuilder()</code> &mdash; boucle avec condition de sortie</li>
-            <li><code>sequenceBuilder()</code> &mdash; pipeline s&eacute;quentiel</li>
+            <li><code>a2aBuilder()</code> &mdash; proxy to a remote A2A agent</li>
+            <li><code>loopBuilder()</code> &mdash; loop with exit condition</li>
+            <li><code>sequenceBuilder()</code> &mdash; sequential pipeline</li>
         </ul>
-        <p>L'<code>outputKey</code> permet de partager des donn&eacute;es entre agents via le scope agentic.</p>
+        <p>The <code>outputKey</code> allows sharing data between agents via the agentic scope.</p>
     </div>
 
-    <h4>D&eacute;marrer les trois services</h4>
-    <p>Chaque service tourne sur un port diff&eacute;rent. Ouvrez <strong>trois terminaux</strong> :</p>
+    <h4>Start the three services</h4>
+    <p>Each service runs on a different port. Open <strong>three terminals</strong>:</p>
 
-    <pre><code># Terminal 1 : Creative Writer (port 8080)
+    <pre><code># Terminal 1: Creative Writer (port 8080)
 cd demo-project/demo-5-a2a/base/a2a-creative-writer
 mvn clean install
 ./target/server/bin/standalone.sh                                           # Linux / macOS
 target\server\bin\standalone.bat                                            # Windows
 
-# Terminal 2 : Style Scorer (port 8081)
+# Terminal 2: Style Scorer (port 8081)
 cd demo-project/demo-5-a2a/base/a2a-style-scorer
 mvn clean install
 ./target/server/bin/standalone.sh -Djboss.socket.binding.port-offset=1     # Linux / macOS
 target\server\bin\standalone.bat -Djboss.socket.binding.port-offset=1      # Windows
 
-# Terminal 3 : Orchestrateur (port 8082)
+# Terminal 3: Orchestrator (port 8082)
 cd demo-project/demo-5-a2a/base/a2a-orchestrator
 mvn clean install
 ./target/server/bin/standalone.sh -Djboss.socket.binding.port-offset=2     # Linux / macOS
 target\server\bin\standalone.bat -Djboss.socket.binding.port-offset=2      # Windows</code></pre>
 
     <div class="callout warning">
-        <div class="callout-title">&#9888; Ordre de d&eacute;marrage</div>
-        <p>D&eacute;marrez le Creative Writer et le Style Scorer <strong>avant</strong> l'Orchestrateur. L'orchestrateur se connecte aux agents A2A au d&eacute;marrage.</p>
+        <div class="callout-title">&#9888; Startup order</div>
+        <p>Start the Creative Writer and Style Scorer <strong>before</strong> the Orchestrator. The orchestrator connects to the A2A agents at startup.</p>
     </div>
 </div>
 </section>
@@ -2702,35 +2702,35 @@ target\server\bin\standalone.bat -Djboss.socket.binding.port-offset=2      # Win
 <div class="step-box">
     <div class="step-header">
         <span class="step-number" style="background: var(--accent-green);">&#10003;</span>
-        <span class="step-title">Tester et valider l'exercice 5</span>
+        <span class="step-title">Test and Validate Exercise 5</span>
     </div>
 
     <h4>Via curl</h4>
-    <pre><code># Forger une saga avec un style
-curl "http://localhost:8082/api/styled-story?topic=Erik+le+Rouge+traverse+les+mers&amp;style=epique"
+    <pre><code># Forge a saga with a style
+curl "http://localhost:8082/api/styled-story?topic=Erik+the+Red+crosses+the+seas&amp;style=epic"
 
-# Autre exemple
-curl "http://localhost:8082/api/styled-story?topic=la+bataille+de+Ragnarok&amp;style=tragique"</code></pre>
+# Another example
+curl "http://localhost:8082/api/styled-story?topic=the+battle+of+Ragnarok&amp;style=tragic"</code></pre>
 
-    <h4>Via l'interface web</h4>
-    <p>Ouvrez <a href="http://localhost:8082" target="_blank">http://localhost:8082</a> pour acc&eacute;der &agrave; l'interface Story Forge. Saisissez un sujet et un style, puis observez la g&eacute;n&eacute;ration.</p>
+    <h4>Via the web interface</h4>
+    <p>Open <a href="http://localhost:8082" target="_blank">http://localhost:8082</a> to access the Story Forge interface. Enter a topic and a style, then watch the generation.</p>
 
     <ul class="checklist">
-        <li>Les trois services WildFly d&eacute;marrent sans erreur (ports 8080, 8081, 8082)</li>
-        <li>L'interface web Story Forge s'affiche sur le port 8082</li>
-        <li>Une requ&ecirc;te produit une saga avec un score de style</li>
-        <li>Les logs montrent la boucle de r&eacute;vision (scorer &rarr; editor &rarr; scorer...)</li>
-        <li>Le score final est &ge; 0.8 (ou max 5 it&eacute;rations atteintes)</li>
+        <li>All three WildFly services start without errors (ports 8080, 8081, 8082)</li>
+        <li>The Story Forge web interface displays on port 8082</li>
+        <li>A request produces a saga with a style score</li>
+        <li>Logs show the revision loop (scorer &rarr; editor &rarr; scorer...)</li>
+        <li>The final score is &ge; 0.8 (or max 5 iterations reached)</li>
     </ul>
 
     <div class="callout tip">
-        <div class="callout-title">&#128161; Bloqu&eacute; ?</div>
-        <p>Passez &agrave; la solution : utilisez les modules sous <code>demo-5-a2a/solution/</code> au lieu de <code>base/</code>.</p>
+        <div class="callout-title">&#128161; Stuck?</div>
+        <p>Switch to the solution: use the modules under <code>demo-5-a2a/solution/</code> instead of <code>base/</code>.</p>
     </div>
 
     <div class="callout success">
-        <div class="callout-title">&#127881; F&eacute;licitations !</div>
-        <p>Vous avez construit cinq applications aliment&eacute;es par l'IA avec LangChain4j-CDI : un skald viking, un guide d'exp&eacute;ditions r&eacute;silient, un jeu de d&eacute;s avec MCP, un skald avec guardrails, et maintenant un pipeline multi-agents via A2A. Tous avec les patterns Jakarta EE que vous connaissez d&eacute;j&agrave;.</p>
+        <div class="callout-title">&#127881; Congratulations!</div>
+        <p>You have built five AI-powered applications with LangChain4j-CDI: a Viking skald, a resilient expedition guide, a dice game with MCP, a skald with guardrails, and now a multi-agent pipeline via A2A. All with the Jakarta EE patterns you already know.</p>
     </div>
 </div>
 </section>
@@ -2739,23 +2739,23 @@ curl "http://localhost:8082/api/styled-story?topic=la+bataille+de+Ragnarok&amp;s
 <!-- WHAT'S NEXT                                                   -->
 <!-- ============================================================ -->
 <section id="whats-next" class="section-anchor">
-<h2>Et apr&egrave;s ?</h2>
+<h2>What's Next?</h2>
 
-<h3>Modules LangChain4j-CDI</h3>
+<h3>LangChain4j-CDI Modules</h3>
 
 <table>
-    <thead><tr><th>Module</th><th>Artefact</th><th>Utilité</th></tr></thead>
+    <thead><tr><th>Module</th><th>Artifact</th><th>Purpose</th></tr></thead>
     <tbody>
         <tr><td><span class="badge badge-orange">core</span></td><td>langchain4j-cdi-core</td><td>API + annotations</td></tr>
         <tr><td><span class="badge badge-blue">portable</span></td><td>langchain4j-cdi-portable-ext</td><td>WildFly, Payara, GlassFish, Liberty</td></tr>
         <tr><td><span class="badge badge-green">build</span></td><td>langchain4j-cdi-build-compatible-ext</td><td>Quarkus, Helidon</td></tr>
         <tr><td><span class="badge badge-purple">config</span></td><td>langchain4j-cdi-config</td><td>MicroProfile Config SPI</td></tr>
         <tr><td><span class="badge badge-orange">FT</span></td><td>langchain4j-cdi-fault-tolerance</td><td>Retry, Timeout, CircuitBreaker</td></tr>
-        <tr><td><span class="badge badge-blue">telemetry</span></td><td>langchain4j-cdi-telemetry</td><td>Spans et métriques OpenTelemetry</td></tr>
+        <tr><td><span class="badge badge-blue">telemetry</span></td><td>langchain4j-cdi-telemetry</td><td>OpenTelemetry spans and metrics</td></tr>
     </tbody>
 </table>
 
-<h3>Ressources</h3>
+<h3>Resources</h3>
 
 <ul>
     <li><a href="https://github.com/langchain4j/langchain4j-cdi" target="_blank">LangChain4j-CDI on GitHub</a></li>
@@ -2769,98 +2769,98 @@ curl "http://localhost:8082/api/styled-story?topic=la+bataille+de+Ragnarok&amp;s
 <!-- TROUBLESHOOTING                                               -->
 <!-- ============================================================ -->
 <section id="troubleshooting" class="section-anchor">
-<h2>Dépannage</h2>
+<h2>Troubleshooting</h2>
 
 <table>
-    <thead><tr><th>Problème</th><th>Cause</th><th>Solution</th></tr></thead>
+    <thead><tr><th>Problem</th><th>Cause</th><th>Solution</th></tr></thead>
     <tbody>
         <tr>
             <td><code>ClassNotFoundException: ...faulttolerance.Retry</code></td>
-            <td>Couches Galleon manquantes</td>
-            <td>Ajouter <code>microprofile-fault-tolerance</code> dans <code>&lt;layers&gt;</code></td>
+            <td>Missing Galleon layers</td>
+            <td>Add <code>microprofile-fault-tolerance</code> in <code>&lt;layers&gt;</code></td>
         </tr>
         <tr>
-            <td>Propriétés ignorées silencieusement</td>
-            <td>Préfixe <code>.config.</code> manquant</td>
-            <td>Utiliser <code>...plugin.X.config.prop=val</code></td>
+            <td>Properties silently ignored</td>
+            <td>Missing <code>.config.</code> prefix</td>
+            <td>Use <code>...plugin.X.config.prop=val</code></td>
         </tr>
         <tr>
-            <td>La mémoire se réinitialise à chaque message</td>
-            <td><code>get()</code> crée une nouvelle instance</td>
-            <td>Utiliser <code>computeIfAbsent()</code> dans le provider</td>
+            <td>Memory resets on every message</td>
+            <td><code>get()</code> creates a new instance</td>
+            <td>Use <code>computeIfAbsent()</code> in the provider</td>
         </tr>
         <tr>
-            <td><code>ChatMessage.text()</code> ne compile pas</td>
-            <td><code>ChatMessage</code> n'a pas de <code>text()</code></td>
-            <td>Pattern-match : <code>SystemMessage</code>, <code>UserMessage</code>, etc.</td>
+            <td><code>ChatMessage.text()</code> does not compile</td>
+            <td><code>ChatMessage</code> has no <code>text()</code></td>
+            <td>Pattern-match: <code>SystemMessage</code>, <code>UserMessage</code>, etc.</td>
         </tr>
         <tr>
-            <td>404 sur la racine du contexte</td>
-            <td>Pas de <code>&lt;name&gt;</code> dans le plugin wildfly</td>
-            <td>Ajouter <code>&lt;name&gt;demo-N&lt;/name&gt;</code></td>
+            <td>404 on context root</td>
+            <td>No <code>&lt;name&gt;</code> in the wildfly plugin</td>
+            <td>Add <code>&lt;name&gt;demo-N&lt;/name&gt;</code></td>
         </tr>
         <tr>
-            <td>Le serveur MCP ne répond pas</td>
-            <td>Le serveur ne tourne pas sur le port 8090</td>
-            <td>Démarrer le serveur MCP d'abord</td>
+            <td>MCP server not responding</td>
+            <td>Server not running on port 8090</td>
+            <td>Start the MCP server first</td>
         </tr>
         <tr>
-            <td><code>MISTRAL_API_KEY</code> introuvable</td>
-            <td>Variable d'environnement non définie</td>
+            <td><code>MISTRAL_API_KEY</code> not found</td>
+            <td>Environment variable not set</td>
             <td><code>export MISTRAL_API_KEY=your-key</code></td>
         </tr>
         <tr>
-            <td>Guardrail jamais déclenché</td>
-            <td><code>@Named</code> manquant ou nom différent</td>
-            <td>Vérifier que le nom dans <code>@Named("...")</code> correspond exactement à <code>inputGuardrailNames</code></td>
+            <td>Guardrail never triggered</td>
+            <td>Missing <code>@Named</code> or different name</td>
+            <td>Verify that the name in <code>@Named("...")</code> exactly matches <code>inputGuardrailNames</code></td>
         </tr>
         <tr>
-            <td><code>NullPointerException</code> dans le guardrail</td>
-            <td>Détecteur non initialisé</td>
-            <td>Vérifier que <code>@PostConstruct</code> appelle bien <code>new OptimaizeLangDetector().loadModels()</code></td>
+            <td><code>NullPointerException</code> in the guardrail</td>
+            <td>Detector not initialized</td>
+            <td>Verify that <code>@PostConstruct</code> calls <code>new OptimaizeLangDetector().loadModels()</code></td>
         </tr>
         <tr>
-            <td>Texte français rejeté par <code>french-input</code></td>
-            <td>Texte trop court pour Tika</td>
-            <td>Normal — la logique <code>isReasonablyCertain()</code> donne le benefit of the doubt aux textes ambigus</td>
+            <td>French text rejected by <code>english-input</code></td>
+            <td>Text too short for Tika</td>
+            <td>Normal — the <code>isReasonablyCertain()</code> logic gives the benefit of the doubt to ambiguous texts</td>
         </tr>
         <tr>
-            <td>Réponse 400 sans message lisible</td>
-            <td>Exception guardrail non parsée</td>
-            <td>Le <code>ChatResource</code> extrait le message avec <code>extractGuardrailMessage()</code> — vérifier l'implémentation</td>
+            <td>400 response without readable message</td>
+            <td>Guardrail exception not parsed</td>
+            <td>The <code>ChatResource</code> extracts the message with <code>extractGuardrailMessage()</code> — check the implementation</td>
         </tr>
         <tr>
-            <td>L'orchestrateur ne d&eacute;marre pas</td>
-            <td>Agents A2A non accessibles</td>
-            <td>D&eacute;marrer Creative Writer (8080) et Style Scorer (8081) <strong>avant</strong> l'Orchestrateur (8082)</td>
+            <td>Orchestrator does not start</td>
+            <td>A2A agents not accessible</td>
+            <td>Start Creative Writer (8080) and Style Scorer (8081) <strong>before</strong> the Orchestrator (8082)</td>
         </tr>
         <tr>
-            <td><code>Connection refused</code> vers l'agent A2A</td>
-            <td>Port-offset manquant</td>
-            <td>Utiliser <code>-Djboss.socket.binding.port-offset=1</code> pour le scorer, <code>=2</code> pour l'orchestrateur</td>
+            <td><code>Connection refused</code> to A2A agent</td>
+            <td>Missing port-offset</td>
+            <td>Use <code>-Djboss.socket.binding.port-offset=1</code> for the scorer, <code>=2</code> for the orchestrator</td>
         </tr>
         <tr>
-            <td>Score toujours &lt; 0.8 apr&egrave;s 5 it&eacute;rations</td>
-            <td>Mod&egrave;le trop petit ou style vague</td>
-            <td>Normal &mdash; la boucle s'arr&ecirc;te apr&egrave;s <code>maxIterations(5)</code>. Essayez un style plus simple.</td>
+            <td>Score always &lt; 0.8 after 5 iterations</td>
+            <td>Model too small or vague style</td>
+            <td>Normal &mdash; the loop stops after <code>maxIterations(5)</code>. Try a simpler style.</td>
         </tr>
         <tr>
-            <td><code>AgentCard</code> non trouv&eacute;e</td>
-            <td><code>@PublicAgentCard</code> manquant</td>
-            <td>V&eacute;rifier que le producteur CDI est annot&eacute; <code>@Produces @PublicAgentCard</code></td>
+            <td><code>AgentCard</code> not found</td>
+            <td>Missing <code>@PublicAgentCard</code></td>
+            <td>Verify that the CDI producer is annotated with <code>@Produces @PublicAgentCard</code></td>
         </tr>
     </tbody>
 </table>
 
 <div class="callout danger">
-    <div class="callout-title">&#9888; Secours d'urgence</div>
-    <p>Si quelque chose ne va pas, passez au module solution :</p>
-    <pre><code># Exemple pour l'exercice 4 :
+    <div class="callout-title">&#9888; Emergency rescue</div>
+    <p>If something goes wrong, switch to the solution module:</p>
+    <pre><code># Example for exercise 4:
 cd demo-4-guardrails/solution && mvn clean install
 ./target/server/bin/standalone.sh          # Linux / macOS
 target\server\bin\standalone.bat           # Windows
 
-# Exemple pour l'exercice 5 (3 terminaux) :
+# Example for exercise 5 (3 terminals):
 cd demo-5-a2a/solution/a2a-creative-writer && mvn clean install
 ./target/server/bin/standalone.sh          # Linux / macOS (port 8080)
 
@@ -2876,12 +2876,12 @@ cd demo-5-a2a/solution/a2a-orchestrator && mvn clean install
 
 <footer class="footer">
     <p>
-        Atelier LangChain4j-CDI &mdash; Devoxx France 2026 &mdash;
+        Workshop LangChain4j-CDI &mdash; Devoxx Belgium 2026 &mdash;
         <a href="https://github.com/langchain4j/langchain4j-cdi">GitHub</a> &mdash;
-        Licence : Apache 2.0
+        License: Apache 2.0
     </p>
     <p style="margin-top: 0.5rem;">
-        Par <strong>Yann Blazart</strong> &amp; <strong>Emmanuel Hugonnet</strong>
+        By <strong>Yann Blazart</strong> &amp; <strong>Emmanuel Hugonnet</strong>
     </p>
 </footer>
 </main>

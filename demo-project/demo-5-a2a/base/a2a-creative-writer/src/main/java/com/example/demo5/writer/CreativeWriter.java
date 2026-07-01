@@ -1,22 +1,22 @@
 package com.example.demo5.writer;
 
-// TODO: Importer les annotations LangChain4j nécessaires
+// TODO: Import the necessary LangChain4j annotations
 // import dev.langchain4j.cdi.spi.RegisterAIService;
 // import dev.langchain4j.service.UserMessage;
 // import dev.langchain4j.service.V;
 import jakarta.enterprise.context.ApplicationScoped;
 
 /**
- * Agent IA "Creative Writer" qui génère des histoires courtes.
+ * "Creative Writer" AI agent that generates short stories.
  *
- * TODO: À compléter :
- * 1. Annoter l'interface avec @RegisterAIService(chatModelName = "ollama", scope = ApplicationScoped.class)
- * 2. Ajouter @UserMessage avec le prompt de génération d'histoire
- * 3. Utiliser @V("topic") pour injecter le sujet dans le template
+ * TODO: To complete:
+ * 1. Annotate the interface with @RegisterAIService(chatModelName = "ollama", scope = ApplicationScoped.class)
+ * 2. Add @UserMessage with the story generation prompt
+ * 3. Use @V("topic") to inject the topic into the template
  */
 public interface CreativeWriter {
 
-    // TODO: Ajouter l'annotation @UserMessage avec le prompt suivant :
+    // TODO: Add the @UserMessage annotation with the following prompt:
     // """
     // You are a Norse skald, a Viking bard who crafts mighty sagas of glory, battle, and adventure.
     // Forge a short saga no more than 3 sentences around the given topic, in the spirit of the Viking age.

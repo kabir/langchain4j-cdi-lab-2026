@@ -1,6 +1,6 @@
 package com.example.demo5.orchestrator;
 
-// TODO: Importer les classes LangChain4j Agentic nécessaires
+// TODO: Import the necessary LangChain4j Agentic classes
 // import dev.langchain4j.agentic.AgenticServices;
 // import dev.langchain4j.agentic.UntypedAgent;
 // import dev.langchain4j.agentic.scope.ResultWithAgenticScope;
@@ -10,23 +10,23 @@ import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 import jakarta.inject.Named;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
-// TODO: Importer les interfaces d'agents
+// TODO: Import the agent interfaces
 // import com.example.demo5.orchestrator.Agents.A2ACreativeWriter;
 // import com.example.demo5.orchestrator.Agents.A2AStyleScorer;
 // import com.example.demo5.orchestrator.Agents.StyleEditor;
 // import com.example.demo5.orchestrator.Agents.StyledWriter;
 
 /**
- * Service d'orchestration qui coordonne les agents A2A.
+ * Orchestration service that coordinates A2A agents.
  *
- * TODO: À compléter dans init() :
- * ÉTAPE 1 : Créer l'agent A2A CreativeWriter via AgenticServices.a2aBuilder()
- * ÉTAPE 2 : Créer l'agent A2A StyleScorer via AgenticServices.a2aBuilder()
- * ÉTAPE 3 : Créer l'agent local StyleEditor via AgenticServices.agentBuilder()
- *           en utilisant le chatModel injecté
- * ÉTAPE 4 : Créer la boucle de révision via AgenticServices.loopBuilder()
- *           avec exitCondition: score >= 0.8, maxIterations: 5
- * ÉTAPE 5 : Créer la séquence complète via AgenticServices.sequenceBuilder()
+ * TODO: To complete in init():
+ * STEP 1: Create the A2A CreativeWriter agent via AgenticServices.a2aBuilder()
+ * STEP 2: Create the A2A StyleScorer agent via AgenticServices.a2aBuilder()
+ * STEP 3: Create the local StyleEditor agent via AgenticServices.agentBuilder()
+ *         using the injected chatModel
+ * STEP 4: Create the review loop via AgenticServices.loopBuilder()
+ *         with exitCondition: score >= 0.8, maxIterations: 5
+ * STEP 5: Create the full sequence via AgenticServices.sequenceBuilder()
  */
 @ApplicationScoped
 public class OrchestratorService {
@@ -43,28 +43,28 @@ public class OrchestratorService {
     @Named("ollama")
     ChatModel chatModel;
 
-    // TODO: Déclarer le champ StyledWriter
+    // TODO: Declare the StyledWriter field
     // private StyledWriter styledWriter;
 
     @PostConstruct
     void init() {
-        // TODO ÉTAPE 1 : Créer l'agent A2A CreativeWriter
+        // TODO STEP 1: Create the A2A CreativeWriter agent
         // A2ACreativeWriter creativeWriter = AgenticServices.a2aBuilder(creativeWriterUrl, A2ACreativeWriter.class)
         //         .outputKey("story")
         //         .build();
 
-        // TODO ÉTAPE 2 : Créer l'agent A2A StyleScorer
+        // TODO STEP 2: Create the A2A StyleScorer agent
         // A2AStyleScorer styleScorer = AgenticServices.a2aBuilder(styleScorerUrl, A2AStyleScorer.class)
         //         .outputKey("score")
         //         .build();
 
-        // TODO ÉTAPE 3 : Créer l'agent local StyleEditor
+        // TODO STEP 3: Create the local StyleEditor agent
         // StyleEditor styleEditor = AgenticServices.agentBuilder(StyleEditor.class)
         //         .chatModel(chatModel)
         //         .outputKey("story")
         //         .build();
 
-        // TODO ÉTAPE 4 : Créer la boucle de révision (loop)
+        // TODO STEP 4: Create the review loop
         // UntypedAgent styleReviewLoop = AgenticServices.loopBuilder()
         //         .subAgents(styleScorer, styleEditor)
         //         .maxIterations(5)
@@ -77,7 +77,7 @@ public class OrchestratorService {
         //         })
         //         .build();
 
-        // TODO ÉTAPE 5 : Créer la séquence complète
+        // TODO STEP 5: Create the full sequence
         // styledWriter = AgenticServices.sequenceBuilder(StyledWriter.class)
         //         .subAgents(creativeWriter, styleReviewLoop)
         //         .outputKey("story")
@@ -85,9 +85,9 @@ public class OrchestratorService {
     }
 
     public String writeStyledStory(String topic, String style) {
-        // TODO: Appeler styledWriter.writeStoryWithStyle() et retourner le résultat
+        // TODO: Call styledWriter.writeStoryWithStyle() and return the result
         // ResultWithAgenticScope<String> result = styledWriter.writeStoryWithStyle(topic, style);
         // return result.result();
-        throw new UnsupportedOperationException("TODO: Implémenter l'orchestration");
+        throw new UnsupportedOperationException("TODO: Implement the orchestration");
     }
 }

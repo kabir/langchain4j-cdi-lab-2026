@@ -4,7 +4,7 @@ import jakarta.ws.rs.ApplicationPath;
 import jakarta.ws.rs.core.Application;
 
 /**
- * Active JAX-RS pour exposer les endpoints REST.
+ * Activates JAX-RS to expose REST endpoints.
  */
 @ApplicationPath("/api")
 public class JaxRsActivator extends Application {

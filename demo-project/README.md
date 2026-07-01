@@ -1,4 +1,4 @@
-# LangChain4j-CDI — Devoxx France 2026 Demos
+# LangChain4j-CDI — Devoxx Belgium 2026 Demos
 
 ## Setup before the big day
 
@@ -109,7 +109,7 @@ cd demo-2-ft-telemetry/base
 ```bash
 curl -X POST http://localhost:8080/demo2/api/chat \
   -H "Content-Type: text/plain" \
-  -d "What sessions are at Devoxx France?"
+  -d "What sessions are at Devoxx Belgium?"
 ```
 2. Show `BookingTools.java` -- it is a CDI bean with `@Tool`
 3. Ask the question: "What if Ollama goes down?"
@@ -146,7 +146,7 @@ cd ../base
 ```bash
 curl -X POST http://localhost:8080/demo3/api/conference/query \
   -H "Content-Type: text/plain" \
-  -d "What conferences are at Devoxx France?"
+  -d "What conferences are at Devoxx Belgium?"
 ```
 6. The agent calls the MCP server, retrieves the data, and responds
 
@@ -163,7 +163,7 @@ curl -X POST http://localhost:8080/demo3/api/conference/query \
 - [ ] Terminal ready for curl commands
 - [ ] Solutions tested the day before (`solution/` of each demo)
 - [ ] iPad in Sidecar for speaker notes
-- [ ] Reveal.js slides launched (ouvrir `slides/index.html` dans le navigateur)
+- [ ] Reveal.js slides launched (open `slides/index.html` in the browser)
 
 ## In case of emergency
 

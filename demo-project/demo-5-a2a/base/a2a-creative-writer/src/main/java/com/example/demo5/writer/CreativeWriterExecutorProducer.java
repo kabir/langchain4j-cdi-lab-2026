@@ -17,14 +17,14 @@ import jakarta.inject.Inject;
 import java.util.List;
 
 /**
- * Producteur CDI de l'AgentExecutor A2A pour le Creative Writer.
- * L'executor reçoit les requêtes A2A et délègue au service IA CreativeWriter.
+ * CDI producer for the A2A AgentExecutor for the Creative Writer.
+ * The executor receives A2A requests and delegates to the CreativeWriter AI service.
  *
- * TODO: À compléter :
- * 1. Implémenter la méthode execute() de l'AgentExecutor
- * 2. Extraire le texte du message A2A entrant
- * 3. Appeler creativeWriter.generateStory() avec le texte extrait
- * 4. Créer un TextPart avec la réponse et l'ajouter comme artifact
+ * TODO: To complete:
+ * 1. Implement the execute() method of the AgentExecutor
+ * 2. Extract the text from the incoming A2A message
+ * 3. Call creativeWriter.generateStory() with the extracted text
+ * 4. Create a TextPart with the response and add it as an artifact
  */
 @ApplicationScoped
 public class CreativeWriterExecutorProducer {
@@ -49,19 +49,19 @@ public class CreativeWriterExecutorProducer {
         public void execute(RequestContext context, EventQueue eventQueue) throws JSONRPCError {
             TaskUpdater updater = new TaskUpdater(context, eventQueue);
 
-            // TODO ÉTAPE 1 : Marquer la tâche comme soumise et commencer le travail
+            // TODO STEP 1: Mark the task as submitted and start working
             // if (context.getTask() == null) {
             //     updater.submit();
             // }
             // updater.startWork();
 
-            // TODO ÉTAPE 2 : Extraire le texte du message A2A entrant
+            // TODO STEP 2: Extract the text from the incoming A2A message
             // String userMessage = extractTextFromMessage(context.getMessage());
 
-            // TODO ÉTAPE 3 : Appeler le service IA CreativeWriter
+            // TODO STEP 3: Call the CreativeWriter AI service
             // String response = creativeWriter.generateStory(userMessage);
 
-            // TODO ÉTAPE 4 : Créer la réponse et compléter la tâche
+            // TODO STEP 4: Create the response and complete the task
             // TextPart responsePart = new TextPart(response, null);
             // List<Part<?>> parts = List.of(responsePart);
             // updater.addArtifact(parts, null, null, null);
