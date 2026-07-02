@@ -6,49 +6,49 @@ import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
 
 /**
- * TODO: Point d'entrée REST pour jouer au Hnefatafl au Grand Thing des vikings.
+ * TODO: REST entry point for playing Hnefatafl at the Viking Grand Thing.
  *
- * À compléter :
- * 1. Injecter le CasinoDealerAI
- * 2. Implémenter la méthode play() qui appelle l'agent
+ * To complete:
+ * 1. Inject the CasinoDealerAI
+ * 2. Implement the play() method that calls the agent
  */
 @Path("/game")
 @ApplicationScoped
 public class GameResource {
 
-    // TODO: Injecter le CasinoDealerAI avec @Inject
+    // TODO: Inject CasinoDealerAI with @Inject
     // CasinoDealerAI gameMaster;
 
     /**
-     * TODO: Jouer une action dans la partie de Hnefatafl.
+     * TODO: Play an action in the Hnefatafl game.
      */
     @POST
     @Path("/play")
     @Consumes(MediaType.TEXT_PLAIN)
     @Produces(MediaType.TEXT_PLAIN)
     public String play(String playerAction) {
-        // TODO: Appeler gameMaster.play(playerAction)
-        throw new UnsupportedOperationException("TODO: À implémenter pendant le live coding");
+        // TODO: Call gameMaster.play(playerAction)
+        throw new UnsupportedOperationException("TODO: To implement during live coding");
     }
 
     /**
-     * Entrer dans le Thing et démarrer une partie.
+     * Enter the Thing and start a game.
      */
     @GET
     @Path("/start")
     @Produces(MediaType.TEXT_PLAIN)
     public String start() {
-        // TODO: Retourner gameMaster.play("Salve ! Je suis prêt à jouer au Hnefatafl.")
-        throw new UnsupportedOperationException("TODO: À implémenter pendant le live coding");
+        // TODO: Return gameMaster.play("Hail! I am ready to play Hnefatafl.")
+        throw new UnsupportedOperationException("TODO: To implement during live coding");
     }
 
     /**
-     * Endpoint de vérification de disponibilité.
+     * Health check endpoint.
      */
     @GET
     @Path("/health")
     @Produces(MediaType.TEXT_PLAIN)
     public String health() {
-        return "Le Grand Thing est ouvert - Ragnar le Skald est prêt pour un Hnefatafl !";
+        return "The Grand Thing is open - Ragnar the Skald is ready for Hnefatafl!";
     }
 }

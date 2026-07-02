@@ -1,31 +1,31 @@
 # CLAUDE.md
 
-Ce fichier fournit des instructions à Claude Code (claude.ai/code) lors du travail avec le code de ce dépôt.
+This file provides instructions to Claude Code (claude.ai/code) when working with the code in this repository.
 
-## Projet
+## Project
 
-Présentation Devoxx France 2026 sur **LangChain4j-CDI** : intégration de LangChain4j dans Jakarta EE / MicroProfile via CDI.
-Intervenants : Yann Blazart & Emmanuel Hugonnet. Licence : Apache 2.0.
+Devoxx Belgium 2026 presentation on **LangChain4j-CDI**: integrating LangChain4j into Jakarta EE / MicroProfile via CDI.
+Speakers: Yann Blazart & Emmanuel Hugonnet. License: Apache 2.0.
 
-Le dépôt contient des **slides Reveal.js** (`slides/`) et un **projet Maven multi-modules** (`demo-project/`) avec 3 démos progressives, chacune ayant un module `base/` (squelette avec des TODOs pour le live coding) et `solution/` (référence complète).
+The repository contains **Reveal.js slides** (`slides/`) and a **multi-module Maven project** (`demo-project/`) with 3 progressive demos, each having a `base/` module (skeleton with TODOs for live coding) and `solution/` (complete reference).
 
-**Voir `AGENT.md` pour les détails d'architecture LangChain4j-CDI** (patterns @RegisterAIService, ChatMemoryProvider, Tools, config MicroProfile, pièges connus).
+**See `AGENT.md` for LangChain4j-CDI architecture details** (@RegisterAIService patterns, ChatMemoryProvider, Tools, MicroProfile config, known pitfalls).
 
 ## Stack
 
 Java 21, Maven 3.8+, Jakarta EE 10, MicroProfile 6.1, WildFly 39 (Galleon), LangChain4j 1.16.2, LangChain4j-CDI 1.3.2, local Ollama.
 
-## Commandes Essentielles
+## Essential Commands
 
 ```bash
-# Prérequis : Ollama (dans un terminal séparé, laisser tourner)
+# Prerequisites: Ollama (in a separate terminal, keep it running)
 ollama serve
 
-# Dans un autre terminal, télécharger les modèles
+# In another terminal, download the models
 ollama pull ministral-3:3b    # demo-1, demo-3
 ollama pull qwen2.5:7b        # demo-2 (tool calling + embeddings)
 
-# Lancer une démo (remplacer N et le nom du module)
+# Run a demo (replace N and the module name)
 cd demo-project/demo-1-ai-agent/solution
 mvn clean install
 ./target/server/bin/standalone.sh          # Linux / macOS
@@ -36,46 +36,46 @@ mvn clean install
 ./target/server/bin/standalone.sh          # Linux / macOS
 target\server\bin\standalone.bat           # Windows
 
-# Demo 3 : compiler d'abord le serveur MCP
+# Demo 3: build the MCP server first
 cd demo-project/demo-3-mcp/mcp-server && mvn clean package && java -jar target/casino-dice-roller.jar
 cd demo-project/demo-3-mcp/solution
 mvn clean install
 ./target/server/bin/standalone.sh          # Linux / macOS
 target\server\bin\standalone.bat           # Windows
 
-# Tester
+# Test
 curl -X POST -H "Content-Type: text/plain" -d "Raconte-moi une blague viking" http://localhost:8080/demo-1/api/chat
 curl -X POST -H "Content-Type: text/plain" -H "X-Session-Id: test-123" -d "Quelles expéditions sont disponibles ?" http://localhost:8080/demo-2/api/chat
 
 # Slides
-# Ouvrir slides/index.html directement dans le navigateur
+# Open slides/index.html directly in the browser
 ```
 
-Il n'y a pas de tests unitaires dans ce projet. La validation est faite manuellement via curl ou les IUs web.
+There are no unit tests in this project. Validation is done manually via curl or the web UIs.
 
-## Structure du Projet
+## Project Structure
 
 ```
-slides/index.html              <- Présentation Reveal.js (tout-en-un)
+slides/index.html              <- Reveal.js presentation (all-in-one)
 demo-project/
-├── pom.xml                    <- POM parent (versions centralisées)
-├── demo-1-ai-agent/           <- Skald Viking injectable (blagues et chansons) (@RegisterAIService)
-│   ├── base/                  <- Squelette avec TODOs
-│   └── solution/              <- Référence complète
-├── demo-2-ft-telemetry/       <- Inscription aux expéditions vikings (Memory + RAG + Tools + Fault Tolerance + Telemetry)
+├── pom.xml                    <- Parent POM (centralized versions)
+├── demo-1-ai-agent/           <- Injectable Viking Skald (jokes and songs) (@RegisterAIService)
+│   ├── base/                  <- Skeleton with TODOs
+│   └── solution/              <- Complete reference
+├── demo-2-ft-telemetry/       <- Viking expedition enrollment (Memory + RAG + Tools + Fault Tolerance + Telemetry)
 │   ├── base/
 │   └── solution/
-└── demo-3-mcp/                <- Intégration MCP (Model Context Protocol)
-    ├── mcp-server/            <- Serveur MCP standalone (Helidon 4)
+└── demo-3-mcp/                <- MCP integration (Model Context Protocol)
+    ├── mcp-server/            <- Standalone MCP server (Helidon 4)
     ├── base/
     └── solution/
 ```
 
-## Règles Critiques
+## Critical Rules
 
-- **Synchronisation base/solution** : les classes métier partagées (modèles, repositories, tools) doivent être identiques dans `base/` et `solution/`. Seules les annotations/config pour le live coding diffèrent.
-- **Les 6 fichiers `index.html`** (3 démos x 2 modules) doivent rester cohérents pour les éléments partagés (style, animation, scroll).
-- **Package** : `com.example.demoN` (N = 1, 2 ou 3).
-- **Langue** : Français pour le code, `@SystemMessage`, et les IUs.
-- **MicroProfile Config** : le préfixe `.config.` est obligatoire pour les propriétés de builder (`dev.langchain4j.cdi.plugin.<name>.config.<prop>=val`). Sans lui, la propriété est ignorée silencieusement.
-- Chaque module WAR nécessite un `beans.xml` dans `WEB-INF/` et un `JaxRsActivator.java` avec `@ApplicationPath("api")`.
+- **base/solution synchronization**: shared business classes (models, repositories, tools) must be identical in `base/` and `solution/`. Only the annotations/config for live coding differ.
+- **The 6 `index.html` files** (3 demos x 2 modules) must remain consistent for shared elements (style, animation, scroll).
+- **Package**: `com.example.demoN` (N = 1, 2 or 3).
+- **Language**: English for code, `@SystemMessage`, and UIs.
+- **MicroProfile Config**: the `.config.` prefix is mandatory for builder properties (`dev.langchain4j.cdi.plugin.<name>.config.<prop>=val`). Without it, the property is silently ignored.
+- Each WAR module requires a `beans.xml` in `WEB-INF/` and a `JaxRsActivator.java` with `@ApplicationPath("api")`.

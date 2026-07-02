@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Démo 3 — Le Grand Thing - Hnefatafl</title>
+    <title>Demo 3 — The Grand Thing - Hnefatafl</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
@@ -253,35 +253,35 @@
 </head>
 <body>
     <header>
-        <h1>Le Grand Thing</h1>
+        <h1>The Grand Thing</h1>
         <span class="badge">SOLUTION</span>
-        <span class="subtitle">Hnefatafl avec serveur MCP de runes</span>
+        <span class="subtitle">Hnefatafl with MCP Rune Server</span>
     </header>
 
     <div class="hints">
-        <strong>Outils MCP de runes :</strong> roll (2d6) &nbsp;|&nbsp;
-        <strong>Transport :</strong> stdio (JSON-RPC 2.0) &nbsp;|&nbsp;
-        <strong>Jarl :</strong> Ragnar le Skald, maître du Hnefatafl
+        <strong>MCP Rune Tools:</strong> roll (2d6) &nbsp;|&nbsp;
+        <strong>Transport:</strong> stdio (JSON-RPC 2.0) &nbsp;|&nbsp;
+        <strong>Jarl:</strong> Ragnar the Skald, Hnefatafl master
     </div>
 
     <div id="chat">
         <div class="welcome">
-            <span class="venue-name">Le Grand Thing</span>
-            <p class="subtitle">Le cercle de Hnefatafl de Ragnar le Skald</p>
-            <p>L'IA lance les pierres runiques via MCP et joue au Hnefatafl avec vous !</p>
+            <span class="venue-name">The Grand Thing</span>
+            <p class="subtitle">Ragnar the Skald's Hnefatafl Circle</p>
+            <p>The AI casts rune stones via MCP and plays Hnefatafl with you!</p>
             <br>
-            <p><strong style="color:#d4af37;">Lancer d'ouverture :</strong> 7 ou 11 = Faveur d'Odin ! &nbsp;|&nbsp; 2, 3 ou 12 = Malédiction !</p>
-            <p><strong style="color:#d4af37;">Phase de la rune :</strong> Atteindre votre rune = Victoire ! &nbsp;|&nbsp; Lancer un 7 = Ragnarök !</p>
+            <p><strong style="color:#d4af37;">Opening cast:</strong> 7 or 11 = Odin's Favour! &nbsp;|&nbsp; 2, 3 or 12 = Curse!</p>
+            <p><strong style="color:#d4af37;">Rune phase:</strong> Hit your rune = Win! &nbsp;|&nbsp; Cast a 7 = Ragnarok!</p>
             <br>
-            <p>Commandes :</p>
-            <p><code>Lance les runes</code> &nbsp;|&nbsp; <code>Jette</code> &nbsp;|&nbsp; <code>Nouvelle partie</code></p>
-            <p><code>Relance</code> &nbsp;|&nbsp; <code>Continue</code></p>
+            <p>Commands:</p>
+            <p><code>Cast the runes</code> &nbsp;|&nbsp; <code>Throw</code> &nbsp;|&nbsp; <code>New game</code></p>
+            <p><code>Cast again</code> &nbsp;|&nbsp; <code>Keep going</code></p>
         </div>
     </div>
 
     <div id="input-bar">
         <input type="text" id="message" autocomplete="off"
-               placeholder="Ex : 'Lance les runes' ou 'Nouvelle partie'">
+               placeholder="E.g.: 'Cast the runes' or 'New game'">
         <button id="send-btn" onclick="sendMessage()">
             <span class="label">
                 <svg class="dice-icon" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
@@ -292,7 +292,7 @@
                     <circle cx="5" cy="15"  r="2" fill="#4a6fa5"/>
                     <circle cx="15" cy="15" r="2" fill="#4a6fa5"/>
                 </svg>
-                Lancer
+                Cast
             </span>
             <span class="spinner"><span class="dot"></span><span class="dot"></span><span class="dot"></span></span>
         </button>
@@ -411,7 +411,7 @@
                 const text = await resp.text();
                 appendMsg(text, 'bot');
             } catch (e) {
-                appendMsg('Erreur : ' + e.message, 'error');
+                appendMsg('Error: ' + e.message, 'error');
             } finally {
                 sending = false;
                 document.getElementById('send-btn').classList.remove('loading');
@@ -429,7 +429,7 @@
                 if (!welcomed) {
                     document.querySelector('.welcome')?.remove();
                     welcomed = true;
-                    appendMsg("Tu approches du cercle sacré du Thing...", 'narrator');
+                    appendMsg("You approach the sacred circle of the Thing...", 'narrator');
                     sending = true;
                     document.getElementById('send-btn').classList.add('loading');
 
@@ -439,7 +439,7 @@
                         const text = await resp.text();
                         appendMsg(text, 'bot');
                     } catch (e) {
-                        appendMsg('Erreur : ' + e.message, 'error');
+                        appendMsg('Error: ' + e.message, 'error');
                     } finally {
                         sending = false;
                         document.getElementById('send-btn').classList.remove('loading');

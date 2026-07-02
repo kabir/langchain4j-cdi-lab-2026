@@ -3,9 +3,9 @@ package com.example.demo5.orchestrator;
 import dev.langchain4j.cdi.spi.RegisterA2AAgent;
 import dev.langchain4j.service.V;
 
-// TODO - Étape 2 : Annoter cette interface avec @RegisterA2AAgent.
-// outputKey "score" permet au scope partagé de stocker la valeur retournée,
-// utilisée ensuite par ScoreExitCondition (Étape 4) pour évaluer la condition de sortie.
+// TODO - STEP 2 : Annotate this interface with @RegisterA2AAgent.
+// outputKey "score" allows the shared scope to store the returned value,
+// which is then used by ScoreExitCondition (STEP 4) to evaluate the exit condition.
 //
 // @RegisterA2AAgent(
 //         name = "style-scorer",

@@ -5,10 +5,10 @@ import dev.langchain4j.agentic.scope.ResultWithAgenticScope;
 import dev.langchain4j.cdi.spi.RegisterSequenceAgent;
 import dev.langchain4j.service.V;
 
-// TODO - Étape 6 : Annoter cette interface avec @RegisterSequenceAgent.
-// Cette annotation remplace le bloc AgenticServices.sequenceBuilder() dans OrchestratorService.
-// AgenticScopeAccess (extends) permet de lire le scope partagé après exécution
-// (ex. score final, story intermédiaire). ResultWithAgenticScope expose les deux.
+// TODO - STEP 6 : Annotate this interface with @RegisterSequenceAgent.
+// This annotation replaces the AgenticServices.sequenceBuilder() block in OrchestratorService.
+// AgenticScopeAccess (extends) allows reading the shared scope after execution
+// (e.g. final score, intermediate story). ResultWithAgenticScope exposes both.
 //
 // @RegisterSequenceAgent(
 //         subAgentNames = {"creative-writer", "style-review-loop"},

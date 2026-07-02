@@ -1,28 +1,28 @@
 package com.example.demo3;
 
-// TODO: Importer les annotations LangChain4j nécessaires
+// TODO: Import the necessary LangChain4j annotations
 // import dev.langchain4j.cdi.spi.RegisterAIService;
 // import dev.langchain4j.service.SystemMessage;
 // import dev.langchain4j.service.UserMessage;
 
 /**
- * TODO: Agent IA qui anime un jeu de Hnefatafl au Grand Thing des guerriers du Nord.
+ * TODO: AI agent that hosts a Hnefatafl game at the Grand Thing of the Northern warriors.
  *
- * À compléter :
- * 1. Annoter avec @RegisterAIService(chatModelName = "mistral", toolProviderName = "mcp")
- * 2. Définir la méthode play() avec @SystemMessage et @UserMessage
- * 3. Le @SystemMessage doit décrire le rôle du Jarl et les règles du Hnefatafl
+ * To complete:
+ * 1. Annotate with @RegisterAIService(chatModelName = "mistral", toolProviderName = "mcp")
+ * 2. Define the play() method with @SystemMessage and @UserMessage
+ * 3. The @SystemMessage should describe the Jarl's role and the Hnefatafl rules
  */
 @SuppressWarnings("CdiManagedBeanInconsistencyInspection")
-// TODO: Ajouter l'annotation @RegisterAIService avec chatModelName et toolProviderName
+// TODO: Add the @RegisterAIService annotation with chatModelName and toolProviderName
 public interface HnefataflJarlAI {
 
-    // TODO: Ajouter l'annotation @SystemMessage avec le prompt du Jarl du Thing
-    // Indice : Ragnar le Skald, "Le Grand Thing", règles du Hnefatafl
-    // IMPORTANT : Chaque lancer doit être affiché avec le format :
+    // TODO: Add the @SystemMessage annotation with the Jarl of the Thing prompt
+    // Hint: Ragnar the Skald, "The Grand Thing", Hnefatafl rules
+    // IMPORTANT: Each cast must be displayed with the format:
     // RUNES: [X, Y]
-    // TOTAL: [somme]
-    // DESTIN: [ce qui s'est passé]
-    // Il lance avec roll(numberOfDice=2)
-    String play(/* TODO: Ajouter l'annotation @UserMessage */ String playerAction);
+    // TOTAL: [sum]
+    // FATE: [what happened]
+    // He casts with roll(numberOfDice=2)
+    String play(/* TODO: Add the @UserMessage annotation */ String playerAction);
 }

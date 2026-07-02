@@ -15,7 +15,7 @@ import dev.langchain4j.agentic.UntypedAgent;
 import dev.langchain4j.agentic.scope.ResultWithAgenticScope;
 
 /**
- * Service d'orchestration qui coordonne les agents A2A.
+ * Orchestration service that coordinates the A2A agents.
  */
 @ApplicationScoped
 public class OrchestratorService {
@@ -34,15 +34,15 @@ public class OrchestratorService {
 
     private StyledWriter styledWriter;
 
-    // TODO - Étape 7 : Remplacer tout le câblage impératif ci-dessous par un simple @Inject.
-    // Grâce aux annotations des étapes 1–6, LangChain4j-CDI produit automatiquement tous les beans.
-    // Supprimer : creativeWriterUrl, styleScorerUrl, chatModel, styledWriter, et la méthode @PostConstruct.
-    // Les remplacer par :
+    // TODO - STEP 7 : Replace all the imperative wiring below with a simple @Inject.
+    // Thanks to the annotations from steps 1-6, LangChain4j-CDI automatically produces all the beans.
+    // Remove: creativeWriterUrl, styleScorerUrl, chatModel, styledWriter, and the @PostConstruct method.
+    // Replace them with:
     //
     //   @Inject
     //   StyledWriter styledWriter;
     //
-    // Mettre à jour writeStyledStory pour retourner ResultWithAgenticScope<String> directement :
+    // Update writeStyledStory to return ResultWithAgenticScope<String> directly:
     //
     //   public ResultWithAgenticScope<String> writeStyledStory(String topic, String style) {
     //       return styledWriter.writeStoryWithStyle(topic, style);

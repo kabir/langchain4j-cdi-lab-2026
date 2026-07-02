@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LangChain4j-CDI — Oracle Dev Week 2026</title>
+    <title>LangChain4j-CDI — Devoxx Belgium 2026</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/black.css" id="theme">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/highlight/monokai.css">
@@ -227,58 +227,58 @@
          onerror="this.src='https://raw.githubusercontent.com/langchain4j/langchain4j-cdi/main/langchain4j-cdi-logo.png'"
          alt="LangChain4j-CDI" style="max-width: 280px; margin-bottom: 0.3em;">
     <h1>LangChain4j-CDI</h1>
-    <h3 style="color: var(--accent-blue);">IA Générative<br>Nativement Injectable dans Jakarta EE</h3>
+    <h3 style="color: var(--accent-blue);">Generative AI<br>Natively Injectable in Jakarta EE</h3>
     <p class="small" style="margin-top: 1em;">
         <span class="accent">Yann Blazart</span> &amp; <span class="accent">Emmanuel Hugonnet</span>
     </p>
-    <p class="small">Oracle Dev Week 2026</p>
+    <p class="small">Devoxx Belgium 2026</p>
     <aside class="notes">
-        Bienvenue à tous ! On espère que vous êtes prêts, parce qu'on va parler de choses sérieuses... enfin, aussi sérieuses que deux types qui ont construit un framework d'IA peuvent l'être.
+        Welcome everyone! We hope you're ready, because we're going to talk about serious stuff... well, as serious as two guys who built an AI framework can be.
 
-        Aujourd'hui on va vous montrer comment faire ce que l'extension Quarkus fait, mais sur N'IMPORTE QUEL serveur CDI. Oui, même votre bon vieux WildFly qui tourne en production depuis 2015.
+        Today we'll show you how to do what the Quarkus extension does, but on ANY CDI server. Yes, even your good old WildFly that's been running in production since 2015.
     </aside>
 </section>
 
 <!-- Slide 3: Yann + SCIAM -->
 <section>
-    <h2>Qui suis-je ?</h2>
+    <h2>Who am I?</h2>
     <div class="speaker-card" style="border-left-width: 6px;">
         <div class="avatar"><img src="yb.jpg" alt="Yann Blazart" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover;"></div>
         <div class="info">
             <h3 style="color: var(--accent-orange);">Yann Blazart</h3>
-            <p>25+ ans en Java • Passionné de CDI • Co-créateur de langchain4j-cdi</p>
-            <p>Speaker pendant mon temps libre (et quand on veut bien de moi)</p>
+            <p>25+ years in Java • Passionate about CDI • Co-creator of langchain4j-cdi</p>
+            <p>Speaker in my spare time (and when they'll have me)</p>
             <p><span class="badge badge-orange">Jakarta EE</span> <span class="badge badge-orange">CDI</span> <span class="badge badge-orange">LangChain4j</span></p>
         </div>
     </div>
     <div class="fragment" style="margin-top: 1.2em; text-align: center;">
         <p class="medium" style="color: #ccc; margin-top: 0.3em;">
-            Tech Lead @ <strong style="color: var(--accent-orange);">SCIAM</strong> — Conseil et expertise IT
+            Tech Lead @ <strong style="color: var(--accent-orange);">SCIAM</strong> — IT consulting and expertise
         </p>
         <p class="small" style="color: #999;">
             <a href="https://twitter.com/yblazart" style="color: var(--accent-blue);">@yblazart</a>
         </p>
     </div>
     <aside class="notes">
-        Yann se présente.
+        Yann introduces himself.
 
-        25 ans de Java, j'ai commencé à l'époque où on codait encore avec EJB 2.1 et des descripteurs XML de 500 lignes.
+        25 years of Java, I started back when we were still coding with EJB 2.1 and 500-line XML descriptors.
 
-        Je travaille chez SCIAM -- "Oncle SCIAM vous veut" -- c'est une boîte de conseil spécialisée en sciences cognitives et IA. On aide les entreprises à intégrer l'IA intelligemment. Et croyez-moi, quand je dis intelligemment, c'est pas juste un wrapper ChatGPT dans un PowerPoint.
+        I work at SCIAM -- "Uncle SCIAM wants you" -- it's a consulting firm specializing in cognitive science and AI. We help companies integrate AI intelligently. And believe me, when I say intelligently, it's not just a ChatGPT wrapper in a PowerPoint.
 
-        Co-créateur de langchain4j-cdi avec Emmanuel et Buhake Sindi.
+        Co-creator of langchain4j-cdi with Emmanuel and Buhake Sindi.
     </aside>
 </section>
 
 <!-- Slide 4: Emmanuel + IBM -->
 <section>
-    <h2>Mon co-pilote</h2>
+    <h2>My co-pilot</h2>
     <div class="speaker-card emmanuel" style="border-left-width: 6px;">
         <div class="avatar"><img src="eh.jpg" alt="Emmanuel Hugonnet" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover;"></div>
         <div class="info">
             <h3 style="color: var(--accent-blue);">Emmanuel Hugonnet (ehsavoie)</h3>
-            <p>25+ ans en Java • Développeur • Co-créateur de langchain4j-cdi</p>
-            <p>Développeur cœur WildFly</p>
+            <p>25+ years in Java • Developer • Co-creator of langchain4j-cdi</p>
+            <p>WildFly core developer</p>
             <p><span class="badge badge-blue">WildFly</span> <span class="badge badge-blue">Apache NetBeans</span> <span class="badge badge-blue">LangChain4j</span> <span class="badge badge-blue">A2A Java SDK</span></p>
         </div>
     </div>
@@ -287,28 +287,28 @@
             🐝 <span style="color: #002d9c;"><span class="accent-blue">IBM</span>
         </p>
         <p class="medium" style="color: #ccc; margin-top: 0.3em;">
-            Celui qui fait tourner <strong style="color: var(--accent-blue);">WildFly</strong> pour que vous n'ayez pas à le faire
+            The one who keeps <strong style="color: var(--accent-blue);">WildFly</strong> running so you don't have to
         </p>
         <p class="small" style="color: #999;">
             <a href="https://twitter.com/ehsavoie" style="color: var(--accent-blue);">@ehsavoie</a>
         </p>
     </div>
     <aside class="notes">
-        Emmanuel se présente (ou Yann le présente).
+        Emmanuel introduces himself (or Yann introduces him).
 
-        Emmanuel sort de la salle des serveurs après de longues années passées à collectionner bugs et patches.
+        Emmanuel emerges from the server room after long years spent collecting bugs and patches.
 
-        Il intègre l'IA dans WildFly : WildFly AI Feature Pack (LC4J-CDI, MCP Server, WASM WASI) et A2A Java/JakartaEE SDK.
+        He integrates AI into WildFly: WildFly AI Feature Pack (LC4J-CDI, MCP Server, WASM WASI) and A2A Java/JakartaEE SDK.
     </aside>
 </section>
 
-<!-- Slide 3: Le contexte -->
+<!-- Slide 3: The context -->
 <section>
-    <h2>Le contexte aujourd'hui</h2>
-    <p class="big">Vous avez peut-être vu :</p>
-    <p>LangChain4j + <span class="accent-green">🃏 Quarkus</span> = 🤖 Chatbot Intelligent</p>
+    <h2>The context today</h2>
+    <p class="big">You may have seen:</p>
+    <p>LangChain4j + <span class="accent-green">🃏 Quarkus</span> = 🤖 Intelligent Chatbot</p>
     <div class="fragment" style="margin-top: 1em;">
-        <p class="big">Mais en production, vous avez :</p>
+        <p class="big">But in production, you have:</p>
         <div class="server-grid">
             <div class="server-item">🐝 WildFly</div>
             <div class="server-item">🐟 Payara</div>
@@ -318,75 +318,75 @@
             <div class="server-item">🃏 Quarkus</div>
         </div>
     </div>
-    <p class="fragment huge" style="margin-top: 0.5em;">Alors on fait quoi ? 🤔</p>
+    <p class="fragment huge" style="margin-top: 0.5em;">So what do we do? 🤔</p>
     <aside class="notes">
-        Vous avez peut-être vu de super démos avec LangChain4j sur Quarkus. Propre, fluide, ça marchait du premier coup (enfin, presque).
+        You may have seen great demos with LangChain4j on Quarkus. Clean, smooth, it worked on the first try (well, almost).
 
-        Mais soyons honnêtes : combien d'entre vous ont WildFly en production ? (levez la main !) Payara ? Liberty ? ... GlassFish ? (moment de silence)
+        But let's be honest: how many of you have WildFly in production? (raise your hands!) Payara? Liberty? ... GlassFish? (moment of silence)
 
-        Bonne nouvelle : vous n'avez pas besoin de tout déchirer pour faire de l'IA. C'est exactement pour ça qu'on a créé langchain4j-cdi.
+        Good news: you don't need to tear everything apart to do AI. That's exactly why we created langchain4j-cdi.
     </aside>
 </section>
 
-<!-- Slide 4: La réponse -->
+<!-- Slide 4: The answer -->
 <section data-background-gradient="linear-gradient(135deg, #1a1a2e, #16213e)">
-    <h2>La réponse :</h2>
+    <h2>The answer:</h2>
     <p class="huge"><span class="accent">@RegisterAIService</span></p>
     <p class="big" style="margin-top: 0.5em;">
-        <span class="accent-blue">CDI</span> fait le pont entre
-        <span class="accent-green">LangChain4j</span> et votre serveur
+        <span class="accent-blue">CDI</span> bridges the gap between
+        <span class="accent-green">LangChain4j</span> and your server
     </p>
     <p class="fragment medium" style="margin-top: 1em; color: #999;">
-        <em>"Injecter un agent IA aussi naturellement qu'un EntityManager"</em>
+        <em>"Inject an AI agent as naturally as an EntityManager"</em>
     </p>
     <aside class="notes">
-        La réponse tient en une annotation : @RegisterAIService.
+        The answer fits in one annotation: @RegisterAIService.
 
-        Pensez-y -- CDI injecte déjà tout dans vos applis. EntityManager, DataSource, clients REST... alors pourquoi pas un agent IA ?
+        Think about it -- CDI already injects everything in your apps. EntityManager, DataSource, REST clients... so why not an AI agent?
 
-        C'est exactement ce qu'on a construit. Une extension CDI qui transforme une interface annotée en bean injectable, câblé à LangChain4j sous le capot. Même patterns que vous connaissez déjà, nouvelles capacités.
+        That's exactly what we built. A CDI extension that transforms an annotated interface into an injectable bean, wired to LangChain4j under the hood. Same patterns you already know, new capabilities.
     </aside>
 </section>
 
 <!-- Slide 5: Agenda -->
 <section>
-    <h2>Programme d'aujourd'hui</h2>
+    <h2>Today's Agenda</h2>
     <div class="timeline">
         <div class="step">
             <strong>🏗️ Architecture</strong>
-            <span class="small"> — Comment ça fonctionne sous le capot</span>
+            <span class="small"> — How it works under the hood</span>
             <span class="speaker-tag speaker-emmanuel">Emmanuel</span>
         </div>
         <div class="step blue">
             <strong>💉 @RegisterAIService</strong>
-            <span class="small"> — Injection en action</span>
+            <span class="small"> — Injection in action</span>
             <span class="speaker-tag speaker-yann">Yann</span>
         </div>
         <div class="step green">
-            <strong>🔧 Fonctionnalités progressives</strong>
+            <strong>🔧 Progressive features</strong>
             <span class="small"> — Memory, RAG, Tools, MCP</span>
-            <span class="speaker-tag speaker-both">Les deux</span>
+            <span class="speaker-tag speaker-both">Both</span>
         </div>
         <div class="step purple">
-            <strong>🛡️ Prêt pour la production</strong>
+            <strong>🛡️ Production ready</strong>
             <span class="small"> — Fault Tolerance & Telemetry</span>
             <span class="speaker-tag speaker-emmanuel">Emmanuel</span>
         </div>
         <div class="step purple">
             <strong>🛡️ Guardrails</strong>
-            <span class="small"> — Valider l'entrée et la sortie de vos agents</span>
+            <span class="small"> — Validate the input and output of your agents</span>
             <span class="speaker-tag speaker-emmanuel">Emmanuel</span>
         </div>
         <div class="step red">
-            <strong>🤝 A2A : Agent-to-Agent</strong>
-            <span class="small"> — Orchestration multi-agents via le protocole A2A</span>
-            <span class="speaker-tag speaker-both">Les deux</span>
+            <strong>🤝 A2A: Agent-to-Agent</strong>
+            <span class="small"> — Multi-agent orchestration via the A2A protocol</span>
+            <span class="speaker-tag speaker-both">Both</span>
         </div>
     </div>
     <aside class="notes">
-        Voilà le plan de bataille. On se relaye -- Emmanuel couvre l'architecture CDI et les aspects production, moi je gère les démos live.
+        Here's the battle plan. We take turns -- Emmanuel covers CDI architecture and production aspects, I handle the live demos.
 
-        On construit du simple au complexe. Si tout se passe bien, à la fin vous aurez un chatbot qui tourne sur WildFly. Si ça marche pas... eh bien, on aura une belle histoire de guerre pour le prochain podcast.
+        We build from simple to complex. If everything goes well, by the end you'll have a chatbot running on WildFly. If it doesn't work... well, we'll have a great war story for the next podcast.
     </aside>
 </section>
 
@@ -394,12 +394,12 @@
 <!-- SECTION 2: ARCHITECTURE (Emmanuel)            -->
 <!-- ============================================= -->
 
-<!-- Slide 6: Le problème -->
+<!-- Slide 6: The problem -->
 <section>
     <span class="speaker-tag speaker-emmanuel">Emmanuel</span>
-    <h2>Le problème</h2>
+    <h2>The problem</h2>
     <pre><code class="language-java" data-trim>
-// Avec LangChain4j "vanille"... c'est verbeux
+// With "vanilla" LangChain4j... it's verbose
 ChatModel model = OpenAiChatModel.builder()
     .apiKey(System.getenv("OPENAI_API_KEY"))
     .modelName("gpt-4o")
@@ -415,20 +415,20 @@ Assistant assistant = AiServices.builder(Assistant.class)
     .tools(new BookingTools())
     .build();
     </code></pre>
-    <p class="fragment accent">Pas très... <em>enterprise</em>, non ? 😬</p>
+    <p class="fragment accent">Not very... <em>enterprise</em>, is it? 😬</p>
     <aside class="notes">
-        Emmanuel prend le relais ici.
+        Emmanuel takes over here.
 
-        Regardez ce code. Du LangChain4j pur. Ça marche, certes, mais... c'est procédural. On instancie tout à la main, on câble tout manuellement.
+        Look at this code. Pure LangChain4j. It works, sure, but... it's procedural. We instantiate everything by hand, wire everything manually.
 
-        En tant que développeurs Jakarta EE, ça devrait vous faire grimacer. On est habitués à l'injection, à la config externalisée, au cycle de vie géré par le conteneur. Ce code fait penser à 2006.
+        As Jakarta EE developers, this should make you cringe. We're used to injection, externalized config, container-managed lifecycle. This code feels like 2006.
     </aside>
 </section>
 
-<!-- Slide 7: La solution -->
+<!-- Slide 7: The solution -->
 <section>
     <span class="speaker-tag speaker-emmanuel">Emmanuel</span>
-    <h2>La solution CDI</h2>
+    <h2>The CDI solution</h2>
     <pre><code class="language-java" data-trim>
 @RegisterAIService(chatModelName = "my-model",
                    tools = BookingTools.class)
@@ -439,28 +439,28 @@ public interface Assistant {
 }
     </code></pre>
     <pre class="fragment"><code class="language-java" data-trim>
-// Et dans votre code métier :
+// And in your business code:
 @Inject
 Assistant assistant;
 
-// C'est tout. Vraiment.
+// That's it. Really.
 String response = assistant.chat("Book me a table");
     </code></pre>
     <aside class="notes">
-        Et voilà à quoi ça ressemble avec langchain4j-cdi. Une interface, une annotation, un @Inject. Terminé.
+        And here's what it looks like with langchain4j-cdi. One interface, one annotation, one @Inject. Done.
 
-        Pas de builder, pas d'instanciation manuelle. Le conteneur CDI gère tout le câblage.
+        No builder, no manual instantiation. The CDI container handles all the wiring.
 
-        Si vous connaissez CDI, ce pattern est immédiatement familier -- c'est comme un repository JPA ou un client REST. Interface + annotation = bean injectable. Même mémoire musculaire, nouveaux super-pouvoirs.
+        If you know CDI, this pattern is immediately familiar -- it's like a JPA repository or a REST client. Interface + annotation = injectable bean. Same muscle memory, new superpowers.
     </aside>
 </section>
 
 <!-- Slide 7bis: Spring AI vs LangChain4j-CDI -->
 <section>
-    <span class="speaker-tag speaker-both">Les deux</span>
+    <span class="speaker-tag speaker-both">Both</span>
     <h2>Spring AI vs LangChain4j-CDI</h2>
     <p class="medium" style="margin-bottom: 0.5em;">
-        Même puissance. <span class="accent">ADN différent.</span>
+        Same power. <span class="accent">Different DNA.</span>
     </p>
     <div class="two-col" style="font-size: 0.65em;">
         <div class="box">
@@ -492,7 +492,7 @@ public class AssistantService {
     }
 }
             </code></pre>
-            <p class="small" style="color: #999;">~25 lignes · 2 classes · 1 builder chain</p>
+            <p class="small" style="color: #999;">~25 lines · 2 classes · 1 builder chain</p>
         </div>
         <div class="box box-blue">
             <h3>◆ LangChain4j-CDI / Jakarta EE</h3>
@@ -513,168 +513,168 @@ public interface Assistant {
 // Inject anywhere. Done.
 @Inject
 Assistant assistant;
-assistant.chat("yann", "Bonjour !");
+assistant.chat("yann", "Hello!");
             </code></pre>
-            <p class="small" style="color: var(--accent-green);">~10 lignes · 1 interface · 0 passe-partout</p>
+            <p class="small" style="color: var(--accent-green);">~10 lines · 1 interface · 0 boilerplate</p>
         </div>
     </div>
     <p class="fragment medium" style="margin-top: 0.4em;">
-        <span class="accent">Déclaratif. Injectable. Portable.</span>
-        <span class="small" style="color: #999;"> — Juste CDI qui fait ce que CDI fait de mieux.</span>
+        <span class="accent">Declarative. Injectable. Portable.</span>
+        <span class="small" style="color: #999;"> — Just CDI doing what CDI does best.</span>
     </p>
     <aside class="notes">
-        Petite comparaison pour ceux qui viendraient du monde Spring Boot.
+        A quick comparison for those coming from the Spring Boot world.
 
-        Spring AI est un excellent framework dans son écosystème. Mais vous remarquerez qu'il faut quand même configurer manuellement le ChatClient, câbler les advisors et les outils dans un @Configuration. Ça reste du code de plomberie -- élégant, mais du code.
+        Spring AI is an excellent framework in its ecosystem. But you'll notice that you still need to manually configure the ChatClient, wire up advisors and tools in a @Configuration. It's still plumbing code -- elegant, but code.
 
-        Avec LangChain4j-CDI : une interface, quelques annotations, un @Inject. CDI fait tout le reste.
+        With LangChain4j-CDI: one interface, a few annotations, one @Inject. CDI does all the rest.
 
-        Le message : "Même puissance, ADN différent." Si vous vivez dans Jakarta EE, langchain4j-cdi va se sentir naturel -- comme un EntityManager, comme un client REST. Vous ne sortez pas de votre monde.
+        The message: "Same power, different DNA." If you live in Jakarta EE, langchain4j-cdi will feel natural -- like an EntityManager, like a REST client. You don't leave your world.
     </aside>
 </section>
 
-<!-- Slide 8: Humour - Injection -->
+<!-- Slide 8: Humor - Injection -->
 <section class="joke-slide">
     <p class="emoji-big">💉</p>
-    <h2>L'injection de dépendances<br>c'est comme la médecine :</h2>
-    <p class="fragment big" style="margin-top: 0.5em;">Bien faite, ça ne fait pas mal.</p>
-    <p class="fragment big">Mal faite, vous avez une <code>NullPointerException</code>.</p>
+    <h2>Dependency injection<br>is like medicine:</h2>
+    <p class="fragment big" style="margin-top: 0.5em;">Done well, it doesn't hurt.</p>
+    <p class="fragment big">Done poorly, you get a <code>NullPointerException</code>.</p>
     <p class="fragment medium" style="color: #999; margin-top: 1em;">
-        Et avec CDI 4.1, on a même l'injection... <em>à la compilation</em>.
+        And with CDI 4.1, we even have injection... <em>at compile time</em>.
     </p>
     <aside class="notes">
-        Petite pause humour pour laisser le slide d'architecture infuser. L'injection est un art -- et comme tout art, il y a les artistes et les bouchers.
+        Quick humor break to let the architecture slide sink in. Injection is an art -- and like all art, there are artists and butchers.
 
-        Ça prépare la transition vers CDI 4.1 et les Build Compatible Extensions.
+        This sets up the transition to CDI 4.1 and Build Compatible Extensions.
     </aside>
 </section>
 
 <!-- Slide 9: CDI 4.1 Build Compatible Extensions -->
 <section>
     <span class="speaker-tag speaker-emmanuel">Emmanuel</span>
-    <h2>CDI 4.1 : Build Compatible Extensions</h2>
+    <h2>CDI 4.1: Build Compatible Extensions</h2>
     <div class="two-col">
         <div class="box">
             <h3>Portable Extension</h3>
-            <p class="medium">Traitement au runtime</p>
+            <p class="medium">Runtime processing</p>
             <p class="small">WildFly, Payara, GlassFish, Liberty</p>
             <pre><code class="language-java" data-trim data-noescape>
 void processAnnotatedType(
   @Observes
   ProcessAnnotatedType&lt;?&gt; pat) {
-    // Scan au runtime
+    // Runtime scan
 }
             </code></pre>
         </div>
         <div class="box box-blue">
             <h3 style="color: var(--accent-blue);">Build Compatible Ext.</h3>
-            <p class="medium">Traitement à la compilation</p>
+            <p class="medium">Compile-time processing</p>
             <p class="small">Quarkus, Helidon</p>
             <pre><code class="language-java" data-trim data-noescape>
 @Enhancement(
   types = RegisterAIService.class,
   withAnnotations = RegisterAIService.class)
 void enhance(ClassConfig cfg) {
-    // Enrichissement au build
+    // Build-time enhancement
 }
             </code></pre>
         </div>
     </div>
     <p class="fragment medium" style="margin-top: 0.5em;">
-        <span class="accent">langchain4j-cdi</span> fournit <strong>les deux</strong> — c'est <em>transparent</em> pour vous 🎉
+        <span class="accent">langchain4j-cdi</span> provides <strong>both</strong> — it's <em>transparent</em> for you 🎉
     </p>
     <p class="fragment medium" style="margin-top: 0.3em;">
-        Oui, ça tourne aussi sur <span class="accent-green">Quarkus</span>.
-        <span class="fragment">Ils peuvent mettre leur extension à la retraite. 😏</span>
+        Yes, it also runs on <span class="accent-green">Quarkus</span>.
+        <span class="fragment">They can retire their extension. 😏</span>
     </p>
     <aside class="notes">
-        Emmanuel explique la dualité des extensions CDI ici.
+        Emmanuel explains the duality of CDI extensions here.
 
-        CDI 4.1 a introduit les Build Compatible Extensions -- une API plus simple et performante pour créer des extensions. Quarkus et Helidon les utilisent pour le traitement à la compilation.
+        CDI 4.1 introduced Build Compatible Extensions -- a simpler and more performant API for creating extensions. Quarkus and Helidon use them for compile-time processing.
 
-        Les serveurs traditionnels comme WildFly utilisent les Portable Extensions, qui font le même travail au runtime.
+        Traditional servers like WildFly use Portable Extensions, which do the same job at runtime.
 
-        langchain4j-cdi fournit les deux implémentations. C'est complètement transparent : vous ne changez rien dans votre code, le bon module s'active selon votre serveur.
+        langchain4j-cdi provides both implementations. It's completely transparent: you don't change anything in your code, the right module activates depending on your server.
 
-        Et oui, ça tourne aussi sur Quarkus ! Donc techniquement, ils pourraient mettre leur propre extension LangChain4j à la retraite... (pause, sourire) -- mais ne leur disons pas tout de suite. Attendons qu'ils nous paient un dîner d'abord.
+        And yes, it also runs on Quarkus! So technically, they could retire their own LangChain4j extension... (pause, smile) -- but let's not tell them just yet. Let's wait until they buy us dinner first.
     </aside>
 </section>
 
-<!-- Slide 10: Architecture sous le capot -->
+<!-- Slide 10: Architecture under the hood -->
 <section>
     <span class="speaker-tag speaker-emmanuel">Emmanuel</span>
-    <h2>Sous le capot 🔧</h2>
+    <h2>Under the hood 🔧</h2>
     <div style="font-size: 0.75em; text-align: left; max-width: 700px; margin: 0 auto;">
-        <p><strong>1.</strong> L'extension scanne pour <code>@RegisterAIService</code></p>
-        <p class="fragment"><strong>2.</strong> Pour chaque interface trouvée, elle lit les attributs :<br>
+        <p><strong>1.</strong> The extension scans for <code>@RegisterAIService</code></p>
+        <p class="fragment"><strong>2.</strong> For each interface found, it reads the attributes:<br>
             <code>chatModelName</code>, <code>tools</code>, <code>chatMemoryProviderName</code>, <code>retrievalAugmentorName</code>
         </p>
-        <p class="fragment"><strong>3.</strong> Elle crée un <strong>bean CDI synthétique</strong> :<br>
-            → Proxy LangChain4j enrobé dans un bean CDI managé
+        <p class="fragment"><strong>3.</strong> It creates a <strong>synthetic CDI bean</strong>:<br>
+            → LangChain4j proxy wrapped in a managed CDI bean
         </p>
-        <p class="fragment"><strong>4.</strong> Les composants sont résolus via un <strong>SPI</strong> (<code>LLMConfig</code>) :<br>
+        <p class="fragment"><strong>4.</strong> Components are resolved via an <strong>SPI</strong> (<code>LLMConfig</code>):<br>
             <code>dev.langchain4j.cdi.plugin.&lt;name&gt;.class=...</code><br>
-            <small style="color: #81c784;">→ Implémentation <strong>MicroProfile Config</strong> fournie par <code>langchain4j-cdi-config</code></small>
-            <small style="color: #81c784;">→ Implémentation <strong>WildFly</strong> fournie par <code>wildfly-ai-feature-pack</code></small>
+            <small style="color: #81c784;">→ <strong>MicroProfile Config</strong> implementation provided by <code>langchain4j-cdi-config</code></small>
+            <small style="color: #81c784;">→ <strong>WildFly</strong> implementation provided by <code>wildfly-ai-feature-pack</code></small>
         </p>
-        <p class="fragment"><strong>5.</strong> <code>@Inject Assistant assistant;</code> → ✨ Ça marche !</p>
+        <p class="fragment"><strong>5.</strong> <code>@Inject Assistant assistant;</code> → ✨ It works!</p>
     </div>
     <aside class="notes">
-        Détaillons le mécanisme.
+        Let's detail the mechanism.
 
-        Au démarrage (ou à la compilation pour Quarkus), l'extension CDI scanne le classpath. Dès qu'elle trouve une interface annotée avec @RegisterAIService, elle crée un bean synthétique.
+        At startup (or at compile time for Quarkus), the CDI extension scans the classpath. As soon as it finds an interface annotated with @RegisterAIService, it creates a synthetic bean.
 
-        Ce bean est en fait un proxy LangChain4j enrobé dans un wrapper CDI. Quand vous faites @Inject, CDI vous donne ce proxy, et quand vous appelez une méthode, LangChain4j fait le reste : appel LLM, gestion mémoire, RAG, etc.
+        This bean is actually a LangChain4j proxy wrapped in a CDI wrapper. When you do @Inject, CDI gives you this proxy, and when you call a method, LangChain4j does the rest: LLM call, memory management, RAG, etc.
 
-        Point important : le cœur de langchain4j-cdi ne dépend PAS de MicroProfile Config. Il utilise un SPI -- LLMConfig -- qui est découvert via ServiceLoader. Ce SPI fournit les clés et valeurs de configuration. MicroProfile Config est juste UNE implémentation possible, fournie par le module langchain4j-cdi-config.
+        Important point: the core of langchain4j-cdi does NOT depend on MicroProfile Config. It uses an SPI -- LLMConfig -- which is discovered via ServiceLoader. This SPI provides configuration keys and values. MicroProfile Config is just ONE possible implementation, provided by the langchain4j-cdi-config module.
     </aside>
 </section>
 
-<!-- Slide 11: Configuration MicroProfile Config -->
+<!-- Slide 11: MicroProfile Config Configuration -->
 <section>
     <span class="speaker-tag speaker-emmanuel">Emmanuel</span>
-    <h2>Configuration : MicroProfile Config</h2>
+    <h2>Configuration: MicroProfile Config</h2>
     <pre><code class="language-properties" data-trim>
-# Configuration du modèle
+# Model configuration
 dev.langchain4j.cdi.plugin.my-model.class=\
     dev.langchain4j.model.openai.OpenAiChatModel
 dev.langchain4j.cdi.plugin.my-model.config.api-key=${OPENAI_API_KEY}
 dev.langchain4j.cdi.plugin.my-model.config.model-name=gpt-4o
 
-# Configuration de la mémoire
+# Memory configuration
 dev.langchain4j.cdi.plugin.my-memory.class=\
     dev.langchain4j.memory.chat.MessageWindowChatMemory
 dev.langchain4j.cdi.plugin.my-memory.config.max-messages=20
 
-# Liaison vers d'autres beans : lookup:@default, lookup:@all, lookup:name
+# Link to other beans: lookup:@default, lookup:@all, lookup:name
 dev.langchain4j.cdi.plugin.my-retriever.config.embeddingStore=\
     lookup:@default
     </code></pre>
-    <p class="fragment small">Pas de code, juste des properties. <span class="accent">On est en 2026.</span></p>
+    <p class="fragment small">No code, just properties. <span class="accent">It's 2026.</span></p>
     <p class="fragment small" style="margin-top: 0.5em; color: #999;">
-        <em>Alternative WildFly :</em> Le subsystem AI WildFly permet aussi la configuration via standalone.xml
+        <em>WildFly alternative:</em> The WildFly AI subsystem also allows configuration via standalone.xml
     </p>
     <aside class="notes">
-        Toute la configuration est externalisée dans les properties MicroProfile Config.
+        All configuration is externalized in MicroProfile Config properties.
 
-        Le pattern est simple : dev.langchain4j.cdi.plugin, le nom du bean, .class pour le type, puis .config.property pour les paramètres du builder.
+        The pattern is simple: dev.langchain4j.cdi.plugin, the bean name, .class for the type, then .config.property for the builder parameters.
 
-        Le truc puissant c'est le lookup : vous pouvez référencer d'autres beans CDI directement depuis la config. lookup:@default pour le bean par défaut, lookup:@all pour tous, ou lookup:name pour un bean nommé.
+        The powerful thing is lookup: you can reference other CDI beans directly from the config. lookup:@default for the default bean, lookup:@all for all, or lookup:name for a named bean.
 
-        Zéro code pour la configuration. On est en 2026, les amis -- pas en 2006.
+        Zero code for configuration. It's 2026, folks -- not 2006.
 
-        NOTE : Pour WildFly, il y a aussi le subsystem WildFly AI qui permet de configurer les modèles et MCP directement dans standalone.xml. C'est une intégration native au serveur, très puissante pour les déploiements enterprise. On le verra en démo 3.
+        NOTE: For WildFly, there's also the WildFly AI subsystem that allows configuring models and MCP directly in standalone.xml. It's a native server integration, very powerful for enterprise deployments. We'll see it in demo 3.
     </aside>
 </section>
 
-<!-- Slide 11bis: Configuration WildFly subsystem AI -->
+<!-- Slide 11bis: WildFly AI subsystem configuration -->
 <section>
     <span class="speaker-tag speaker-emmanuel">Emmanuel</span>
-    <h2>Configuration : Subsystem AI WildFly</h2>
+    <h2>Configuration: WildFly AI Subsystem</h2>
     <pre><code class="language-xml" data-trim data-noescape style="font-size: 0.65em;">
-&lt;!-- standalone.xml - Configuration du subsystem AI WildFly --&gt;
+&lt;!-- standalone.xml - WildFly AI subsystem configuration --&gt;
 &lt;subsystem xmlns="urn:jboss:domain:ai:1.0"&gt;
-    &lt;!-- Configuration du modèle Ollama --&gt;
+    &lt;!-- Ollama model configuration --&gt;
     &lt;chat-language-models&gt;
         &lt;ollama-chat-model name="ollama"
             base-url="http://127.0.0.1:11434"
@@ -685,7 +685,7 @@ dev.langchain4j.cdi.plugin.my-retriever.config.embeddingStore=\
             log-responses="true"/&gt;
     &lt;/chat-language-models&gt;
 
-    &lt;!-- Configuration du client MCP SSE --&gt;
+    &lt;!-- MCP SSE client configuration --&gt;
     &lt;mcp&gt;
         &lt;mcp-tool-provider name="mcp" mcp-clients="mcp-sse"/&gt;
         &lt;mcp-client-sse name="mcp-sse"
@@ -697,33 +697,33 @@ dev.langchain4j.cdi.plugin.my-retriever.config.embeddingStore=\
     &lt;/mcp&gt;
 &lt;/subsystem&gt;
 
-&lt;!-- Socket binding pour le serveur MCP --&gt;
+&lt;!-- Socket binding for MCP server --&gt;
 &lt;outbound-socket-binding name="mcp-sse"&gt;
     &lt;remote-destination host="localhost" port="8090"/&gt;
 &lt;/outbound-socket-binding&gt;
     </code></pre>
     <p class="fragment small accent" style="margin-top: 0.8em;">
-        Configuration WildFly native -- Zéro properties ! 🚀
+        Native WildFly configuration -- Zero properties! 🚀
     </p>
     <aside class="notes">
-        Emmanuel explique le subsystem AI WildFly -- la deuxième implémentation du SPI LLMConfig.
+        Emmanuel explains the WildFly AI subsystem -- the second implementation of the LLMConfig SPI.
 
-        Le WildFly AI Feature Pack ajoute un nouveau subsystem "ai" à WildFly. C'est une extension native qui permet de configurer :
+        The WildFly AI Feature Pack adds a new "ai" subsystem to WildFly. It's a native extension that allows configuring:
 
-        1. Les modèles de chat (chat-language-models) :
-           - ollama-chat-model : connexion vers Ollama avec base-url, model-name, temperature
-           - Supporte aussi OpenAI et d'autres providers
+        1. Chat models (chat-language-models):
+           - ollama-chat-model: connection to Ollama with base-url, model-name, temperature
+           - Also supports OpenAI and other providers
 
-        2. Les clients MCP :
-           - mcp-tool-provider : expose les tools MCP aux agents CDI
-           - mcp-client-sse : client MCP utilisant Server-Sent Events (HTTP SSE)
-           - socket-binding : pointe vers le serveur MCP distant (localhost:8090)
+        2. MCP clients:
+           - mcp-tool-provider: exposes MCP tools to CDI agents
+           - mcp-client-sse: MCP client using Server-Sent Events (HTTP SSE)
+           - socket-binding: points to the remote MCP server (localhost:8090)
 
-        Tout est configuré dans standalone.xml. Pas besoin de microprofile-config.properties, pas de code Java pour la config.
+        Everything is configured in standalone.xml. No need for microprofile-config.properties, no Java code for configuration.
 
-        Les agents CDI référencent simplement les noms : chatModelName="ollama" et toolProviderName="mcp".
+        CDI agents simply reference the names: chatModelName="ollama" and toolProviderName="mcp".
 
-        C'est une vraie intégration Jakarta EE/WildFly, pas juste un wrapper autour de LangChain4j.
+        It's a true Jakarta EE/WildFly integration, not just a wrapper around LangChain4j.
     </aside>
 </section>
 
@@ -735,55 +735,55 @@ dev.langchain4j.cdi.plugin.my-retriever.config.embeddingStore=\
 <section data-background-gradient="linear-gradient(135deg, #1a0a00, #2a1500)">
     <span class="speaker-tag speaker-yann">Yann</span>
     <p class="demo-banner">🎬 DEMO 1</p>
-    <h2>@RegisterAIService EN ACTION</h2>
+    <h2>@RegisterAIService IN ACTION</h2>
     <div style="font-size: 0.85em; text-align: left; max-width: 700px; margin: 0 auto;">
-        <p>✅ Chat simple avec @RegisterAIService</p>
-        <p class="fragment">✅ Streaming : réponses en temps réel 🎬</p>
-        <p class="fragment">✅ Vision : analyse d'images 📸</p>
+        <p>✅ Simple chat with @RegisterAIService</p>
+        <p class="fragment">✅ Streaming: real-time responses 🎬</p>
+        <p class="fragment">✅ Vision: image analysis 📸</p>
     </div>
     <p class="fragment small" style="color: #999; margin-top: 1em;">
-        <em>On bascule sur IntelliJ...</em><br>
-        (Si IntelliJ refuse de coopérer, on a des slides de secours 😅)
+        <em>Switching to IntelliJ...</em><br>
+        (If IntelliJ refuses to cooperate, we have backup slides 😅)
     </p>
     <aside class="notes">
-        Bon, à mon tour ! On bascule sur IntelliJ -- croisons les doigts pour que les dieux de la démo soient avec nous.
+        Alright, my turn! Switching to IntelliJ -- let's cross our fingers that the demo gods are with us.
 
-        Trois exemples qui montrent la puissance de langchain4j-cdi en action :
-        1. Chat basique avec injection CDI
-        2. Streaming pour des réponses en temps réel (l'effet ChatGPT)
-        3. Analyse d'images avec un modèle vision multimodal
+        Three examples showing the power of langchain4j-cdi in action:
+        1. Basic chat with CDI injection
+        2. Streaming for real-time responses (the ChatGPT effect)
+        3. Image analysis with a multimodal vision model
 
-        CHECKLIST DEMO :
-        1. Ouvrir le projet demo-1-ai-agent dans IntelliJ
-        2. Montrer l'interface ChatAssistant avec @RegisterAIService
-        3. Montrer l'endpoint JAX-RS avec @Inject
-        4. Montrer ChatAssistantStreaming avec TokenStream
-        5. Montrer ImageAnalyzerServlet avec le modèle vision
-        6. Montrer le microprofile-config.properties
-        7. Démarrer WildFly
-        8. Tester le chat basique
-        9. Tester le streaming (stream.html) avec la saga Viking
-        10. Tester l'analyse d'image (image.html) avec une photo
+        DEMO CHECKLIST:
+        1. Open the demo-1-ai-agent project in IntelliJ
+        2. Show the ChatAssistant interface with @RegisterAIService
+        3. Show the JAX-RS endpoint with @Inject
+        4. Show ChatAssistantStreaming with TokenStream
+        5. Show ImageAnalyzerServlet with the vision model
+        6. Show the microprofile-config.properties
+        7. Start WildFly
+        8. Test the basic chat
+        9. Test streaming (stream.html) with the Viking saga
+        10. Test image analysis (image.html) with a photo
 
-        Si la démo plante : les slides de secours suivent.
+        If the demo crashes: backup slides follow.
     </aside>
 </section>
 
-<!-- Demo 1 - Vidéo de la démo -->
+<!-- Demo 1 - Demo video -->
 <section data-background-gradient="linear-gradient(135deg, #1a0a00, #2a1500)">
-    <h2>Demo 1 — @RegisterAIService en action</h2>
+    <h2>Demo 1 — @RegisterAIService in action</h2>
     <video data-autoplay controls style="max-width: 90%; max-height: 70vh; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);">
         <source src="demo1.webm" type="video/webm">
     </video>
     <aside class="notes">
-        Vidéo de secours pour la démo 1. Montre le chat basique avec @RegisterAIService,
-        le streaming en temps réel, et l'analyse d'images avec le modèle vision multimodal.
+        Backup video for demo 1. Shows basic chat with @RegisterAIService,
+        real-time streaming, and image analysis with the multimodal vision model.
     </aside>
 </section>
 
-<!-- Slide 13: Demo 1 - Slide de secours : Interface -->
+<!-- Slide 13: Demo 1 - Backup slide: Interface -->
 <section data-visibility="uncounted">
-    <h2>L'interface AI Service</h2>
+    <h2>The AI Service Interface</h2>
     <pre><code class="language-java" data-trim>
 package com.example.demo1;
 
@@ -804,26 +804,26 @@ public interface ChatAssistant {
 }
     </code></pre>
     <aside class="notes">
-        SECOURS si la démo ne marche pas.
+        BACKUP if the demo doesn't work.
 
-        Voici l'interface. C'est un contrat : on définit ce que l'IA fait, pas comment. Le "comment" est géré par CDI et LangChain4j.
+        Here's the interface. It's a contract: we define what the AI does, not how. The "how" is handled by CDI and LangChain4j.
 
-        @SystemMessage définit le comportement de l'IA -- ici un skald Viking qui raconte des blagues. @UserMessage marque le paramètre de l'utilisateur. @RegisterAIService dit à CDI de créer un bean pour cette interface.
+        @SystemMessage defines the AI's behavior -- here a Viking skald who tells jokes. @UserMessage marks the user parameter. @RegisterAIService tells CDI to create a bean for this interface.
 
-        C'est volontairement léger et humoristique pour montrer qu'on peut créer N'IMPORTE QUEL type d'agent IA avec ce pattern -- un skald Viking, un bot de support technique, ce que vous voulez.
+        It's intentionally light and humorous to show that you can create ANY type of AI agent with this pattern -- a Viking skald, a tech support bot, whatever you want.
     </aside>
 </section>
 
-<!-- Slide 14: Demo 1 - Secours : JAX-RS -->
+<!-- Slide 14: Demo 1 - Backup: JAX-RS -->
 <section data-visibility="uncounted">
-    <h2>L'endpoint REST</h2>
+    <h2>The REST Endpoint</h2>
     <pre><code class="language-java" data-trim>
 @Path("/chat")
 @ApplicationScoped
 public class ChatResource {
 
     @Inject
-    ChatAssistant assistant;  // ← Injection CDI, classique !
+    ChatAssistant assistant;  // ← CDI injection, classic!
 
     @POST
     @Consumes(MediaType.TEXT_PLAIN)
@@ -833,20 +833,20 @@ public class ChatResource {
     }
 }
     </code></pre>
-    <p class="fragment accent medium">Aucune dépendance LangChain4j dans votre code métier !</p>
+    <p class="fragment accent medium">No LangChain4j dependency in your business code!</p>
     <aside class="notes">
-        Et voilà l'endpoint REST. @Inject ChatAssistant -- c'est toute l'intégration.
+        And here's the REST endpoint. @Inject ChatAssistant -- that's the entire integration.
 
-        Remarquez : le code métier a ZERO dépendance vers LangChain4j. Le seul import c'est votre propre interface. Vous changez de framework d'IA demain ? Changez l'implémentation, pas le code métier.
+        Notice: the business code has ZERO dependency on LangChain4j. The only import is your own interface. You switch AI frameworks tomorrow? Change the implementation, not the business code.
 
-        C'est l'inversion de contrôle poussée à sa conclusion logique.
+        This is inversion of control taken to its logical conclusion.
     </aside>
 </section>
 
 <!-- Slide 14.1: Demo 1 - Streaming -->
 <section>
     <span class="speaker-tag speaker-yann">Yann</span>
-    <h2>Streaming : réponses en temps réel</h2>
+    <h2>Streaming: real-time responses</h2>
     <pre><code class="language-java" data-trim>
 @RegisterAIService(streamingChatModelName = "my-streaming-model")
 public interface ChatAssistantStreaming {
@@ -856,7 +856,7 @@ public interface ChatAssistantStreaming {
 }
     </code></pre>
     <pre class="fragment"><code class="language-java" data-trim>
-// Dans l'endpoint JAX-RS avec Server-Sent Events
+// In the JAX-RS endpoint with Server-Sent Events
 @GET
 @Path("/stream")
 @Produces(MediaType.SERVER_SENT_EVENTS)
@@ -873,24 +873,24 @@ public void chatStream(@QueryParam("message") String message,
         .start();
 }
     </code></pre>
-    <p class="fragment small accent">Effet ChatGPT : les tokens arrivent au fur et à mesure ! 🎬</p>
+    <p class="fragment small accent">ChatGPT effect: tokens arrive one by one! 🎬</p>
     <aside class="notes">
-        Le streaming permet d'afficher les réponses token par token, comme dans ChatGPT.
+        Streaming allows displaying responses token by token, like in ChatGPT.
 
-        La différence par rapport au mode classique : on utilise streamingChatModelName au lieu de chatModelName, et la méthode retourne un TokenStream au lieu d'un String.
+        The difference from classic mode: we use streamingChatModelName instead of chatModelName, and the method returns a TokenStream instead of a String.
 
-        Le TokenStream s'intègre parfaitement avec les Server-Sent Events de JAX-RS. Chaque token est envoyé au navigateur dès qu'il arrive du LLM.
+        TokenStream integrates perfectly with JAX-RS Server-Sent Events. Each token is sent to the browser as soon as it arrives from the LLM.
 
-        L'expérience utilisateur est bien meilleure : l'utilisateur voit la réponse se construire en temps réel au lieu d'attendre 10 secondes pour tout recevoir d'un coup.
+        The user experience is much better: the user sees the response building in real time instead of waiting 10 seconds to receive everything at once.
 
-        DEMO : montrer stream.html avec une saga Viking qui s'affiche progressivement.
+        DEMO: show stream.html with a Viking saga displaying progressively.
     </aside>
 </section>
 
 <!-- Slide 14.2: Demo 1 - Vision/Multimodal -->
 <section>
     <span class="speaker-tag speaker-yann">Yann</span>
-    <h2>Vision : analyse d'images</h2>
+    <h2>Vision: image analysis</h2>
     <pre><code class="language-java" data-trim>
 @WebServlet("/uploadServlet")
 @MultipartConfig
@@ -898,7 +898,7 @@ public class ImageAnalyzerServlet extends HttpServlet {
 
     @Inject
     @Named("vision-model")
-    ChatModel visionModel;  // ← Un simple ChatModel !
+    ChatModel visionModel;  // ← A simple ChatModel!
 
     @Override
     protected void doPost(HttpServletRequest request,
@@ -916,34 +916,34 @@ public class ImageAnalyzerServlet extends HttpServlet {
     }
 }
     </code></pre>
-    <p class="fragment small"><span class="accent">Multimodal</span> = texte + image dans le même message</p>
+    <p class="fragment small"><span class="accent">Multimodal</span> = text + image in the same message</p>
     <aside class="notes">
-        L'IA multimodale, c'est la capacité d'analyser des images en plus du texte.
+        Multimodal AI is the ability to analyze images in addition to text.
 
-        Avec LangChain4j-CDI, c'est incroyablement simple : on injecte un ChatModel configuré pour utiliser un modèle vision (comme llama3.2-vision ou GPT-4 Vision).
+        With LangChain4j-CDI, it's incredibly simple: we inject a ChatModel configured to use a vision model (like llama3.2-vision or GPT-4 Vision).
 
-        Le point important : UserMessage.from() peut prendre plusieurs contents -- TextContent pour le texte, ImageContent pour l'image. L'image doit être encodée en base64.
+        The key point: UserMessage.from() can take multiple contents -- TextContent for text, ImageContent for image. The image must be base64 encoded.
 
-        Le modèle vision analyse l'image et répond en texte. Ça marche pour décrire des images, extraire du texte (OCR), identifier des objets, analyser des graphiques...
+        The vision model analyzes the image and responds in text. It works for describing images, extracting text (OCR), identifying objects, analyzing charts...
 
-        Configuration : dans microprofile-config.properties, on déclare le vision-model avec la classe de modèle vision appropriée.
+        Configuration: in microprofile-config.properties, we declare the vision-model with the appropriate vision model class.
 
-        DEMO : montrer image.html, uploader une photo, voir la description générée par l'IA.
+        DEMO: show image.html, upload a photo, see the AI-generated description.
     </aside>
 </section>
 
-<!-- Slide 14.3: Config pour Streaming et Vision -->
+<!-- Slide 14.3: Config for Streaming and Vision -->
 <section>
     <span class="speaker-tag speaker-emmanuel">Emmanuel</span>
-    <h2>Configuration : Streaming & Vision</h2>
+    <h2>Configuration: Streaming & Vision</h2>
     <pre><code class="language-properties" data-trim>
-# Configuration du modèle streaming
+# Streaming model configuration
 dev.langchain4j.cdi.plugin.my-streaming-model.class=\
     dev.langchain4j.model.openai.OpenAiStreamingChatModel
 dev.langchain4j.cdi.plugin.my-streaming-model.config.api-key=${OPENAI_API_KEY}
 dev.langchain4j.cdi.plugin.my-streaming-model.config.model-name=gpt-4o
 
-# Configuration du modèle vision (via CDI @Named)
+# Vision model configuration (via CDI @Named)
 dev.langchain4j.cdi.plugin.vision-model.class=\
     dev.langchain4j.model.ollama.OllamaChatModel
 dev.langchain4j.cdi.plugin.vision-model.config.base-url=http://localhost:11434
@@ -951,58 +951,58 @@ dev.langchain4j.cdi.plugin.vision-model.config.model-name=llama3.2-vision
 dev.langchain4j.cdi.plugin.vision-model.config.timeout=PT5M
     </code></pre>
     <p class="fragment small">
-        <span class="accent-blue">streamingChatModelName</span> pour le streaming<br>
-        <span class="accent-green">@Named + ChatModel</span> pour l'injection directe de modèle
+        <span class="accent-blue">streamingChatModelName</span> for streaming<br>
+        <span class="accent-green">@Named + ChatModel</span> for direct model injection
     </p>
     <aside class="notes">
-        Emmanuel explique les configurations.
+        Emmanuel explains the configurations.
 
-        Pour le streaming : on utilise un StreamingChatModel au lieu d'un ChatModel classique. OpenAI, Ollama, et la plupart des providers supportent le streaming.
+        For streaming: we use a StreamingChatModel instead of a classic ChatModel. OpenAI, Ollama, and most providers support streaming.
 
-        Pour la vision : vous pouvez soit utiliser @RegisterAIService avec un chatModelName, soit injecter le ChatModel directement avec @Named. Ici on montre l'injection directe, pratique dans une Servlet.
+        For vision: you can either use @RegisterAIService with a chatModelName, or inject the ChatModel directly with @Named. Here we show direct injection, convenient in a Servlet.
 
-        Point important : les modèles vision sont souvent plus lents, d'où le timeout de 5 minutes (PT5M). Pour Ollama, llama3.2-vision est un bon choix gratuit et local. Pour OpenAI, gpt-4o ou gpt-4-vision-preview.
+        Important point: vision models are often slower, hence the 5-minute timeout (PT5M). For Ollama, llama3.2-vision is a good free and local choice. For OpenAI, gpt-4o or gpt-4-vision-preview.
 
-        Avec cette config, CDI crée automatiquement les beans nécessaires, et vous pouvez les injecter où vous voulez.
+        With this config, CDI automatically creates the necessary beans, and you can inject them wherever you want.
     </aside>
 </section>
 
-<!-- Slide 14.4: Récap Demo 1 -->
+<!-- Slide 14.4: Demo 1 Recap -->
 <section>
     <span class="speaker-tag speaker-yann">Yann</span>
-    <h2>Ce qu'on vient de voir</h2>
+    <h2>What we just saw</h2>
     <div class="two-col" style="font-size: 0.85em;">
         <div class="box">
-            <h3>💬 Chat classique</h3>
-            <p class="small">@RegisterAIService<br>+ @Inject<br>= Skald Viking ⚔️🎤</p>
+            <h3>💬 Classic chat</h3>
+            <p class="small">@RegisterAIService<br>+ @Inject<br>= Viking Skald ⚔️🎤</p>
         </div>
         <div class="box box-blue">
             <h3 style="color: var(--accent-blue);">🎬 Streaming</h3>
-            <p class="small">TokenStream<br>+ Server-Sent Events<br>= Saga Viking en live 🎵</p>
+            <p class="small">TokenStream<br>+ Server-Sent Events<br>= Live Viking Saga 🎵</p>
         </div>
     </div>
     <div class="box" style="margin-top: 1em; font-size: 0.85em;">
-        <h3>📸 Vision multimodale</h3>
+        <h3>📸 Multimodal vision</h3>
         <p class="small">
             TextContent + ImageContent<br>
-            = Analyse d'images avec l'IA
+            = Image analysis with AI
         </p>
     </div>
     <p class="fragment accent medium" style="margin-top: 1em;">
-        Tout ça avec CDI. Zéro code de plomberie. 🎉
+        All of this with CDI. Zero plumbing code. 🎉
     </p>
     <aside class="notes">
-        Récap rapide de ce qu'on vient de montrer. Trois patterns, tous propulsés par CDI :
+        Quick recap of what we just showed. Three patterns, all powered by CDI:
 
-        1. Chat classique avec @RegisterAIService et @Inject -- un skald Viking qui raconte des blagues (pattern de base)
-        2. Streaming avec TokenStream et SSE -- une saga Viking qui s'affiche progressivement (meilleure UX)
-        3. Vision avec ImageContent -- analyser des images avec l'IA multimodale
+        1. Classic chat with @RegisterAIService and @Inject -- a Viking skald who tells jokes (basic pattern)
+        2. Streaming with TokenStream and SSE -- a Viking saga that displays progressively (better UX)
+        3. Vision with ImageContent -- analyzing images with multimodal AI
 
-        Le thème Viking c'est juste pour montrer qu'on peut créer N'IMPORTE QUEL type d'agent IA avec ce pattern. Un bot de support technique, un chatbot client, un générateur de code, un skald Viking... le pattern est le même.
+        The Viking theme is just to show that you can create ANY type of AI agent with this pattern. A tech support bot, a customer chatbot, a code generator, a Viking skald... the pattern is the same.
 
-        Le vrai message : dans les trois cas, CDI gère tout. Pas de code de connexion, pas de config manuelle, pas de gestion de cycle de vie. Vous déclarez ce que vous voulez, CDI l'injecte.
+        The real message: in all three cases, CDI handles everything. No connection code, no manual config, no lifecycle management. You declare what you want, CDI injects it.
 
-        Et maintenant qu'on a vu les bases, passons aux fonctionnalités avancées : Memory, RAG, Tools, MCP.
+        And now that we've seen the basics, let's move on to advanced features: Memory, RAG, Tools, MCP.
     </aside>
 </section>
 
@@ -1010,24 +1010,24 @@ dev.langchain4j.cdi.plugin.vision-model.config.timeout=PT5M
 <!-- SECTION 4: PROGRESSIVE FEATURES (Alternating) -->
 <!-- ============================================= -->
 
-<!-- Slide 15: Transition humour -->
+<!-- Slide 15: Humor transition -->
 <section class="joke-slide">
     <p class="emoji-big">🧠</p>
-    <h2>Un LLM sans mémoire...</h2>
-    <p class="fragment big">...c'est comme un développeur le lundi matin.</p>
+    <h2>An LLM without memory...</h2>
+    <p class="fragment big">...is like a developer on Monday morning.</p>
     <p class="fragment medium" style="color: #999;">
-        Il a oublié tout ce qu'il savait vendredi.
+        They've forgotten everything they knew on Friday.
     </p>
-    <p class="fragment accent-blue">Heureusement, on a <code>ChatMemory</code> !</p>
+    <p class="fragment accent-blue">Fortunately, we have <code>ChatMemory</code>!</p>
     <aside class="notes">
-        Transition rapide. Un LLM sans état c'est comme parler à quelqu'un qui a l'amnésie -- chaque message est un nouveau départ. Il vous faut de la mémoire pour des conversations cohérentes. Comme nous avant que le café du matin fasse effet.
+        Quick transition. A stateless LLM is like talking to someone with amnesia -- every message is a fresh start. You need memory for coherent conversations. Like us before the morning coffee kicks in.
     </aside>
 </section>
 
-<!-- Slide 16: Mémoire -->
+<!-- Slide 16: Memory -->
 <section>
     <span class="speaker-tag speaker-yann">Yann</span>
-    <h2>Mémoire de conversation</h2>
+    <h2>Conversation Memory</h2>
     <pre><code class="language-java" data-trim>
 @RegisterAIService(chatModelName = "my-model",
                    chatMemoryProviderName = "my-memory")
@@ -1043,26 +1043,26 @@ dev.langchain4j.cdi.plugin.my-memory.class=\
 dev.langchain4j.cdi.plugin.my-memory.config.max-messages=20
     </code></pre>
     <p class="fragment small">
-        <code>@MemoryId</code> → une mémoire par session / utilisateur
+        <code>@MemoryId</code> → one memory per session / user
     </p>
     <aside class="notes">
-        Ajouter de la mémoire c'est juste un attribut dans l'annotation plus une entrée de config.
+        Adding memory is just an attribute in the annotation plus a config entry.
 
-        @MemoryId permet d'avoir une mémoire par session utilisateur. Chaque utilisateur a son propre historique de conversation.
+        @MemoryId allows having one memory per user session. Each user has their own conversation history.
 
-        Vous pouvez utiliser MessageWindowChatMemory (les N derniers messages) ou TokenWindowChatMemory (basé sur le nombre de tokens).
+        You can use MessageWindowChatMemory (the last N messages) or TokenWindowChatMemory (based on token count).
 
-        Et si vous voulez persister la mémoire ? Redis, base de données... c'est juste un bean CDI à fournir.
+        And if you want to persist the memory? Redis, database... it's just a CDI bean to provide.
     </aside>
 </section>
 
 <!-- Slide 17: RAG -->
 <section>
     <span class="speaker-tag speaker-emmanuel">Emmanuel</span>
-    <h2>RAG : Retrieval Augmented Generation</h2>
+    <h2>RAG: Retrieval Augmented Generation</h2>
     <div class="box" style="text-align: left; font-size: 0.8em;">
-        <p>📄 Vos documents → 🔢 Embeddings → 💾 Vector Store</p>
-        <p>❓ Question utilisateur → 🔍 Recherche → 📋 Contexte → 🤖 LLM</p>
+        <p>📄 Your documents → 🔢 Embeddings → 💾 Vector Store</p>
+        <p>❓ User question → 🔍 Search → 📋 Context → 🤖 LLM</p>
     </div>
     <pre class="fragment"><code class="language-java" data-trim>
 @RegisterAIService(chatModelName = "my-model",
@@ -1089,22 +1089,22 @@ public class KnowledgeBaseProvider {
 }
     </code></pre>
     <aside class="notes">
-        Emmanuel prend le relais.
+        Emmanuel takes over.
 
-        RAG c'est ce qui permet à votre IA de répondre sur VOS données -- pas les données d'entraînement du modèle, mais vos docs internes, votre base de connaissances. C'est là que l'IA enterprise devient réelle.
+        RAG is what allows your AI to answer about YOUR data -- not the model's training data, but your internal docs, your knowledge base. This is where enterprise AI becomes real.
 
-        Le pattern : ajoutez contentRetrieverName dans @RegisterAIService, et fournissez un producer CDI @Named qui crée le ContentRetriever.
+        The pattern: add contentRetrieverName in @RegisterAIService, and provide a CDI @Named producer that creates the ContentRetriever.
 
-        Le producer crée un EmbeddingModel (ici Ollama), un InMemoryEmbeddingStore, ingère les documents, et retourne un EmbeddingStoreContentRetriever.
+        The producer creates an EmbeddingModel (here Ollama), an InMemoryEmbeddingStore, ingests documents, and returns an EmbeddingStoreContentRetriever.
 
-        Pour le store, vous avez le choix : Qdrant, Chroma, pgvector, ou même Infinispan si vous êtes dans la famille Red Hat (regard vers Emmanuel).
+        For the store, you have choices: Qdrant, Chroma, pgvector, or even Infinispan if you're in the Red Hat family (glance at Emmanuel).
     </aside>
 </section>
 
 <!-- Slide 18: Tools / Function Calling -->
 <section>
     <span class="speaker-tag speaker-yann">Yann</span>
-    <h2>Tools : Function Calling</h2>
+    <h2>Tools: Function Calling</h2>
     <pre><code class="language-java" data-trim>
 @ApplicationScoped
 public class ExpeditionTools {
@@ -1127,14 +1127,14 @@ public class ExpeditionTools {
 }
     </code></pre>
     <p class="fragment small">
-        Les Tools sont des <strong>beans CDI</strong> → injection de dépendances dans les tools ! 🎉
+        Tools are <strong>CDI beans</strong> → dependency injection in tools! 🎉
     </p>
     <aside class="notes">
-        Les Tools c'est LA fonctionnalité killer. Ils permettent à l'IA d'appeler votre vrai code métier -- pas des données mockées, vos vrais services.
+        Tools are THE killer feature. They allow AI to call your real business code -- not mocked data, your real services.
 
-        Et comme les Tools sont des beans CDI, ils peuvent injecter d'autres services ! ExpeditionService, WarriorRepository, EmailSender... tout ce qui est dans votre conteneur CDI est utilisable.
+        And since Tools are CDI beans, they can inject other services! ExpeditionService, WarriorRepository, EmailSender... everything in your CDI container is usable.
 
-        C'est là que langchain4j-cdi brille vraiment par rapport à l'approche manuelle : vos tools sont managés, transactionnels, observables. Qualité enterprise dès le départ.
+        This is where langchain4j-cdi really shines compared to the manual approach: your tools are managed, transactional, observable. Enterprise quality from the start.
     </aside>
 </section>
 
@@ -1142,19 +1142,19 @@ public class ExpeditionTools {
 <!-- SECTION 5: PRODUCTION READY (Emmanuel)        -->
 <!-- ============================================= -->
 
-<!-- Slide 19: Transition humour -->
+<!-- Slide 19: Humor transition -->
 <section class="joke-slide">
     <p class="emoji-big">🔥</p>
-    <h2>Ça marche en local !</h2>
-    <p class="fragment big">Mais en prod, le LLM a décidé<br>de répondre en Klingon.</p>
+    <h2>It works locally!</h2>
+    <p class="fragment big">But in prod, the LLM decided<br>to respond in Klingon.</p>
     <p class="fragment medium" style="color: #999;">
-        Et votre endpoint timeout après 30 secondes.
+        And your endpoint times out after 30 seconds.
     </p>
-    <p class="fragment accent-green">On a besoin de <strong>garde-fous</strong> !</p>
+    <p class="fragment accent-green">We need <strong>guardrails</strong>!</p>
     <aside class="notes">
-        On est tous passés par là. Ça marche en dev, chaos en prod. Les LLMs empirent le truc -- ils sont non-déterministes, dépendent de services externes, et coûtent de l'argent réel à chaque appel.
+        We've all been there. Works in dev, chaos in prod. LLMs make it worse -- they're non-deterministic, depend on external services, and cost real money on every call.
 
-        Mais bonne nouvelle : MicroProfile a déjà résolu exactement ces problèmes pour les microservices. On réutilise juste les mêmes patterns éprouvés au combat.
+        But good news: MicroProfile has already solved exactly these problems for microservices. We just reuse the same battle-tested patterns.
     </aside>
 </section>
 
@@ -1180,16 +1180,16 @@ public interface ResilientAssistant {
 }
     </code></pre>
     <aside class="notes">
-        Emmanuel ici. C'est le slide qui rend les équipes ops heureuses.
+        Emmanuel here. This is the slide that makes ops teams happy.
 
-        Regardez la beauté de CDI : les annotations MicroProfile Fault Tolerance fonctionnent directement sur vos AI Services. Pas de code de glue, pas d'adaptateurs.
+        Look at the beauty of CDI: MicroProfile Fault Tolerance annotations work directly on your AI Services. No glue code, no adapters.
 
-        @Retry : le LLM timeout ou retourne une erreur ? Retry 3 fois automatiquement.
-        @Timeout : plafond à 30 secondes -- pas de requêtes incontrôlées.
-        @CircuitBreaker : après 5 appels avec 50% d'échecs, on coupe le circuit. Protection de votre système.
-        @Fallback : dégradation gracieuse quand tout part en vrille.
+        @Retry: the LLM times out or returns an error? Retry 3 times automatically.
+        @Timeout: cap at 30 seconds -- no runaway requests.
+        @CircuitBreaker: after 5 calls with 50% failures, we cut the circuit. Protects your system.
+        @Fallback: graceful degradation when everything goes sideways.
 
-        Tout ça existe déjà dans MicroProfile. On n'a rien inventé de nouveau. On a juste... injecté.
+        All of this already exists in MicroProfile. We didn't invent anything new. We just... injected it.
     </aside>
 </section>
 
@@ -1200,47 +1200,47 @@ public interface ResilientAssistant {
     <div class="two-col">
         <div class="box">
             <h3>Traces</h3>
-            <p class="medium">OpenTelemetry natif</p>
+            <p class="medium">Native OpenTelemetry</p>
             <ul class="checklist">
-                <li>Latence LLM</li>
+                <li>LLM latency</li>
                 <li>Tokens in/out</li>
-                <li>Appels tools</li>
-                <li>Chaîne RAG</li>
+                <li>Tool calls</li>
+                <li>RAG chain</li>
             </ul>
         </div>
         <div class="box box-blue">
-            <h3 style="color: var(--accent-blue);">Métriques</h3>
+            <h3 style="color: var(--accent-blue);">Metrics</h3>
             <p class="medium">Grafana LGTM</p>
             <ul class="checklist">
-                <li>Coût par requête</li>
-                <li>Taux d'erreur</li>
-                <li>Temps de réponse</li>
+                <li>Cost per request</li>
+                <li>Error rate</li>
+                <li>Response time</li>
                 <li>Circuit breaker</li>
             </ul>
         </div>
     </div>
     <pre class="fragment"><code class="language-xml" data-trim>
-&lt;!-- Il suffit d'ajouter la dépendance --&gt;
+&lt;!-- Just add the dependency --&gt;
 &lt;dependency&gt;
     &lt;groupId&gt;dev.langchain4j.cdi.mp&lt;/groupId&gt;
     &lt;artifactId&gt;langchain4j-cdi-telemetry&lt;/artifactId&gt;
 &lt;/dependency&gt;
     </code></pre>
     <aside class="notes">
-        La télémétrie -- c'est ce qui vous permet de dormir la nuit quand l'IA tourne en production.
+        Telemetry -- this is what lets you sleep at night when AI runs in production.
 
-        Le module langchain4j-cdi-telemetry s'intègre avec MicroProfile Telemetry / OpenTelemetry. Une dépendance Maven et c'est bon.
+        The langchain4j-cdi-telemetry module integrates with MicroProfile Telemetry / OpenTelemetry. One Maven dependency and you're good.
 
-        Vous avez des traces distribuées : chaque appel LLM, chaque recherche RAG, chaque appel tool est tracé. Vous voyez les tokens consommés, la latence, les erreurs.
+        You get distributed traces: every LLM call, every RAG search, every tool call is traced. You see consumed tokens, latency, errors.
 
-        Pour la visualisation, on utilise Grafana LGTM (Loki + Grafana + Tempo + Mimir) -- un stack tout-en-un. Une seule commande podman et vous avez tout : traces, métriques, logs, et Grafana pour tout visualiser.
+        For visualization, we use Grafana LGTM (Loki + Grafana + Tempo + Mimir) -- an all-in-one stack. A single podman command and you have everything: traces, metrics, logs, and Grafana to visualize it all.
     </aside>
 </section>
 
-<!-- Slide 21.1: Configuration OpenTelemetry -->
+<!-- Slide 21.1: OpenTelemetry Configuration -->
 <section>
     <span class="speaker-tag speaker-emmanuel">Emmanuel</span>
-    <h2>Configuration OpenTelemetry</h2>
+    <h2>OpenTelemetry Configuration</h2>
     <pre><code class="language-properties" data-trim>
 # MicroProfile OpenTelemetry - OTLP Exporter
 otel.exporter.otlp.endpoint=http://localhost:4318
@@ -1254,53 +1254,53 @@ dev.langchain4j.cdi.plugin.my-model.config.listeners=\
     dev.langchain4j.cdi.telemetry.MetricsChatModelListener
     </code></pre>
     <p class="fragment medium" style="margin-top: 1em;">
-        Les listeners capturent automatiquement toutes les interactions IA
+        Listeners automatically capture all AI interactions
     </p>
     <aside class="notes">
-        Configuration en deux parties.
+        Configuration in two parts.
 
-        Première partie : MicroProfile Telemetry. On configure l'endpoint OTLP (port 4318 HTTP), le nom du service, et les exporters pour les traces et métriques.
+        First part: MicroProfile Telemetry. We configure the OTLP endpoint (port 4318 HTTP), the service name, and the exporters for traces and metrics.
 
-        Deuxième partie : les listeners LangChain4j-CDI. On les ajoute à la config du modèle. Il y en a deux : SpanChatModelListener pour créer des spans de trace distribuée, et MetricsChatModelListener pour capturer les métriques (tokens, durée, etc.).
+        Second part: LangChain4j-CDI listeners. We add them to the model config. There are two: SpanChatModelListener to create distributed trace spans, and MetricsChatModelListener to capture metrics (tokens, duration, etc.).
 
-        Ces listeners sont des intercepteurs qui capturent automatiquement chaque appel LLM : prompt, réponse, tokens, durée, erreurs, tout. Zéro code à écrire, juste de la configuration.
+        These listeners are interceptors that automatically capture every LLM call: prompt, response, tokens, duration, errors, everything. Zero code to write, just configuration.
     </aside>
 </section>
 
-<!-- Slide 21.2: Démarrer Grafana LGTM -->
+<!-- Slide 21.2: Start Grafana LGTM -->
 <section>
     <span class="speaker-tag speaker-yann">Yann</span>
-    <h2>Grafana LGTM : une seule commande</h2>
+    <h2>Grafana LGTM: a single command</h2>
     <pre><code class="language-bash" data-trim>
-# Démarrer le stack d'observabilité complet
+# Start the complete observability stack
 podman run -p 3000:3000 -p 4317:4317 -p 4318:4318 \
            --rm -ti grafana/otel-lgtm
     </code></pre>
     <div class="fragment" style="margin-top: 1em;">
         <p class="medium">🎁 <span class="accent">LGTM</span> = Loki + Grafana + Tempo + Mimir</p>
         <div class="box" style="font-size: 0.8em; text-align: left; margin-top: 0.5em;">
-            <p>✅ <strong>Tempo</strong> : stockage des traces</p>
-            <p>✅ <strong>Loki</strong> : agrégation des logs</p>
-            <p>✅ <strong>Mimir</strong> : métriques time-series</p>
-            <p>✅ <strong>Grafana</strong> : visualisation unifiée</p>
-            <p>✅ <strong>OTLP Collector</strong> : intégré sur les ports 4317/4318</p>
+            <p>✅ <strong>Tempo</strong>: trace storage</p>
+            <p>✅ <strong>Loki</strong>: log aggregation</p>
+            <p>✅ <strong>Mimir</strong>: time-series metrics</p>
+            <p>✅ <strong>Grafana</strong>: unified visualization</p>
+            <p>✅ <strong>OTLP Collector</strong>: built-in on ports 4317/4318</p>
         </div>
     </div>
     <p class="fragment accent medium" style="margin-top: 1em;">
-        Ouvrir http://localhost:3000 → Explore → Tempo 📊
+        Open http://localhost:3000 → Explore → Tempo 📊
     </p>
     <aside class="notes">
-        Pour la démo, on a besoin de visualiser les traces. Grafana LGTM c'est LA solution tout-en-un.
+        For the demo, we need to visualize traces. Grafana LGTM is THE all-in-one solution.
 
-        Une seule commande podman run (ou docker run), trois ports exposés, et vous avez un stack d'observabilité complet.
+        A single podman run command (or docker run), three exposed ports, and you have a complete observability stack.
 
-        LGTM = Loki, Grafana, Tempo, Mimir. Tout est pré-configuré : datasources, connexions, tout marche out of the box.
+        LGTM = Loki, Grafana, Tempo, Mimir. Everything is pre-configured: datasources, connections, everything works out of the box.
 
-        Port 3000 pour l'UI Grafana, ports 4317 et 4318 pour recevoir les traces OTLP (gRPC et HTTP).
+        Port 3000 for the Grafana UI, ports 4317 and 4318 to receive OTLP traces (gRPC and HTTP).
 
-        Dans Grafana, allez dans Explore, sélectionnez Tempo, cherchez votre service "demo-2-langchain4j-cdi", et boom : vous voyez toutes les traces avec latence, tokens, appels tools, circuit breaker en action.
+        In Grafana, go to Explore, select Tempo, search for your service "demo-2-langchain4j-cdi", and boom: you see all traces with latency, tokens, tool calls, circuit breaker in action.
 
-        C'est magique pour les démos parce que c'est zéro config, zéro YAML à écrire, juste une commande.
+        It's magic for demos because it's zero config, zero YAML to write, just one command.
     </aside>
 </section>
 
@@ -1312,45 +1312,45 @@ podman run -p 3000:3000 -p 4317:4317 -p 4318:4318 \
 <section data-background-gradient="linear-gradient(135deg, #1a0a00, #2a1500)">
     <span class="speaker-tag speaker-yann">Yann</span>
     <p class="demo-banner">🎬 DEMO 2</p>
-    <h2>L'assistant d'expédition Viking</h2>
+    <h2>The Viking Expedition Assistant</h2>
     <p class="medium" style="color: #ccc;">Memory + RAG + Tools + Fault Tolerance + Telemetry</p>
     <div style="font-size: 0.85em; text-align: left; max-width: 600px; margin: 0.8em auto;">
-        <p class="fragment">🧠 Mémoire par session (<code>@MemoryId</code>)</p>
-        <p class="fragment">📄 RAG sur les expéditions (<code>contentRetrieverName</code>)</p>
-        <p class="fragment">🔧 Tools d'inscription (<code>@Tool</code> + CDI)</p>
-        <p class="fragment">🛡️ Fault Tolerance via live coding !</p>
+        <p class="fragment">🧠 Per-session memory (<code>@MemoryId</code>)</p>
+        <p class="fragment">📄 RAG on expeditions (<code>contentRetrieverName</code>)</p>
+        <p class="fragment">🔧 Enrollment tools (<code>@Tool</code> + CDI)</p>
+        <p class="fragment">🛡️ Fault Tolerance via live coding!</p>
     </div>
     <aside class="notes">
-        Démo 2 ! C'est là que tout se réunit -- un assistant d'expédition Viking complet avec toutes les fonctionnalités.
+        Demo 2! This is where it all comes together -- a complete Viking expedition assistant with all the features.
 
-        CHECKLIST DEMO :
+        DEMO CHECKLIST:
         1. cd demo-project/demo-2-ft-telemetry/base && mvn clean install && ./target/server/bin/standalone.sh
-        2. Montrer que Memory + RAG + Tools marchent déjà
-        3. Test : curl -X POST -H "Content-Type: text/plain" -H "X-Session-Id: test" -d "What does the LangChain4j-CDI session cover?" http://localhost:8080/demo-2/api/chat
-        4. Ajouter les annotations FT en live : @Retry, @Timeout, @Fallback, @CircuitBreaker
-        5. Hot-reload, tuer Ollama, montrer le fallback
-        6. Redémarrer Ollama, montrer le retry
+        2. Show that Memory + RAG + Tools already work
+        3. Test: curl -X POST -H "Content-Type: text/plain" -H "X-Session-Id: test" -d "What does the LangChain4j-CDI session cover?" http://localhost:8080/demo-2/api/chat
+        4. Add FT annotations live: @Retry, @Timeout, @Fallback, @CircuitBreaker
+        5. Hot-reload, kill Ollama, show the fallback
+        6. Restart Ollama, show the retry
 
-        SECOURS : cd demo-2-ft-telemetry/solution && mvn clean install && ./target/server/bin/standalone.sh
+        BACKUP: cd demo-2-ft-telemetry/solution && mvn clean install && ./target/server/bin/standalone.sh
     </aside>
 </section>
 
-<!-- Demo 2 - Vidéo de la démo -->
+<!-- Demo 2 - Demo video -->
 <section data-background-gradient="linear-gradient(135deg, #1a0a00, #2a1500)">
-    <h2>Demo 2 — L'assistant d'expédition en action</h2>
+    <h2>Demo 2 — The expedition assistant in action</h2>
     <video data-autoplay controls style="max-width: 90%; max-height: 70vh; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);">
         <source src="demo2.webm" type="video/webm">
     </video>
     <aside class="notes">
-        Vidéo de secours pour la démo 2. Montre l'assistant d'expédition Viking avec
-        Memory, RAG, Tools, Fault Tolerance et Telemetry en action.
+        Backup video for demo 2. Shows the Viking expedition assistant with
+        Memory, RAG, Tools, Fault Tolerance and Telemetry in action.
     </aside>
 </section>
 
-<!-- Slide 23: Récap des modules -->
+<!-- Slide 23: Module recap -->
 <section>
     <span class="speaker-tag speaker-emmanuel">Emmanuel</span>
-    <h2>Les modules langchain4j-cdi</h2>
+    <h2>The langchain4j-cdi modules</h2>
     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.8em; font-size: 0.8em;">
         <div class="box">
             <span class="badge badge-orange">core</span>
@@ -1368,19 +1368,19 @@ podman run -p 3000:3000 -p 4317:4317 -p 4318:4318 \
             <p class="small">Quarkus, Helidon</p>
         </div>
         <div class="box">
-            <span class="badge badge-purple">résilience</span>
+            <span class="badge badge-purple">resilience</span>
             <p>langchain4j-cdi-fault-tolerance</p>
             <p class="small">Retry, Timeout, CircuitBreaker...</p>
         </div>
         <div class="box">
-            <span class="badge badge-orange">observabilité</span>
+            <span class="badge badge-orange">observability</span>
             <p>langchain4j-cdi-telemetry</p>
-            <p class="small">OpenTelemetry, métriques</p>
+            <p class="small">OpenTelemetry, metrics</p>
         </div>
         <div class="box" style="border: 1px dashed #555;">
-            <span class="badge" style="background: #555; color: #fff;">bientôt ?</span>
+            <span class="badge" style="background: #555; color: #fff;">coming soon?</span>
             <p>langchain4j-cdi-security</p>
-            <p class="small">JWT, RBAC pour agents ?</p>
+            <p class="small">JWT, RBAC for agents?</p>
         </div>
     </div>
     <div class="fragment stamp stamp-red" style="top: 25%; right: 5%; transform: rotate(-12deg);">
@@ -1392,22 +1392,22 @@ podman run -p 3000:3000 -p 4317:4317 -p 4318:4318 \
         <span style="font-size: 0.6em; letter-spacing: 0;">Agent-to-Agent Protocol</span>
     </div>
     <aside class="notes">
-        Voici la carte des modules. Le core contient l'API et les annotations. Ensuite vous choisissez votre extension selon votre serveur.
+        Here's the module map. The core contains the API and annotations. Then you choose your extension depending on your server.
 
-        Par-dessus : fault-tolerance et telemetry sont des modules optionnels. Vous ajoutez ce dont vous avez besoin, rien de plus.
+        On top: fault-tolerance and telemetry are optional modules. You add what you need, nothing more.
 
-        Et deux nouveaux modules viennent d'arriver ! langchain4j-cdi-el pour le support des Expression Languages dans les paramètres d'annotations, et langchain4j-cdi-a2a pour le support du protocole Agent-to-Agent. C'est ce qu'on utilise dans la démo 5.
+        And two new modules just arrived! langchain4j-cdi-el for Expression Languages support in annotation parameters, and langchain4j-cdi-a2a for Agent-to-Agent protocol support. That's what we use in demo 5.
     </aside>
 </section>
 
-<!-- Slide 24: Protocole MCP -->
+<!-- Slide 24: MCP Protocol -->
 <section>
     <span class="speaker-tag speaker-yann">Yann</span>
-    <h2>MCP : Model Context Protocol</h2>
-    <!-- Graphe de flux -->
+    <h2>MCP: Model Context Protocol</h2>
+    <!-- Flow graph -->
     <div style="display: flex; align-items: center; justify-content: center; gap: 0.4em; font-size: 0.75em; margin: 0.8em 0;">
         <div class="box" style="padding: 0.6em 0.8em; text-align: center; border: 2px solid var(--accent-orange);">
-            <strong>🤖 Agent CDI</strong><br>
+            <strong>🤖 CDI Agent</strong><br>
             <code style="font-size: 0.8em;">@RegisterAIService</code>
         </div>
         <span style="font-size: 1.8em; color: var(--accent-orange);">→</span>
@@ -1418,10 +1418,10 @@ podman run -p 3000:3000 -p 4317:4317 -p 4318:4318 \
         <span style="font-size: 1.8em; color: var(--accent-purple);">→</span>
         <div style="display: flex; flex-direction: column; gap: 0.3em;">
             <div class="box" style="padding: 0.3em 0.6em; text-align: center; border: 1px solid var(--accent-blue);">
-                <span class="badge badge-blue" style="font-size: 0.8em;">stdio</span> 🔧 Processus local
+                <span class="badge badge-blue" style="font-size: 0.8em;">stdio</span> 🔧 Local process
             </div>
             <div class="box" style="padding: 0.3em 0.6em; text-align: center; border: 2px solid var(--accent-green); background: rgba(129, 199, 132, 0.1);">
-                <span class="badge badge-green" style="font-size: 0.8em;">HTTP streamable</span> 🌐 Serveur distant
+                <span class="badge badge-green" style="font-size: 0.8em;">HTTP streamable</span> 🌐 Remote server
             </div>
         </div>
     </div>
@@ -1442,22 +1442,22 @@ dev.langchain4j.cdi.plugin.mcp-tools.config.url=\
     http://localhost:8081/mcp
     </code></pre>
     <p class="fragment small accent">
-        Zéro code de plomberie -- tout passe par les properties 🌍
+        Zero plumbing code -- everything goes through properties 🌍
     </p>
     <aside class="notes">
-        MCP -- Model Context Protocol -- c'est le standard ouvert pour connecter les agents IA aux outils externes. Pensez-y comme JDBC pour l'IA. Un protocole, n'importe quel serveur d'outils.
+        MCP -- Model Context Protocol -- is the open standard for connecting AI agents to external tools. Think of it as JDBC for AI. One protocol, any tool server.
 
-        Le point important ici c'est le toolProviderName dans @RegisterAIService. C'est ce qui lie l'agent au McpToolProvider.
+        The key point here is the toolProviderName in @RegisterAIService. That's what links the agent to the McpToolProvider.
 
-        Configuration : deux approches possibles
-        1. Via MicroProfile Config (properties) -- exemple montré ici
-        2. Via le subsystem AI WildFly (standalone.xml) -- utilisé en démo 3
+        Configuration: two possible approaches
+        1. Via MicroProfile Config (properties) -- example shown here
+        2. Via the WildFly AI subsystem (standalone.xml) -- used in demo 3
 
-        Deux transports principaux : stdio pour lancer un processus local (comme un jar MCP), ou HTTP streamable/SSE pour un serveur distant (c'est ce qu'on utilise dans notre démo 3).
+        Two main transports: stdio to launch a local process (like an MCP jar), or HTTP streamable/SSE for a remote server (that's what we use in our demo 3).
 
-        Encore une fois, zéro code de plomberie : vous déclarez le serveur MCP (properties ou XML), CDI injecte le McpToolProvider, et l'agent découvre automatiquement les tools exposés par le serveur.
+        Once again, zero plumbing code: you declare the MCP server (properties or XML), CDI injects the McpToolProvider, and the agent automatically discovers the tools exposed by the server.
 
-        Ça ouvre la porte à tout l'écosystème des outils MCP : bases de données, APIs, filesystem, navigateurs web...
+        This opens the door to the entire MCP tool ecosystem: databases, APIs, filesystem, web browsers...
     </aside>
 </section>
 
@@ -1469,108 +1469,108 @@ dev.langchain4j.cdi.plugin.mcp-tools.config.url=\
 <section data-background-gradient="linear-gradient(135deg, #1a0a00, #2a1500)">
     <span class="speaker-tag speaker-yann">Yann</span>
     <p class="demo-banner">🎬 DEMO 3</p>
-    <h2>Hnefatafl au Grand Thing avec MCP sur WildFly</h2>
+    <h2>Hnefatafl at the Grand Thing with MCP on WildFly</h2>
     <div style="font-size: 0.85em; text-align: left; max-width: 700px; margin: 0 auto;">
-        <p>⚔️ <strong>Ragnar le Skald</strong>, le Jarl qui anime le Hnefatafl au Grand Thing</p>
-        <p class="fragment">✅ <span class="accent">Serveur MCP HTTP SSE</span> externe pour les lancers de dés</p>
-        <p class="fragment">✅ Agent IA avec <span class="accent-blue">@RegisterAIService</span> + McpToolProvider</p>
-        <p class="fragment">✅ Configuration via le <span class="accent-green">subsystem AI WildFly</span></p>
-        <p class="fragment">✅ Tout configuré dans <code>standalone.xml</code></p>
+        <p>⚔️ <strong>Ragnar the Skald</strong>, the Jarl who hosts the Hnefatafl at the Grand Thing</p>
+        <p class="fragment">✅ External <span class="accent">MCP HTTP SSE server</span> for dice rolls</p>
+        <p class="fragment">✅ AI agent with <span class="accent-blue">@RegisterAIService</span> + McpToolProvider</p>
+        <p class="fragment">✅ Configuration via the <span class="accent-green">WildFly AI subsystem</span></p>
+        <p class="fragment">✅ Everything configured in <code>standalone.xml</code></p>
     </div>
     <p class="fragment medium accent" style="margin-top: 1em;">
-        Valhalla attend ! Hnefatafl sur WildFly ! ⚔️🛡️
+        Valhalla awaits! Hnefatafl on WildFly! ⚔️🛡️
     </p>
     <aside class="notes">
-        Démo 3 : le jeu de Hnefatafl au Grand Thing avec MCP sur WildFly !
+        Demo 3: the Hnefatafl game at the Grand Thing with MCP on WildFly!
 
-        Cette démo montre comment MCP connecte un agent IA à un serveur de lancer de runes externe via HTTP SSE (Server-Sent Events). C'est du vrai -- intégration d'outils au niveau protocole.
+        This demo shows how MCP connects an AI agent to an external rune-rolling server via HTTP SSE (Server-Sent Events). This is real -- tool integration at the protocol level.
 
-        POINT CLÉ : Configuration via le subsystem AI WildFly
+        KEY POINT: Configuration via the WildFly AI subsystem
 
-        Le WildFly AI Feature Pack fournit un subsystem AI qui permet de configurer :
-        - Les modèles de chat (Ollama, OpenAI, etc.)
-        - Les clients MCP (SSE, stdio)
-        - Tout ça dans standalone.xml, pas dans microprofile-config.properties !
+        The WildFly AI Feature Pack provides an AI subsystem that allows configuring:
+        - Chat models (Ollama, OpenAI, etc.)
+        - MCP clients (SSE, stdio)
+        - All of this in standalone.xml, not in microprofile-config.properties!
 
-        CHECKLIST DEMO :
-        1. Montrer standalone.xml - subsystem AI avec ollama-chat-model
-        2. Montrer standalone.xml - mcp-client-sse avec socket-binding mcp-sse (localhost:8090)
-        3. Montrer HnefataflJarlAI.java avec @RegisterAIService(chatModelName="ollama", toolProviderName="mcp")
-        4. Démarrer le serveur MCP HTTP SSE sur le port 8090
-        5. Builder l'application : mvn clean install
-        6. Démarrer WildFly provisionné : ./target/server/bin/standalone.sh
-        7. Ouvrir l'UI Viking à http://localhost:8080/demo-3/
-        8. Jouer une partie de Hnefatafl : "Lance les runes" -> Ragnar utilise roll(numberOfDice=2) via MCP SSE
-        9. Montrer les logs WildFly avec les appels tools MCP
+        DEMO CHECKLIST:
+        1. Show standalone.xml - AI subsystem with ollama-chat-model
+        2. Show standalone.xml - mcp-client-sse with socket-binding mcp-sse (localhost:8090)
+        3. Show HnefataflJarlAI.java with @RegisterAIService(chatModelName="ollama", toolProviderName="mcp")
+        4. Start the MCP HTTP SSE server on port 8090
+        5. Build the application: mvn clean install
+        6. Start provisioned WildFly: ./target/server/bin/standalone.sh
+        7. Open the Viking UI at http://localhost:8080/demo-3/
+        8. Play a game of Hnefatafl: "Roll the runes" -> Ragnar uses roll(numberOfDice=2) via MCP SSE
+        9. Show WildFly logs with MCP tool calls
 
-        Hnefatafl : 7 ou 11 au premier lancer = Faveur d'Odin (victoire), 2/3/12 = Malédiction des Nornes (défaite), autre = Rune Marquée (on continue)
+        Hnefatafl: 7 or 11 on the first roll = Odin's Favor (win), 2/3/12 = Curse of the Norns (lose), other = Marked Rune (continue)
 
-        Si ça plante : "On dirait qu'Odin a d'autres plans !"
+        If it crashes: "It seems Odin has other plans!"
     </aside>
 </section>
 
-<!-- Demo 3 - Vidéo de la démo -->
+<!-- Demo 3 - Demo video -->
 <section data-background-gradient="linear-gradient(135deg, #1a0a00, #2a1500)">
-    <h2>Demo 3 — Hnefatafl en action</h2>
+    <h2>Demo 3 — Hnefatafl in action</h2>
     <video data-autoplay controls style="max-width: 90%; max-height: 70vh; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);">
         <source src="demo3.webm" type="video/webm">
     </video>
     <aside class="notes">
-        Vidéo de secours pour la démo 3. Montre le jeu de Hnefatafl avec MCP :
-        Ragnar le Skald lance les runes via le serveur MCP externe, le LLM interprète les résultats et annonce le sort du guerrier.
+        Backup video for demo 3. Shows the Hnefatafl game with MCP:
+        Ragnar the Skald rolls the runes via the external MCP server, the LLM interprets the results and announces the warrior's fate.
     </aside>
 </section>
 
-<!-- Slide 25.2: Flux Demo 3 avec MCP SSE -->
+<!-- Slide 25.2: Demo 3 flow with MCP SSE -->
 <section>
     <span class="speaker-tag speaker-yann">Yann</span>
-    <h2>Flux : Lancer de runes via MCP SSE</h2>
+    <h2>Flow: Rune roll via MCP SSE</h2>
     <div style="font-size: 0.75em; text-align: left; max-width: 900px; margin: 0 auto;">
         <div class="timeline">
             <div class="step">
-                <strong>1. Guerrier</strong> : "Lance les runes"
+                <strong>1. Warrior</strong>: "Roll the runes"
             </div>
             <div class="step blue">
-                <strong>2. Endpoint JAX-RS</strong> → <code>HnefataflJarlAI.play()</code>
+                <strong>2. JAX-RS Endpoint</strong> → <code>HnefataflJarlAI.play()</code>
             </div>
             <div class="step green">
-                <strong>3. LLM (Ollama)</strong> via subsystem AI WildFly → décide d'utiliser <code>roll(numberOfDice=2)</code>
+                <strong>3. LLM (Ollama)</strong> via WildFly AI subsystem → decides to use <code>roll(numberOfDice=2)</code>
             </div>
             <div class="step purple">
-                <strong>4. McpToolProvider</strong> → JSON-RPC → <strong>Serveur MCP Runes</strong> (HTTP SSE sur localhost:8090)
+                <strong>4. McpToolProvider</strong> → JSON-RPC → <strong>MCP Rune Server</strong> (HTTP SSE on localhost:8090)
             </div>
             <div class="step">
-                <strong>5. Serveur MCP</strong> lance 2d6 → retourne <code>{"rolls": [4, 3], "total": 7}</code> via SSE
+                <strong>5. MCP Server</strong> rolls 2d6 → returns <code>{"rolls": [4, 3], "total": 7}</code> via SSE
             </div>
             <div class="step blue">
-                <strong>6. LLM</strong> analyse le résultat → identifie "Faveur d'Odin" → répond au guerrier
+                <strong>6. LLM</strong> analyzes the result → identifiess "Odin's Favor" → responds to the warrior
             </div>
             <div class="step green">
-                <strong>7. Ragnar le Skald</strong> : "PAR ODIN! Faveur d'Odin ! Le guerrier triomphe ! ⚔️🛡️"
+                <strong>7. Ragnar the Skald</strong>: "BY ODIN! Odin's Favor! The warrior triumphs! ⚔️🛡️"
             </div>
         </div>
     </div>
     <p class="fragment small accent" style="margin-top: 1em;">
-        Le serveur MCP est accessible via socket-binding configuré dans standalone.xml 🔧
+        The MCP server is accessible via socket-binding configured in standalone.xml 🔧
     </p>
     <aside class="notes">
-        Voici le flux complet d'un lancer de runes dans la démo 3. Passons étape par étape -- c'est le slide clé pour comprendre MCP.
+        Here's the complete flow of a rune roll in demo 3. Let's go step by step -- this is the key slide for understanding MCP.
 
-        L'utilisateur clique "Lance les runes" dans l'UI web. L'endpoint JAX-RS injecte HnefataflJarlAI (l'agent IA) et appelle sa méthode play().
+        The user clicks "Roll the runes" in the web UI. The JAX-RS endpoint injects HnefataflJarlAI (the AI agent) and calls its play() method.
 
-        L'agent utilise le modèle de chat "ollama" configuré dans le subsystem AI WildFly. Le LLM comprend qu'il doit lancer 2 pierres runiques à 6 faces, donc il décide d'appeler le tool roll avec le paramètre numberOfDice=2.
+        The agent uses the "ollama" chat model configured in the WildFly AI subsystem. The LLM understands it needs to roll 2 six-sided rune stones, so it decides to call the roll tool with the parameter numberOfDice=2.
 
-        Le McpToolProvider (configuré dans le subsystem AI) intercepte cet appel tool et le traduit en appel JSON-RPC 2.0 vers le serveur MCP.
+        The McpToolProvider (configured in the AI subsystem) intercepts this tool call and translates it into a JSON-RPC 2.0 call to the MCP server.
 
-        La connexion utilise HTTP SSE (Server-Sent Events) via le socket-binding "mcp-sse" qui pointe vers localhost:8090. Le mcp-client-sse établit la connexion SSE avec le path /sse.
+        The connection uses HTTP SSE (Server-Sent Events) via the "mcp-sse" socket-binding that points to localhost:8090. The mcp-client-sse establishes the SSE connection with the /sse path.
 
-        Le serveur MCP lance réellement 2 dés (aléatoire), calcule le total, et retourne le résultat en format JSON via le flux SSE.
+        The MCP server actually rolls 2 dice (random), calculates the total, and returns the result in JSON format via the SSE stream.
 
-        Le McpToolProvider retourne le résultat au LLM. Le LLM analyse les runes [4, 3], identifie la "Faveur d'Odin" (7 = victoire !), et génère une réponse dans le style de Ragnar le Skald.
+        The McpToolProvider returns the result to the LLM. The LLM analyzes the runes [4, 3], identifiess "Odin's Favor" (7 = victory!), and generates a response in Ragnar the Skald's style.
 
-        La réponse remonte jusqu'au navigateur, et Ragnar annonce : "PAR ODIN! Faveur d'Odin ! Le guerrier triomphe !"
+        The response travels back up to the browser, and Ragnar announces: "BY ODIN! Odin's Favor! The warrior triumphs!"
 
-        Le point clé à retenir : tout est configuré dans standalone.xml via le subsystem AI WildFly. C'est une vraie intégration WildFly native -- pas juste des properties externes.
+        The key takeaway: everything is configured in standalone.xml via the WildFly AI subsystem. It's a true native WildFly integration -- not just external properties.
     </aside>
 </section>
 
@@ -1578,80 +1578,80 @@ dev.langchain4j.cdi.plugin.mcp-tools.config.url=\
 <!-- SECTION 8: DEMO 4 - GUARDRAILS (Emmanuel)     -->
 <!-- ============================================= -->
 
-<!-- Transition humour -->
+<!-- Humor transition -->
 <section class="joke-slide">
     <p class="emoji-big">🧝</p>
-    <h2>Le skald a chanté en anglais...</h2>
-    <p class="fragment big">...avec des elfes <em>et</em> des nains dans la saga.</p>
+    <h2>The skald sang in French...</h2>
+    <p class="fragment big">...with elves <em>and</em> dwarves in the saga.</p>
     <p class="fragment medium" style="color: #999;">
-        Le LLM est non-déterministe. Il fait ce qu'il veut.
+        The LLM is non-deterministic. It does whatever it wants.
     </p>
     <p class="fragment accent-green">
-        La solution : <strong>Guardrails</strong> — les garde-fous de vos agents IA
+        The solution: <strong>Guardrails</strong> — the safety rails for your AI agents
     </p>
     <aside class="notes">
-        Transition vers les guardrails. C'est une problématique réelle en production : les LLMs peuvent répondre dans la mauvaise langue, glisser du contenu hors sujet, ou ignorer vos contraintes métier.
+        Transition to guardrails. This is a real production concern: LLMs can respond in the wrong language, slip in off-topic content, or ignore your business constraints.
 
-        Dans notre démo Viking, le skald est censé chanter en français des chants héroïques nordiques. Sans guardrails, rien ne l'empêche de chanter en anglais, de parler d'elfes ou de nains de Tolkien, ou de produire n'importe quoi.
+        In our Viking demo, the skald is supposed to sing in English with heroic Norse songs. Without guardrails, nothing prevents it from singing in French, talking about Tolkien's elves or dwarves, or producing anything.
 
-        Les guardrails sont là pour ça : valider l'entrée de l'utilisateur AVANT d'appeler le LLM, et valider la réponse du LLM AVANT de la renvoyer au client.
+        Guardrails are there for that: validate the user's input BEFORE calling the LLM, and validate the LLM's response BEFORE sending it back to the client.
     </aside>
 </section>
 
 <!-- Guardrails concept -->
 <section>
     <span class="speaker-tag speaker-emmanuel">Emmanuel</span>
-    <h2>Guardrails : Valider l'entrée et la sortie</h2>
+    <h2>Guardrails: Validate input and output</h2>
     <div class="two-col">
         <div class="box box-accent">
             <h3>InputGuardrail</h3>
-            <p class="medium">Filtre les requêtes <em>avant</em> le LLM</p>
+            <p class="medium">Filters requests <em>before</em> the LLM</p>
             <p class="small">
-                ✅ Langue valide ?<br>
-                ✅ Contenu approprié ?<br>
-                ✅ Pas de mots interdits ?
+                ✅ Valid language?<br>
+                ✅ Appropriate content?<br>
+                ✅ No forbidden words?
             </p>
         </div>
         <div class="box box-blue">
             <h3 style="color: var(--accent-blue);">OutputGuardrail</h3>
-            <p class="medium">Valide les réponses <em>après</em> le LLM</p>
+            <p class="medium">Validates responses <em>after</em> the LLM</p>
             <p class="small">
-                ✅ Langue de la réponse ?<br>
-                ✅ Contenu conforme ?<br>
-                ✅ Format attendu ?
+                ✅ Response language?<br>
+                ✅ Compliant content?<br>
+                ✅ Expected format?
             </p>
         </div>
     </div>
     <pre class="fragment"><code class="language-java" data-trim>
 @RegisterAIService(
     chatModelName        = "my-model",
-    inputGuardrailNames  = {"french-input",  "fantasy-input"},
-    outputGuardrailNames = {"french-output", "fantasy-output"})
+    inputGuardrailNames  = {"english-input",  "fantasy-input"},
+    outputGuardrailNames = {"english-output", "fantasy-output"})
 public interface SkaldAssistant {
 
-    @SystemMessage("Tu es un skald viking qui compose des chants épiques en FRANÇAIS...")
+    @SystemMessage("You are a Viking skald who composes epic songs in ENGLISH...")
     String composeSong(@UserMessage String request);
 }
     </code></pre>
     <aside class="notes">
-        Les guardrails s'intègrent directement dans @RegisterAIService. Deux listes : inputGuardrailNames et outputGuardrailNames.
+        Guardrails integrate directly into @RegisterAIService. Two lists: inputGuardrailNames and outputGuardrailNames.
 
-        Les noms correspondent à des beans CDI annotés @Named. L'ordre dans la liste est important : les guardrails sont exécutés dans l'ordre déclaré.
+        The names correspond to CDI beans annotated with @Named. The order in the list matters: guardrails are executed in the declared order.
 
-        Si un guardrail d'entrée échoue, le LLM n'est jamais appelé. Si un guardrail de sortie échoue, une exception est lancée — le code appelant doit la gérer.
+        If an input guardrail fails, the LLM is never called. If an output guardrail fails, an exception is thrown -- the calling code must handle it.
 
-        C'est élégant : on garde les contraintes métier séparées de la logique de l'assistant. Chaque guardrail a une responsabilité unique.
+        It's elegant: we keep business constraints separate from the assistant's logic. Each guardrail has a single responsibility.
     </aside>
 </section>
 
 <!-- Guardrails CDI implementation -->
 <section>
     <span class="speaker-tag speaker-emmanuel">Emmanuel</span>
-    <h2>Guardrails = Beans CDI nommés</h2>
+    <h2>Guardrails = Named CDI Beans</h2>
     <pre><code class="language-java" data-trim>
 @ApplicationScoped
-@Named("french-input")    // ← Nom référencé dans @RegisterAIService
-public class FrenchInputGuardrail implements InputGuardrail {
+@Named("english-input")    // ← Name referenced in @RegisterAIService
+public class EnglishInputGuardrail implements InputGuardrail {
 
     private LanguageDetector detector;
 
@@ -1664,28 +1664,28 @@ public class FrenchInputGuardrail implements InputGuardrail {
     public InputGuardrailResult validate(UserMessage userMessage) {
         String text = userMessage.singleText();
         LanguageResult result;
-        synchronized (detector) {       // ← Thread-safe !
+        synchronized (detector) {       // ← Thread-safe!
             result = detector.detect(text);
         }
-        if (result.isReasonablyCertain() && !"fr".equals(result.getLanguage())) {
-            return failure("Seul le français est accepté !");
+        if (result.isReasonablyCertain() && !"en".equals(result.getLanguage())) {
+            return failure("Only English is accepted!");
         }
         return success();
     }
 }
     </code></pre>
     <p class="fragment small">
-        <span class="accent">Apache Tika</span> pour la détection de langue —
-        benefit of the doubt pour les textes courts ou ambigus
+        <span class="accent">Apache Tika</span> for language detection —
+        benefit of the doubt for short or ambiguous texts
     </p>
     <aside class="notes">
-        Un guardrail c'est un bean CDI — rien de plus. @ApplicationScoped pour partager le détecteur de langue. @Named pour le lier à @RegisterAIService.
+        A guardrail is a CDI bean -- nothing more. @ApplicationScoped to share the language detector. @Named to link it to @RegisterAIService.
 
-        L'interface InputGuardrail n'a qu'une méthode : validate(). Elle retourne success() ou failure("message").
+        The InputGuardrail interface has only one method: validate(). It returns success() or failure("message").
 
-        Point important : le LanguageDetector d'Apache Tika n'est pas thread-safe. Puisque le bean est @ApplicationScoped, plusieurs requêtes peuvent appeler validate() en parallèle. D'où le synchronized.
+        Important point: Apache Tika's LanguageDetector is not thread-safe. Since the bean is @ApplicationScoped, multiple requests can call validate() in parallel. Hence the synchronized.
 
-        La logique "benefit of the doubt" : si Tika n'est pas raisonnablement certain de la langue (texte trop court, un seul mot comme "Odin"), on laisse passer. On ne bloque que quand on est sûr que ce n'est pas du français.
+        The "benefit of the doubt" logic: if Tika isn't reasonably certain about the language (text too short, a single word like "Odin"), we let it pass. We only block when we're sure it's not English.
     </aside>
 </section>
 
@@ -1693,64 +1693,64 @@ public class FrenchInputGuardrail implements InputGuardrail {
 <section data-background-gradient="linear-gradient(135deg, #1a0a00, #2a1500)">
     <span class="speaker-tag speaker-emmanuel">Emmanuel</span>
     <p class="demo-banner">🎬 DEMO 4</p>
-    <h2>Skald Viking avec Guardrails</h2>
+    <h2>Viking Skald with Guardrails</h2>
     <div style="font-size: 0.85em; text-align: left; max-width: 700px; margin: 0 auto;">
-        <p>🛡️ <strong>4 guardrails</strong> autour d'un agent de composition de chants vikings</p>
-        <p class="fragment">✅ <span class="accent">InputGuardrail</span> : langue française uniquement</p>
-        <p class="fragment">✅ <span class="accent">InputGuardrail</span> : pas de races fantastiques dans la requête</p>
-        <p class="fragment">✅ <span class="accent-blue">OutputGuardrail</span> : le chant généré est bien en français</p>
-        <p class="fragment">✅ <span class="accent-blue">OutputGuardrail</span> : pas de nains ni d'elfes dans le chant</p>
+        <p>🛡️ <strong>4 guardrails</strong> around a Viking song composition agent</p>
+        <p class="fragment">✅ <span class="accent">InputGuardrail</span>: English language only</p>
+        <p class="fragment">✅ <span class="accent">InputGuardrail</span>: no fantasy races in the request</p>
+        <p class="fragment">✅ <span class="accent-blue">OutputGuardrail</span>: the generated song is in English</p>
+        <p class="fragment">✅ <span class="accent-blue">OutputGuardrail</span>: no dwarves or elves in the song</p>
     </div>
     <p class="fragment medium accent" style="margin-top: 1em;">
-        Les guardrails sont des beans CDI — injection de dépendances possible ! 🎉
+        Guardrails are CDI beans — dependency injection possible! 🎉
     </p>
     <aside class="notes">
-        Démo 4 ! Live coding de 4 guardrails autour du skald viking.
+        Demo 4! Live coding of 4 guardrails around the Viking skald.
 
-        On part du module base qui a les squelettes des guardrails avec les TODOs. On implémente en live :
-        1. @Named sur chaque guardrail
-        2. init() avec OptimaizeLangDetector().loadModels()
-        3. validate() pour chaque guardrail
-        4. @RegisterAIService avec inputGuardrailNames et outputGuardrailNames
+        We start from the base module that has the guardrail skeletons with TODOs. We implement live:
+        1. @Named on each guardrail
+        2. init() with OptimaizeLangDetector().loadModels()
+        3. validate() for each guardrail
+        4. @RegisterAIService with inputGuardrailNames and outputGuardrailNames
 
-        CHECKLIST DEMO :
+        DEMO CHECKLIST:
         1. cd demo-project/demo-4-guardrails/base && mvn clean install && ./target/server/bin/standalone.sh
-        2. Ouvrir index.html du navigateur (localhost:8080/demo-4)
-        3. Tester sans guardrails : envoyer "Sing me a heroic Viking song about Odin and his ravens" → ça passe (skald en anglais ?)
-        4. Ajouter @Named("french-input") sur FrenchInputGuardrail
-        5. Implémenter init() et validate() sur FrenchInputGuardrail
-        6. Faire pareil pour les 3 autres guardrails
-        7. Ajouter inputGuardrailNames + outputGuardrailNames dans @RegisterAIService de SkaldAssistant
-        8. Hot-reload, tester avec "Sing me a heroic Viking song about Odin and his ravens" → rejeté !
-        9. Tester avec "Compose un chant sur les nains vikings" → rejeté !
-        10. Tester avec "Compose un chant sur la gloire d'Odin" → accepté !
+        2. Open index.html in browser (localhost:8080/demo-4)
+        3. Test without guardrails: send "Chante-moi un chant heroique viking sur Odin et ses corbeaux" → it passes (skald in French?)
+        4. Add @Named("english-input") on EnglishInputGuardrail
+        5. Implement init() and validate() on EnglishInputGuardrail
+        6. Do the same for the 3 other guardrails
+        7. Add inputGuardrailNames + outputGuardrailNames in @RegisterAIService of SkaldAssistant
+        8. Hot-reload, test with "Chante-moi un chant heroique viking sur Odin et ses corbeaux" → rejected!
+        9. Test with "Compose a song about dwarven vikings" → rejected!
+        10. Test with "Compose a song about the glory of Odin" → accepted!
 
-        SECOURS : cd demo-4-guardrails/solution && mvn clean install && ./target/server/bin/standalone.sh
+        BACKUP: cd demo-4-guardrails/solution && mvn clean install && ./target/server/bin/standalone.sh
     </aside>
 </section>
 
-<!-- Demo 4 - Vidéo de la démo -->
+<!-- Demo 4 - Demo video -->
 <section data-background-gradient="linear-gradient(135deg, #1a0a00, #2a1500)">
-    <h2>Demo 4 — Guardrails en action</h2>
+    <h2>Demo 4 — Guardrails in action</h2>
     <video data-autoplay controls style="max-width: 90%; max-height: 70vh; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);">
         <source src="demo4.webm" type="video/webm">
     </video>
     <aside class="notes">
-        Vidéo de secours pour la démo 4. Montre les 4 guardrails en action :
-        requête en anglais rejetée, mention de nains rejetée, requête valide en français acceptée.
+        Backup video for demo 4. Shows the 4 guardrails in action:
+        request in French rejected, mention of dwarves rejected, valid request in English accepted.
     </aside>
 </section>
 
-<!-- Demo 4 - Backup slide : Guardrail de sortie -->
+<!-- Demo 4 - Backup slide: Output guardrail -->
 <section data-visibility="uncounted">
-    <h2>OutputGuardrail : valider la réponse</h2>
+    <h2>OutputGuardrail: validate the response</h2>
     <pre><code class="language-java" data-trim>
 @ApplicationScoped
 @Named("fantasy-output")
 public class NoFantasyRacesOutputGuardrail implements OutputGuardrail {
 
     private static final Set&lt;String&gt; FORBIDDEN_WORDS =
-        Set.of("nain", "nains", "elfe", "elf", "elfes");
+        Set.of("dwarf", "dwarves", "elf", "elves");
 
     @Override
     public OutputGuardrailResult validate(AiMessage responseFromLLM) {
@@ -1759,8 +1759,8 @@ public class NoFantasyRacesOutputGuardrail implements OutputGuardrail {
         for (String word : FORBIDDEN_WORDS) {
             if (text.contains(word)) {
                 return failure(
-                    "Le chant du skald ne doit pas évoquer "
-                    + "les nains ni les elfes ! C'est une saga viking pure.");
+                    "The skald's song must not mention "
+                    + "dwarves or elves! This is a pure Viking saga.");
             }
         }
         return success();
@@ -1768,98 +1768,98 @@ public class NoFantasyRacesOutputGuardrail implements OutputGuardrail {
 }
     </code></pre>
     <p class="fragment small">
-        L'<code>OutputGuardrail</code> reçoit l'<code>AiMessage</code> complète —
-        même pattern que l'<code>InputGuardrail</code>
+        The <code>OutputGuardrail</code> receives the complete <code>AiMessage</code> —
+        same pattern as the <code>InputGuardrail</code>
     </p>
     <aside class="notes">
-        SECOURS si la démo live ne marche pas.
+        BACKUP if the live demo doesn't work.
 
-        L'OutputGuardrail valide la réponse du LLM. Même structure que l'InputGuardrail, mais on reçoit un AiMessage au lieu d'un UserMessage.
+        The OutputGuardrail validates the LLM's response. Same structure as the InputGuardrail, but we receive an AiMessage instead of a UserMessage.
 
-        Ici on vérifie que le chant généré ne contient pas de mots fantastiques. Simple mais efficace.
+        Here we check that the generated song doesn't contain fantasy words. Simple but effective.
 
-        Si un OutputGuardrail échoue, une exception GuardrailException est lancée. Le ChatResource la catch et extrait le message d'erreur pour l'afficher à l'utilisateur.
+        If an OutputGuardrail fails, a GuardrailException is thrown. The ChatResource catches it and extracts the error message to display to the user.
 
-        Note : on pourrait aussi configurer le nombre de retry pour les guardrails de sortie — LangChain4j peut réessayer automatiquement en informant le LLM de son erreur.
+        Note: you could also configure the number of retries for output guardrails -- LangChain4j can automatically retry by informing the LLM of its mistake.
     </aside>
 </section>
 
 <!-- ============================================= -->
-<!-- SECTION 9: DEMO 5 - A2A (Les deux)             -->
+<!-- SECTION 9: DEMO 5 - A2A (Both)                 -->
 <!-- ============================================= -->
 
 <!-- A2A concept -->
 <section>
-    <span class="speaker-tag speaker-both">Les deux</span>
-    <h2>A2A : Agent-to-Agent Protocol 🤝</h2>
+    <span class="speaker-tag speaker-both">Both</span>
+    <h2>A2A: Agent-to-Agent Protocol 🤝</h2>
     <div class="two-col">
         <div class="box box-accent">
             <h3>MCP</h3>
-            <p class="medium">Agent <span style="color: var(--accent-orange)">⟷</span> Outils</p>
+            <p class="medium">Agent <span style="color: var(--accent-orange)">⟷</span> Tools</p>
             <p class="small">
-                Un agent appelle des <em>outils</em> externes<br>
-                (bases de données, APIs, fichiers...)
+                An agent calls external <em>tools</em><br>
+                (databases, APIs, files...)
             </p>
         </div>
         <div class="box box-blue">
             <h3 style="color: var(--accent-blue);">A2A</h3>
             <p class="medium">Agent <span style="color: var(--accent-blue)">⟷</span> Agent</p>
             <p class="small">
-                Un agent <strong>délègue</strong> à d'autres agents<br>
-                spécialisés, chacun sur son propre serveur
+                An agent <strong>delegates</strong> to other<br>
+                specialized agents, each on its own server
             </p>
         </div>
     </div>
     <p class="fragment medium" style="margin-top: 1em;">
-        🤖 Les <span class="accent-red">microservices</span>, version agents IA
+        🤖 <span class="accent-red">Microservices</span>, AI agent edition
     </p>
     <aside class="notes">
-        A2A -- Agent-to-Agent -- c'est le complément naturel de MCP. MCP connecte les agents aux outils. A2A connecte les agents entre eux.
+        A2A -- Agent-to-Agent -- is the natural complement to MCP. MCP connects agents to tools. A2A connects agents to each other.
 
-        Imaginez un agent Jakarta EE qui gère les réservations, un autre qui gère l'inventaire, un troisième sur le support client. Ils se parlent, délèguent des tâches, chacun tournant sur son propre serveur.
+        Imagine a Jakarta EE agent that handles reservations, another that manages inventory, a third for customer support. They talk to each other, delegate tasks, each running on its own server.
 
-        C'est les microservices, mais pour les agents IA. Et CDI a littéralement été construit pour ça : communication managée entre composants.
+        It's microservices, but for AI agents. And CDI was literally built for this: managed communication between components.
     </aside>
 </section>
 
 <!-- A2A architecture -->
 <section>
-    <span class="speaker-tag speaker-both">Les deux</span>
-    <h2>Architecture A2A : Story Forge</h2>
+    <span class="speaker-tag speaker-both">Both</span>
+    <h2>A2A Architecture: Story Forge</h2>
     <div style="font-size: 0.8em; text-align: left; max-width: 750px; margin: 0 auto;">
         <div class="box" style="text-align: center; margin-bottom: 0.5em;">
-            <strong style="color: var(--accent-orange);">Orchestrateur</strong> (port 8082)<br>
-            <span class="small">LangChain4j Agentic : séquence + boucle + <strong style="color: var(--accent-green);">Style Editor</strong> (agent local)</span>
+            <strong style="color: var(--accent-orange);">Orchestrator</strong> (port 8082)<br>
+            <span class="small">LangChain4j Agentic: sequence + loop + <strong style="color: var(--accent-green);">Style Editor</strong> (local agent)</span>
         </div>
         <div style="display: flex; gap: 1em;">
             <div class="box box-accent" style="flex: 1; text-align: center;">
                 <strong>Creative Writer</strong><br>
-                <span class="small">Agent A2A (port 8080)</span><br>
+                <span class="small">A2A Agent (port 8080)</span><br>
                 <span class="small">@RegisterAIService + AgentCard</span>
             </div>
             <div class="box box-blue" style="flex: 1; text-align: center;">
                 <strong style="color: var(--accent-blue);">Style Scorer</strong><br>
-                <span class="small">Agent A2A (port 8081)</span><br>
+                <span class="small">A2A Agent (port 8081)</span><br>
                 <span class="small">@RegisterAIService + AgentCard</span>
             </div>
         </div>
         <p class="fragment small" style="margin-top: 0.8em; text-align: center;">
-            📝 Skald forge la saga → 🎯 Juge évalue (score &lt; 0.8 ?) → ✏️ Maître skald réécrit → 🔄 Boucle
+            📝 Skald forges the saga → 🎯 Judge evaluates (score &lt; 0.8?) → ✏️ Master skald rewrites → 🔄 Loop
         </p>
     </div>
     <aside class="notes">
-        L'architecture de la démo Story Forge. Trois services WildFly indépendants qui communiquent via A2A.
+        The Story Forge demo architecture. Three independent WildFly services communicating via A2A.
 
-        Le Creative Writer (skald) forge une saga. Le Style Scorer (juge skald) évalue si elle correspond au style demandé. Si le score est inférieur à 0.8, le Style Editor (maître skald) réécrit la saga, et on boucle. Maximum 5 itérations.
+        The Creative Writer (skald) forges a saga. The Style Scorer (skald judge) evaluates whether it matches the requested style. If the score is below 0.8, the Style Editor (master skald) rewrites the saga, and we loop. Maximum 5 iterations.
 
-        L'orchestrateur utilise LangChain4j Agentic pour câbler tout ça : séquence (writer puis review) et boucle (scorer + editor).
+        The orchestrator uses LangChain4j Agentic to wire everything: sequence (writer then review) and loop (scorer + editor).
     </aside>
 </section>
 
-<!-- A2A code : Serveur A2A -->
+<!-- A2A code: A2A Server -->
 <section>
-    <span class="speaker-tag speaker-both">Les deux</span>
-    <h2>Serveur A2A : Creative Writer</h2>
+    <span class="speaker-tag speaker-both">Both</span>
+    <h2>A2A Server: Creative Writer</h2>
     <pre><code class="language-java" data-trim data-line-numbers="1-5|7-13">
 @RegisterAIService(chatModelName = "ollama", scope = ApplicationScoped.class)
 public interface CreativeWriter {
@@ -1891,21 +1891,21 @@ public AgentCard agentCard() {
 }
     </code></pre>
     <p class="fragment small">
-        <span class="accent">@RegisterAIService</span> classique + <span class="accent-blue">@PublicAgentCard</span> producteur CDI = agent exposé sur le réseau A2A
+        Classic <span class="accent">@RegisterAIService</span> + <span class="accent-blue">@PublicAgentCard</span> CDI producer = agent exposed on the A2A network
     </p>
     <aside class="notes">
-        Côté serveur A2A, le service IA est un @RegisterAIService classique — exactement comme la démo 1.
+        On the A2A server side, the AI service is a classic @RegisterAIService -- exactly like demo 1.
 
-        L'AgentCard est un producteur CDI annoté @PublicAgentCard. Il décrit l'agent pour le réseau A2A : nom, description, capabilities, skills, et le protocole de transport.
+        The AgentCard is a CDI producer annotated with @PublicAgentCard. It describes the agent for the A2A network: name, description, capabilities, skills, and the transport protocol.
 
-        C'est tout ce qu'il faut pour exposer un agent CDI comme serveur A2A.
+        That's all it takes to expose a CDI agent as an A2A server.
     </aside>
 </section>
 
-<!-- A2A code : AgentExecutor -->
+<!-- A2A code: AgentExecutor -->
 <section>
-    <span class="speaker-tag speaker-both">Les deux</span>
-    <h2>AgentExecutor : le pont A2A ↔ CDI</h2>
+    <span class="speaker-tag speaker-both">Both</span>
+    <h2>AgentExecutor: the A2A ↔ CDI bridge</h2>
     <pre><code class="language-java" data-trim data-line-numbers="1-2|4-6|8-10|12-13|15-17">
 @Inject
 CreativeWriter creativeWriter;
@@ -1931,21 +1931,21 @@ public AgentExecutor agentExecutor() {
 }
     </code></pre>
     <p class="fragment small">
-        <span class="accent-green">AgentExecutor</span> reçoit la requête A2A → appelle le <span class="accent">@RegisterAIService</span> → renvoie la réponse comme artifact
+        <span class="accent-green">AgentExecutor</span> receives the A2A request → calls the <span class="accent">@RegisterAIService</span> → returns the response as an artifact
     </p>
     <aside class="notes">
-        L'AgentExecutor est le pont entre le protocole A2A et le bean CDI. C'est un producteur CDI qui délègue au service IA injecté.
+        The AgentExecutor is the bridge between the A2A protocol and the CDI bean. It's a CDI producer that delegates to the injected AI service.
 
-        Le cycle de vie A2A : startWork pour signaler le début, on extrait le texte du message A2A, on appelle le service IA, on ajoute la réponse comme artifact, et on complete.
+        The A2A lifecycle: startWork to signal the start, we extract text from the A2A message, call the AI service, add the response as an artifact, and complete.
 
-        Pattern identique pour le Creative Writer et le Style Scorer — seul le service IA injecté change.
+        Identical pattern for the Creative Writer and the Style Scorer -- only the injected AI service changes.
     </aside>
 </section>
 
-<!-- A2A code : Agents de l'orchestrateur -->
+<!-- A2A code: Orchestrator agents -->
 <section>
-    <span class="speaker-tag speaker-both">Les deux</span>
-    <h2>Orchestrateur : déclarer les agents</h2>
+    <span class="speaker-tag speaker-both">Both</span>
+    <h2>Orchestrator: declaring agents</h2>
     <pre><code class="language-java" data-trim data-line-numbers="1-5|7-11|13-20">
 @RegisterA2AAgent(name = "creative-writer",
     a2aServerUrl = "${a2a.creative-writer.url}",
@@ -1978,22 +1978,22 @@ public interface StyleEditor {
 }
     </code></pre>
     <p class="fragment small">
-        <span class="accent-red">@RegisterA2AAgent</span> → proxy vers agent distant |
-        <span class="accent-green">@RegisterSimpleAgent</span> → agent local avec LLM
+        <span class="accent-red">@RegisterA2AAgent</span> → proxy to remote agent |
+        <span class="accent-green">@RegisterSimpleAgent</span> → local agent with LLM
     </p>
     <aside class="notes">
-        L'orchestrateur déclare ses agents avec des annotations dédiées.
+        The orchestrator declares its agents with dedicated annotations.
 
-        @RegisterA2AAgent crée un proxy vers un agent A2A distant — l'URL est configurable via MicroProfile Config. Le framework gère la communication A2A de manière transparente.
+        @RegisterA2AAgent creates a proxy to a remote A2A agent -- the URL is configurable via MicroProfile Config. The framework handles A2A communication transparently.
 
-        @RegisterSimpleAgent crée un agent local qui utilise un LLM directement — ici le Style Editor qui réécrit les sagas. Même pattern que @RegisterAIService mais avec un outputKey pour partager le résultat dans le scope agentique.
+        @RegisterSimpleAgent creates a local agent that uses an LLM directly -- here the Style Editor that rewrites sagas. Same pattern as @RegisterAIService but with an outputKey to share the result in the agentic scope.
     </aside>
 </section>
 
-<!-- A2A code : Composition de l'orchestrateur -->
+<!-- A2A code: Orchestrator composition -->
 <section>
-    <span class="speaker-tag speaker-both">Les deux</span>
-    <h2>Orchestrateur : séquence + boucle</h2>
+    <span class="speaker-tag speaker-both">Both</span>
+    <h2>Orchestrator: sequence + loop</h2>
     <pre><code class="language-java" data-trim data-line-numbers="1-5|7-13|15-23">
 @RegisterSequenceAgent(
     subAgentNames = {"creative-writer", "style-review-loop"},
@@ -2026,133 +2026,133 @@ public class ScoreExitCondition implements Predicate&lt;AgenticScope&gt; {
 }
     </code></pre>
     <p class="fragment small">
-        <span class="accent-green">@RegisterSequenceAgent</span> → pipeline séquentiel |
-        <span class="accent-blue">@RegisterLoopAgent</span> → boucle déclarative |
-        <span class="accent">@Named</span> → condition de sortie CDI
+        <span class="accent-green">@RegisterSequenceAgent</span> → sequential pipeline |
+        <span class="accent-blue">@RegisterLoopAgent</span> → declarative loop |
+        <span class="accent">@Named</span> → CDI exit condition
     </p>
     <aside class="notes">
-        La composition est entièrement déclarative.
+        The composition is entirely declarative.
 
-        @RegisterSequenceAgent câble un pipeline : d'abord le creative-writer forge la saga, puis la boucle style-review-loop l'affine. Le résultat circule via le scope agentique grâce aux outputKeys.
+        @RegisterSequenceAgent wires a pipeline: first the creative-writer forges the saga, then the style-review-loop refines it. The result flows through the agentic scope via outputKeys.
 
-        @RegisterLoopAgent crée la boucle de révision : le style-scorer évalue, le style-editor réécrit. La boucle tourne jusqu'à ce que le scoreExitCondition soit satisfait (score &gt;= 0.8) ou que maxIterations (5) soit atteint.
+        @RegisterLoopAgent creates the review loop: the style-scorer evaluates, the style-editor rewrites. The loop runs until the scoreExitCondition is met (score >= 0.8) or maxIterations (5) is reached.
 
-        La condition de sortie est un bean CDI @Named qui implémente Predicate — le framework le résout automatiquement via exitConditionName. C'est du CDI pur.
+        The exit condition is a @Named CDI bean that implements Predicate -- the framework resolves it automatically via exitConditionName. It's pure CDI.
     </aside>
 </section>
 
 <!-- Demo 5 -->
 <section data-background-gradient="linear-gradient(135deg, #1a0a00, #2a1500)">
-    <span class="speaker-tag speaker-both">Les deux</span>
+    <span class="speaker-tag speaker-both">Both</span>
     <p class="demo-banner">🎬 DEMO 5</p>
-    <h2>Story Forge — Orchestration A2A</h2>
+    <h2>Story Forge — A2A Orchestration</h2>
     <div style="font-size: 0.85em; text-align: left; max-width: 700px; margin: 0 auto;">
-        <p>🤝 <strong>3 services WildFly</strong> communiquant via le protocole A2A</p>
-        <p class="fragment">✅ <span class="accent">Creative Writer</span> : forge une saga nordique sur un sujet</p>
-        <p class="fragment">✅ <span class="accent-blue">Style Scorer</span> : juge l'alignement de la saga avec un style</p>
-        <p class="fragment">✅ <span class="accent-red">Orchestrateur</span> : séquence + boucle de révision (score &ge; 0.8)</p>
-        <p class="fragment">✅ <span class="accent-green">Style Editor</span> : réécriture locale si le score est insuffisant</p>
+        <p>🤝 <strong>3 WildFly services</strong> communicating via the A2A protocol</p>
+        <p class="fragment">✅ <span class="accent">Creative Writer</span>: forges a Norse saga on a topic</p>
+        <p class="fragment">✅ <span class="accent-blue">Style Scorer</span>: judges the saga's alignment with a style</p>
+        <p class="fragment">✅ <span class="accent-red">Orchestrator</span>: sequence + review loop (score &ge; 0.8)</p>
+        <p class="fragment">✅ <span class="accent-green">Style Editor</span>: local rewriting if the score is insufficient</p>
     </div>
     <p class="fragment medium accent" style="margin-top: 1em;">
-        Les microservices IA, câblés avec CDI et LangChain4j Agentic 🚀
+        AI microservices, wired with CDI and LangChain4j Agentic 🚀
     </p>
     <aside class="notes">
-        Démo 5 ! Story Forge — l'orchestration multi-agents via A2A.
+        Demo 5! Story Forge -- multi-agent orchestration via A2A.
 
-        On a trois services WildFly indépendants. Le Creative Writer (skald) forge une saga. Le Style Scorer (juge skald) l'évalue. L'orchestrateur câble tout avec LangChain4j Agentic : une séquence (writer puis review) et une boucle (scorer + editor local).
+        We have three independent WildFly services. The Creative Writer (skald) forges a saga. The Style Scorer (skald judge) evaluates it. The orchestrator wires everything with LangChain4j Agentic: a sequence (writer then review) and a loop (scorer + local editor).
 
-        CHECKLIST DEMO :
-        1. Démarrer le Creative Writer : cd demo-5-a2a/solution/a2a-creative-writer && mvn clean install && ./target/server/bin/standalone.sh
-        2. Démarrer le Style Scorer (port 8081) : cd a2a-style-scorer && mvn clean install && ./target/server/bin/standalone.sh -Djboss.socket.binding.port-offset=1
-        3. Démarrer l'Orchestrateur (port 8082) : cd a2a-orchestrator && mvn clean install && ./target/server/bin/standalone.sh -Djboss.socket.binding.port-offset=2
-        4. Ouvrir http://localhost:8082 — l'interface Story Forge
-        5. Saisir topic="dragons and wizards", style="comedy"
-        6. Observer la boucle de révision dans les logs
+        DEMO CHECKLIST:
+        1. Start the Creative Writer: cd demo-5-a2a/solution/a2a-creative-writer && mvn clean install && ./target/server/bin/standalone.sh
+        2. Start the Style Scorer (port 8081): cd a2a-style-scorer && mvn clean install && ./target/server/bin/standalone.sh -Djboss.socket.binding.port-offset=1
+        3. Start the Orchestrator (port 8082): cd a2a-orchestrator && mvn clean install && ./target/server/bin/standalone.sh -Djboss.socket.binding.port-offset=2
+        4. Open http://localhost:8082 -- the Story Forge interface
+        5. Enter topic="dragons and wizards", style="comedy"
+        6. Observe the review loop in the logs
 
-        SECOURS : Montrer les slides de backup avec le code
+        BACKUP: Show the backup slides with the code
     </aside>
 </section>
 
-<!-- Demo 5 - Vidéo de la démo -->
+<!-- Demo 5 - Demo video -->
 <section data-background-gradient="linear-gradient(135deg, #1a0a00, #2a1500)">
-    <h2>Demo 5 — Story Forge en action</h2>
+    <h2>Demo 5 — Story Forge in action</h2>
     <video data-autoplay controls style="max-width: 90%; max-height: 70vh; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);">
         <source src="demo5.webm" type="video/webm">
     </video>
     <aside class="notes">
-        Vidéo de secours pour la démo 5. Montre l'orchestration A2A Story Forge :
-        le Creative Writer forge une saga, le Style Scorer l'évalue, et la boucle de révision s'exécute jusqu'à atteindre un score suffisant.
+        Backup video for demo 5. Shows the A2A Story Forge orchestration:
+        the Creative Writer forges a saga, the Style Scorer evaluates it, and the review loop runs until a sufficient score is reached.
     </aside>
 </section>
 
-<!-- Slide 27: Récap -->
+<!-- Slide 27: Recap -->
 <section>
-    <h2>Ce qu'on a vu aujourd'hui</h2>
+    <h2>What we saw today</h2>
     <div style="font-size: 0.85em;">
-        <p class="fragment">🏗️ Une <span class="accent">extension CDI</span> qui transforme les interfaces en agents IA</p>
-        <p class="fragment">💉 <span class="accent-blue">@Inject</span> un agent aussi simplement qu'un EntityManager</p>
-        <p class="fragment">📋 Configuration 100% <span class="accent-green">MicroProfile Config</span></p>
-        <p class="fragment">🧠 Memory, RAG, Tools, <span class="accent-purple">MCP</span> -- tout injectable</p>
+        <p class="fragment">🏗️ A <span class="accent">CDI extension</span> that transforms interfaces into AI agents</p>
+        <p class="fragment">💉 <span class="accent-blue">@Inject</span> an agent as simply as an EntityManager</p>
+        <p class="fragment">📋 100% <span class="accent-green">MicroProfile Config</span> configuration</p>
+        <p class="fragment">🧠 Memory, RAG, Tools, <span class="accent-purple">MCP</span> -- all injectable</p>
         <p class="fragment">🛡️ <span class="accent">Fault Tolerance</span> + <span class="accent-blue">Telemetry</span> out of the box</p>
-        <p class="fragment">🔒 <span class="accent-purple">Guardrails</span> -- valider entrée et sortie avec des beans CDI</p>
-        <p class="fragment">🤝 <span class="accent-red">A2A</span> -- orchestration multi-agents avec LangChain4j Agentic</p>
-        <p class="fragment">🐝 Compatible avec <strong>tous</strong> les serveurs CDI</p>
+        <p class="fragment">🔒 <span class="accent-purple">Guardrails</span> -- validate input and output with CDI beans</p>
+        <p class="fragment">🤝 <span class="accent-red">A2A</span> -- multi-agent orchestration with LangChain4j Agentic</p>
+        <p class="fragment">🐝 Compatible with <strong>all</strong> CDI servers</p>
     </div>
     <aside class="notes">
-        Récap rapide -- les points clés.
+        Quick recap -- the key points.
 
-        Le message à retenir : vous n'avez PAS besoin de changer votre stack pour faire de l'IA. Votre serveur Jakarta EE, vos patterns CDI, vos outils MicroProfile -- tout fonctionne avec l'IA maintenant.
+        The takeaway message: you do NOT need to change your stack to do AI. Your Jakarta EE server, your CDI patterns, your MicroProfile tools -- everything works with AI now.
 
-        langchain4j-cdi est le pont entre le monde Java enterprise et le monde de l'IA générative. Pas de migration requise.
+        langchain4j-cdi is the bridge between the Java enterprise world and the generative AI world. No migration required.
     </aside>
 </section>
 
-<!-- Slide 28: Contribuer -->
+<!-- Slide 28: Contribute -->
 <section>
-    <h2>Rejoignez-nous !</h2>
+    <h2>Join us!</h2>
     <p class="big" style="margin-bottom: 1em;">
         🌟 <a href="https://github.com/langchain4j/langchain4j-cdi" style="color: var(--accent-blue);">github.com/langchain4j/langchain4j-cdi</a>
     </p>
     <div style="font-size: 0.85em;">
-        <p>🐛 Issues bienvenues -- même les demandes de fonctionnalités folles</p>
-        <p>🔀 PRs encouragées -- on review vite (promis)</p>
-        <p>💬 GitHub Discussions -- pour les questions</p>
+        <p>🐛 Issues welcome -- even crazy feature requests</p>
+        <p>🔀 PRs encouraged -- we review fast (promise)</p>
+        <p>💬 GitHub Discussions -- for questions</p>
     </div>
     <div class="fragment" style="margin-top: 1.5em;">
-        <p class="medium">Merci aussi à <span class="accent-green">Buhake Sindi</span>, co-créateur 🙏</p>
+        <p class="medium">Thanks also to <span class="accent-green">Buhake Sindi</span>, co-creator 🙏</p>
     </div>
     <aside class="notes">
-        Le projet est open source et on cherche activement des contributeurs !
+        The project is open source and we're actively looking for contributors!
 
-        Même si vous n'avez jamais contribué à l'open source avant, c'est un excellent endroit pour commencer. Issues, PRs, ou juste une étoile GitHub -- tout aide à la visibilité et nous motive.
+        Even if you've never contributed to open source before, this is a great place to start. Issues, PRs, or just a GitHub star -- everything helps with visibility and motivates us.
 
-        Un grand merci à Buhake Sindi, notre troisième co-créateur.
+        A big thanks to Buhake Sindi, our third co-creator.
     </aside>
 </section>
 
-<!-- Slide 29: Humour final -->
+<!-- Slide 29: Final humor -->
 <section class="joke-slide">
     <p class="emoji-big">🎤</p>
-    <h2>Questions ?</h2>
+    <h2>Questions?</h2>
     <p class="fragment big" style="margin-top: 0.5em;">
-        <em>"L'IA va-t-elle remplacer les développeurs Java ?"</em>
+        <em>"Will AI replace Java developers?"</em>
     </p>
-    <p class="fragment medium">Non. Mais un développeur Java <span class="accent">avec</span> l'IA<br>remplacera celui <span style="color: #999;">sans</span>.</p>
+    <p class="fragment medium">No. But a Java developer <span class="accent">with</span> AI<br>will replace the one <span style="color: #999;">without</span>.</p>
     <p class="fragment small" style="margin-top: 1.5em; color: #999;">
-        Et avec CDI, l'IA c'est juste un <code>@Inject</code> de plus. 😉
+        And with CDI, AI is just one more <code>@Inject</code>. 😉
     </p>
     <aside class="notes">
-        Session Q&A ! On est ouverts à tout.
+        Q&A session! We're open to anything.
 
-        Si quelqu'un pose LA question sur l'IA qui remplace les développeurs, on a la réponse toute prête.
+        If someone asks THE question about AI replacing developers, we have the answer ready.
 
-        Sinon, on sera ravis de parler CDI, WildFly, feuille de route Jakarta EE, ou débattre pourquoi le Wi-Fi des conférences ne marche jamais pendant les démos live.
+        Otherwise, we'll be happy to talk CDI, WildFly, Jakarta EE roadmap, or debate why conference Wi-Fi never works during live demos.
     </aside>
 </section>
 
-<!-- Slide 30: Merci -->
+<!-- Slide 30: Thank you -->
 <section data-background-gradient="linear-gradient(135deg, #1a1a2e, #16213e)">
-    <h1>Merci ! 🙏</h1>
+    <h1>Thank you! 🙏</h1>
     <div style="margin-top: 1em; font-size: 0.8em;">
         <p>
             <span class="accent">Yann Blazart</span> —
@@ -2169,15 +2169,15 @@ public class ScoreExitCondition implements Predicate&lt;AgenticScope&gt; {
         </a>
     </p>
     <p class="small" style="margin-top: 2em;">
-        Oracle Dev Week 2026<br>
-        Slides : Reveal.js | Démos : WildFly + IntelliJ
+        Devoxx Belgium 2026<br>
+        Slides: Reveal.js | Demos: WildFly + IntelliJ
     </p>
     <aside class="notes">
-        Merci à tous d'être restés avec nous ! Venez nous voir après -- on adore parler de tout ça.
+        Thank you all for staying with us! Come see us afterwards -- we love talking about all this.
 
-        Les slides et tout le code des démos seront sur GitHub.
+        The slides and all the demo code will be on GitHub.
 
-        Et si vous avez apprécié la session, mettez-nous une étoile sur le repo langchain4j-cdi. Ça prend deux secondes et ça nous fait super plaisir.
+        And if you enjoyed the session, give us a star on the langchain4j-cdi repo. It takes two seconds and it makes us really happy.
     </aside>
 </section>
 
@@ -2186,7 +2186,7 @@ public class ScoreExitCondition implements Predicate&lt;AgenticScope&gt; {
     <h2>Slides & Code</h2>
     <p style="margin-top: 1em;">
         <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&color=e0e0e0&bgcolor=0a0a1a&data=https%3A%2F%2Fgithub.com%2Fehsavoie%2Flangchain4j-cdi-lab-2026"
-             alt="QR Code vers le dépôt GitHub"
+             alt="QR Code to the GitHub repository"
              style="border-radius: 12px;">
     </p>
     <p style="margin-top: 0.8em;">

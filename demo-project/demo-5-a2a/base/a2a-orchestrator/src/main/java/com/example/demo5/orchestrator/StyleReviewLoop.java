@@ -3,10 +3,10 @@ package com.example.demo5.orchestrator;
 import dev.langchain4j.cdi.spi.RegisterLoopAgent;
 import dev.langchain4j.service.V;
 
-// TODO - Étape 5 : Annoter cette interface avec @RegisterLoopAgent.
-// Cette annotation remplace entièrement le bloc AgenticServices.loopBuilder() dans OrchestratorService.
-// exitConditionName référence le bean @Named("scoreExitCondition") créé à l'étape 4.
-// subAgentNames liste les agents exécutés à chaque itération (scorer puis editor).
+// TODO - STEP 5 : Annotate this interface with @RegisterLoopAgent.
+// This annotation entirely replaces the AgenticServices.loopBuilder() block in OrchestratorService.
+// exitConditionName references the @Named("scoreExitCondition") bean created in STEP 4.
+// subAgentNames lists the agents executed at each iteration (scorer then editor).
 //
 // @RegisterLoopAgent(
 //         name = "style-review-loop",

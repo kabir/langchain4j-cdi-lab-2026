@@ -6,16 +6,16 @@ import dev.langchain4j.agentic.supervisor.SupervisorResponseStrategy;
 import dev.langchain4j.cdi.spi.RegisterSupervisorAgent;
 import dev.langchain4j.service.V;
 
-// TODO - Étape 4 : Annoter cette interface avec @RegisterSupervisorAgent.
-// Le superviseur LLM remplace à la fois le loop et la condition de sortie codée en dur.
-// Il décide lui-même quand s'arrêter grâce au supervisorContext, en invoquant les sous-agents
-// style-scorer et style-editor jusqu'à ce que le score atteigne 0.8 ou après 5 raffinements.
+// TODO - STEP 4: Annotate this interface with @RegisterSupervisorAgent.
+// The LLM supervisor replaces both the loop and the hard-coded exit condition.
+// It decides on its own when to stop thanks to the supervisorContext, invoking the sub-agents
+// style-scorer and style-editor until the score reaches 0.8 or after 5 refinements.
 //
-// Ajouter "extends AgenticScopeAccess" et changer le type de retour en ResultWithAgenticScope<String>
-// pour accéder au scope partagé après exécution (lire story et score).
+// Add "extends AgenticScopeAccess" and change the return type to ResultWithAgenticScope<String>
+// to access the shared scope after execution (read story and score).
 //
-// IMPORTANT : ajouter aussi une méthode statique @SupervisorRequest pour que le planificateur LLM
-// reçoive le contexte complet (story + style). Sans elle, le planificateur voit une requête vide.
+// IMPORTANT: also add a static @SupervisorRequest method so the LLM planner
+// receives the full context (story + style). Without it, the planner sees an empty request.
 //
 // @RegisterSupervisorAgent(
 //         name = "style-review-supervisor",

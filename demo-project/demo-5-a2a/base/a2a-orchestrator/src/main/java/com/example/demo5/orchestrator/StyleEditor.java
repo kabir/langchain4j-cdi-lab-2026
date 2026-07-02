@@ -4,10 +4,10 @@ import dev.langchain4j.cdi.spi.RegisterSimpleAgent;
 import dev.langchain4j.service.UserMessage;
 import dev.langchain4j.service.V;
 
-// TODO - Étape 3 : Annoter cette interface avec @RegisterSimpleAgent.
-// @RegisterSimpleAgent remplace le AgenticServices.agentBuilder() + ChatModel injecté manuellement
-// dans OrchestratorService. chatModelName référence le bean ChatModel nommé "ollama"
-// (configuré via microprofile-config.properties).
+// TODO - STEP 3 : Annotate this interface with @RegisterSimpleAgent.
+// @RegisterSimpleAgent replaces the AgenticServices.agentBuilder() + manually injected ChatModel
+// in OrchestratorService. chatModelName references the ChatModel bean named "ollama"
+// (configured via microprofile-config.properties).
 //
 // @RegisterSimpleAgent(
 //         name = "style-editor",

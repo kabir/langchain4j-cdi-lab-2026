@@ -15,7 +15,7 @@ import com.example.demo6.orchestrator.Agents.StyleEditor;
 import com.example.demo6.orchestrator.Agents.StyleReviewSupervisor;
 
 /**
- * Service d'orchestration qui coordonne les agents A2A.
+ * Orchestration service that coordinates the A2A agents.
  */
 @ApplicationScoped
 public class OrchestratorService {
@@ -35,18 +35,18 @@ public class OrchestratorService {
     private A2ACreativeWriter creativeWriterService;
     private StyleReviewSupervisor supervisorService;
 
-    // TODO - Étape 6 : Remplacer tout le câblage impératif ci-dessous par un @Inject StyledWriter.
-    // Grâce aux annotations des étapes 1–5, LangChain4j-CDI produit automatiquement tous les beans.
-    // La séquence (StyledWriter) appelle creative-writer puis style-review-supervisor dans l'ordre,
-    // en propageant scope["story"] et scope["style"] entre les deux.
-    // Supprimer : creativeWriterUrl, styleScorerUrl, chatModel, creativeWriterService,
-    //             supervisorService, et la méthode @PostConstruct.
-    // Les remplacer par :
+    // TODO - STEP 6: Replace all the imperative wiring below with an @Inject StyledWriter.
+    // Thanks to the annotations from STEPs 1-5, LangChain4j-CDI automatically produces all the beans.
+    // The sequence (StyledWriter) calls creative-writer then style-review-supervisor in order,
+    // propagating scope["story"] and scope["style"] between them.
+    // Remove: creativeWriterUrl, styleScorerUrl, chatModel, creativeWriterService,
+    //         supervisorService, and the @PostConstruct method.
+    // Replace them with:
     //
     //   @Inject
     //   StyledWriter styledWriter;
     //
-    // Mettre à jour writeStyledStory :
+    // Update writeStyledStory:
     //
     //   public ResultWithAgenticScope<String> writeStyledStory(String topic, String style) {
     //       return styledWriter.writeStoryWithStyle(topic, style);

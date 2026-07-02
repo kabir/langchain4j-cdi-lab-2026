@@ -8,9 +8,9 @@ import org.slf4j.LoggerFactory;
 
 import java.util.function.Predicate;
 
-// TODO - Étape 4 : Ajouter @ApplicationScoped et @Named("scoreExitCondition") à cette classe.
-// Ces deux annotations remplacent la lambda anonyme de la méthode @PostConstruct dans OrchestratorService.
-// Le @Named référencé dans @RegisterLoopAgent.exitConditionName (Étape 5) doit correspondre exactement.
+// TODO - STEP 4 : Add @ApplicationScoped and @Named("scoreExitCondition") to this class.
+// These two annotations replace the anonymous lambda from the @PostConstruct method in OrchestratorService.
+// The @Named referenced in @RegisterLoopAgent.exitConditionName (STEP 5) must match exactly.
 //
 // @ApplicationScoped
 // @Named("scoreExitCondition")
